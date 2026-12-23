@@ -1,0 +1,166 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wortbausteine finden
+description: Ein Wort in Vorsilbe, Stamm, Nachsilbe und Endung zerlegen.
+competencies:
+  - silben-und-wortbausteine
+scope: Wortbausteine Vorsilbe, Stamm, Nachsilbe, Endung; der Stamm steckt in verwandten Wörtern.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: "Wörter sind aus **Bausteinen** gebaut. „Spielen“ hat zwei Teile: Ein Teil steckt auch in „Spiel“ und
+          „Spieler“. Finde die Bausteine des Wortes unten. Setz die Grenzen und wähle für jeden Teil seine Art. Was
+          die vier Arten bedeuten, steht darunter."
+      - type: vue-component
+        id: bausteine-start
+        component: SilbenBogen
+        props:
+          modus: bausteine
+          gruppen:
+            - bau
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                grenzen:
+                  - 2
+                arten:
+                  - vorsilbe
+                  - stamm
+              seed: 1
+          rejected:
+            - answer:
+                grenzen:
+                  - 2
+                arten:
+                  - endung
+                  - stamm
+              seed: 1
+  - type: section
+    id: regel
+    title: Vier Arten von Bausteinen
+    blocks:
+      - type: text
+        text: >-
+          - Der **Stamm** trägt die Bedeutung. Er steckt in verwandten Wörtern: **Kauf**, **kauf**en,
+          ver**käuf**lich. Manchmal ändert sich dabei a zu ä.
+
+          - Eine **Vorsilbe** steht vor dem Stamm: **ver**-, **be**-, **ent**-, **un**-.
+
+          - Eine **Nachsilbe** steht hinter dem Stamm und macht oft ein neues Wort: -**ung**, -**heit**, -**keit**,
+          -**lich**, -**ig**, -**bar**, -**er**, -**in**.
+
+          - Eine **Endung** steht ganz am Schluss und passt das Wort in den Satz: du lauf-**st**, die Kind-**er**.
+      - type: vue-component
+        id: figur-bausteine
+        component: SilbenBogenAnzeige
+        props:
+          woerter:
+            data: woerter
+          zeige:
+            - lehrerin
+            - bezahlung
+          bausteine: true
+        nojs:
+          "Zwei Wörter mit Bausteinen: Lehr (Stamm), er (Nachsilbe), in (Nachsilbe). Be (Vorsilbe), zahl (Stamm), ung
+          (Nachsilbe)."
+      - type: definition
+        term: Stamm
+        explanation: Der Stamm ist der Baustein, der die Bedeutung trägt und in verwandten Wörtern wiederkehrt.
+      - type: definition
+        term: Vorsilbe
+        explanation: Eine Vorsilbe ist ein Baustein vor dem Stamm, zum Beispiel ver- oder un-.
+      - type: definition
+        term: Nachsilbe
+        explanation: Eine Nachsilbe ist ein Baustein hinter dem Stamm, zum Beispiel -ung oder -lich.
+      - type: definition
+        term: Endung
+        explanation: Eine Endung ist der letzte Baustein. Sie ändert sich im Satz, zum Beispiel -t oder -en.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: stamm-finden
+        text: Welches Wort hat denselben Stamm?
+        pairs:
+          - left: fahren
+            right: Fahrt
+          - left: wohnen
+            right: bewohnbar
+          - left: lesen
+            right: Leser
+          - left: sitzen
+            right: besitzen
+        explanation: "Suche den Teil, der die Bedeutung trägt: fahr, wohn, les, sitz."
+      - type: single-choice
+        id: vorsilbe
+        text: In welchem Wort ist der erste Teil eine Vorsilbe?
+        options:
+          - text: Vogel
+            correct: false
+            info: „Vo“ ist nur eine Silbe, kein Baustein. „Vogel“ hat keine Vorsilbe.
+          - text: Verkehr
+            correct: true
+            info: „Ver“ ist die Vorsilbe, „kehr“ der Stamm (wie in „umkehren“).
+          - text: Feder
+            correct: false
+            info: „Fe“ ist eine Silbe, aber kein Baustein mit eigener Aufgabe.
+        explanation: Ein Baustein hat eine eigene Aufgabe. Eine Silbe ist nur ein Sprechteil.
+      - type: vue-component
+        id: bausteine-ueben
+        component: SilbenBogen
+        props:
+          modus: bausteine
+          gruppen:
+            - bau
+          ohne:
+            - lehrerin
+            - bezahlung
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                grenzen:
+                  - 3
+                  - 7
+                arten:
+                  - vorsilbe
+                  - stamm
+                  - endung
+              seed: 1
+          rejected:
+            - answer:
+                grenzen:
+                  - 3
+                  - 7
+                arten:
+                  - endung
+                  - stamm
+                  - stamm
+              seed: 1
+      - type: multiple-choice
+        id: nachsilben
+        text: Welche Wörter haben die Nachsilbe -ig?
+        options:
+          - text: sonnig
+            correct: true
+            info: "sonn + ig: Aus der Sonne wird eine Eigenschaft."
+          - text: König
+            correct: false
+            info: „König“ ist heute nicht mehr in Stamm und Nachsilbe zu teilen.
+          - text: witzig
+            correct: true
+            info: "witz + ig: Zum Witz gehört die Eigenschaft „witzig“."
+          - text: Igel
+            correct: false
+            info: „Ig“ steht am Anfang und gehört zum Stamm.
+        explanation: Eine Nachsilbe steht hinter einem Stamm, den du aus anderen Wörtern kennst.

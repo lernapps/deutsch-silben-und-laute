@@ -164,8 +164,9 @@ page, which a link. -->
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Orchestrator: Ja, bau die 14 Seiten nach diesem Muster. Spätere Runden mischen Zusammensetzungen, Vorsilben, ch, sch, ck. Wortliste nur teilweise abgeglichen im Content-Guide nennen.
 - [ ] Kapitel 1: bausteine, silben-und-bausteine (mit open-task)
 - [ ] Kapitel 2 Silbentrennung: drei Seiten (mit open-task)
 - [ ] Kapitel 3 Dehnung und Schärfung: fünf Seiten (mit open-task)
