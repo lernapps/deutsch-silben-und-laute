@@ -1,0 +1,135 @@
+# Texte für Kinder (Regeln #488, Nachtrag 3). Platzhalter in {…} füllt die Komponente. Keine Meldung nennt die Lösung.
+- { id: teile, text: "Deine Teile:" }
+- { id: zuruecksetzen, text: "Zurücksetzen" }
+- { id: grenze.nach, text: "Buchstabe {n}: {buchstabe}. Antippen setzt die Grenze danach." }
+- { id: hinweis, text: "Hinweis:" }
+- { id: verlaengert, text: "Verlängert:" }
+- { id: ausgedacht, text: "ausgedachtes Wort" }
+- { id: luecke.feld, text: "Schreib die fehlenden Buchstaben:" }
+- {
+    id: silben.auftrag,
+    text: "Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe.",
+  }
+- { id: silben.leer, text: "Du hast noch keine Grenze gesetzt. Tippe einen Buchstaben an." }
+- {
+    id: silben.kern,
+    text: "Der Teil „{teil}“ hat keinen Vokal, Umlaut oder Zwielaut. Jede Silbe braucht einen als Kern.",
+  }
+- { id: silben.zuviel, text: "„{wort}“ hat weniger Silben. Sprich das Wort und klatsche mit: Wie oft klatschst du?" }
+- { id: silben.zuwenig, text: "„{wort}“ hat mehr Silben. Sprich das Wort langsam und klatsche jede Silbe mit." }
+- {
+    id: silben.anders,
+    text: "Die Anzahl stimmt, aber eine Grenze sitzt falsch. Sprich „{wort}“ langsam: Wo beginnt die nächste Silbe?",
+  }
+- { id: bausteine.auftrag, text: "Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art." }
+- { id: bausteine.leer, text: "Setz zuerst die Grenzen und wähle jede Art." }
+- {
+    id: bausteine.grenzen,
+    text: "Die Grenzen passen noch nicht. Suche zuerst den Stamm von „{wort}“: Welcher Teil steckt auch in verwandten Wörtern?",
+  }
+- {
+    id: bausteine.art,
+    text: "Die Grenzen stimmen, aber eine Art nicht. Der Stamm trägt die Bedeutung, die Vorsilbe steht davor, Nachsilbe und Endung dahinter.",
+  }
+- { id: bausteine.waehlen, text: "Art wählen" }
+- {
+    id: trennen.auftrag,
+    text: "Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, drücke „Prüfen“ ohne Auswahl.",
+  }
+- { id: trennen.auftrag.zeile, text: "Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort." }
+- {
+    id: trennen.leer,
+    text: "Du hast noch keine Stelle gewählt. Bei manchen Wörtern gibt es keine: Sieh dir die Regel zum einzelnen Buchstaben an.",
+  }
+- { id: trennen.einzel, text: "Ein einzelner Buchstabe bleibt nicht allein auf der Zeile." }
+- {
+    id: trennen.zusammen,
+    text: "Hier zerreißt du ch oder sch. Diese Buchstaben stehen für einen Laut und bleiben zusammen.",
+  }
+- { id: trennen.ck, text: "Bei ck trennst du nicht dahinter. Schau, wohin ck als Ganzes gehört." }
+- { id: trennen.fehlt, text: "Es fehlt noch eine erlaubte Stelle. Sprich „{wort}“ in Silben und prüfe jeden Bogen." }
+- {
+    id: trennen.stelle,
+    text: "Zwischen „{links}“ und „{rechts}“ wird nicht getrennt. Trenne nach Sprechsilben: Stehen mehrere Konsonanten zwischen Vokalen, kommt nur der letzte auf die neue Zeile.",
+  }
+- { id: vokal.auftrag, text: "Schau auf den dicken Bogen: die betonte Silbe." }
+- { id: vokal.hinweis, text: "Betonte Silbe: „{silbe}“. Der betonte Vokal ist unterstrichen: {vokal}." }
+- { id: vokal.silbe.frage, text: "Die betonte Silbe ist …" }
+- { id: vokal.laenge.frage, text: "Der Vokal ist …" }
+- { id: vokal.leer, text: "Wähle bei beiden Fragen eine Antwort." }
+- { id: vokal.silbe, text: "Schau, wo der dicke Bogen endet: Kommt nach dem Vokal in diesem Bogen noch ein Konsonant?" }
+- {
+    id: vokal.laenge,
+    text: "Die Art der Silbe stimmt. Sprich den Vokal in „{wort}“ laut: Ziehst du ihn lang oder springst du sofort weiter?",
+  }
+- { id: luecke.auftrag, text: "Welche Buchstaben gehören in die Lücke?" }
+- { id: luecke.leer, text: "Schreib zuerst etwas in die Lücke." }
+- { id: luecke.anders, text: "Lies den Hinweis noch einmal: Ist der Vokal lang oder kurz?" }
+- {
+    id: luecke.l-doppelt,
+    text: "Nach dem kurzen Vokal hörst du nur einen Konsonanten. Was macht die Schreibung dann mit diesem Buchstaben?",
+  }
+- {
+    id: luecke.l-zwei,
+    text: "Nach dem Vokal stehen schon zwei verschiedene Konsonanten. Muss dann noch einer verdoppelt werden?",
+  }
+- { id: luecke.l-einfach, text: "Der Vokal ist lang. Wird dann der Konsonant danach verdoppelt?" }
+- {
+    id: luecke.l-ck,
+    text: "Nach dem kurzen Vokal hörst du nur ein k. Statt zwei k schreibt man eine andere Buchstabenfolge.",
+  }
+- {
+    id: luecke.l-tz,
+    text: "Nach dem kurzen Vokal hörst du nur ein z. Statt zwei z schreibt man eine andere Buchstabenfolge.",
+  }
+- { id: luecke.l-k, text: "Vor dem k steht kein kurzer Vokal. Gilt dann die Regel mit ck?" }
+- { id: luecke.l-z, text: "Steht direkt vor dem z ein kurzer Vokal? Wenn nicht, gilt die Regel mit tz nicht." }
+- { id: luecke.l-ohne, text: "Die meisten langen Vokale bleiben ohne Zeichen. Braucht dieses Wort wirklich eins?" }
+- {
+    id: luecke.l-ie,
+    text: "Ein langes i schreibt man in deutschen Wörtern meist mit einem zweiten Buchstaben dahinter.",
+  }
+- {
+    id: luecke.l-h-silbe,
+    text: "Sprich das Wort in zwei Silben. Nach dem langen Vokal folgt gleich ein zweiter Vokal: Welcher Buchstabe steht dazwischen und hält die Silben auseinander?",
+  }
+- {
+    id: luecke.l-h-dehnung,
+    text: "Dieses Wort ist ein Merkwort: Hören hilft nicht. Sieh dir die Lösung an und präg sie dir ein.",
+  }
+- {
+    id: luecke.l-doppelvokal,
+    text: "Dieses Wort ist ein Merkwort: Nur wenige Wörter verdoppeln den Vokal. Sieh dir die Lösung an und präg sie dir ein.",
+  }
+- { id: luecke.s-summt, text: "Das s summt. Wie schreibst du ein summendes s?" }
+- { id: luecke.s-ss, text: "Frag zweimal: Ist der Vokal davor lang oder kurz? Summt das s oder zischt es?" }
+- {
+    id: luecke.s-sz,
+    text: "Frag zweimal: Ist der Vokal davor lang oder kurz, oder ein Zwielaut? Summt das s oder zischt es?",
+  }
+- {
+    id: luecke.s-ende,
+    text: "Am Wortende zischt jedes s. Schau auf die verlängerte Form: Ist der Vokal lang oder kurz? Summt das s dort?",
+  }
+- { id: luecke.s-vor, text: "Nach dem s folgt noch ein Konsonant. Braucht der kurze Vokal dann ein zweites s?" }
+- {
+    id: luecke.f-doppelt,
+    text: "Nach dem kurzen Vokal hörst du nur einen Konsonanten. Was macht die Schreibung dann mit diesem Buchstaben?",
+  }
+- {
+    id: luecke.f-ck,
+    text: "Nach dem kurzen Vokal hörst du nur ein k. Statt zwei k schreibt man eine andere Buchstabenfolge.",
+  }
+- {
+    id: luecke.f-tz,
+    text: "Nach dem kurzen Vokal hörst du nur ein z. Statt zwei z schreibt man eine andere Buchstabenfolge.",
+  }
+- {
+    id: luecke.f-ie,
+    text: "Ein langes i schreibt man in deutschen Wörtern meist mit einem zweiten Buchstaben dahinter.",
+  }
+- { id: luecke.f-ss, text: "Frag zweimal: Ist der Vokal davor lang oder kurz? Summt das s oder zischt es?" }
+- {
+    id: luecke.f-sz,
+    text: "Frag zweimal: Ist der Vokal davor lang oder kurz, oder ein Zwielaut? Summt das s oder zischt es?",
+  }

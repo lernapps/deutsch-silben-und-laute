@@ -1,10 +1,24 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: deutsch/schreiben
+title: Silben und Laute
+intro: |
+  Sprich ein Wort in **Silben**. Jede Silbe ist ein **Bogen**. An den Bögen liest du ab, wie du das Wort schreibst und
+  wo du es am Zeilenende trennst.
+
+  Die App stellt dir immer neue Wörter. Manche Sätze sind ein bisschen verrückt, und manche Wörter gibt es gar nicht.
+  Das ist Absicht: Die Regeln gelten auch dort, wo du ein Wort noch nie gesehen hast.
 languages: [de]
-chapters: [thema]
+chapters: [silben-und-wortbausteine]
+scope:
+  text: |
+    Wörter in Sprechsilben und Wortbausteine (Vorsilbe, Stamm, Nachsilbe, Endung) zerlegen. Jede Silbe hat einen
+    Vokal, Umlaut oder Zwielaut als Kern.
+  out:
+    - Fremdwörter mit eigener Schreibung
+    - Wortfamilien und Ableitungen als Rechtschreibstrategie
+    - das oder dass
+tutor:
+  rules: |
+    Die App arbeitet mit Silbenbögen: Ein Bogen pro Sprechsilbe. Hilf dem Kind, selbst zu klatschen oder zu sprechen
+    und die Probe zu machen, statt die Lösung zu nennen. Es gibt keinen Ton; entscheide nie über das Hören allein.

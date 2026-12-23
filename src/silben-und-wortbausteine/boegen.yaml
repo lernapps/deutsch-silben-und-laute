@@ -1,0 +1,129 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Silbenbögen setzen
+description: "Ein Wort in Sprechsilben zerlegen und für jede Silbe einen Bogen setzen."
+competencies: [silben-und-wortbausteine]
+scope: Ein Bogen pro Sprechsilbe; jede Silbe hat einen Vokal, Umlaut oder Zwielaut als Kern; die betonte Silbe.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Sprich das Wort unten und klatsche dabei. Bei jedem Klatschen entsteht eine **Silbe**. Setz die Grenzen dort,
+          wo eine neue Silbe beginnt.
+      - type: vue-component
+        id: boegen-start
+        component: SilbenBogen
+        props:
+          modus: silben
+          gruppen: [t-eins, t-mehr]
+          woerter: { data: woerter }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer:
+                - 3
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1
+  - type: section
+    id: regel
+    title: Ein Bogen für jede Silbe
+    blocks:
+      - type: text
+        text: |
+          Unter jede Silbe malst du einen **Bogen**. Jede Silbe hat genau einen **Kern**: einen Vokal (a, e, i, o, u),
+          einen Umlaut (ä, ö, ü) oder einen Zwielaut (au, ei, eu). Ohne Kern gibt es keine Silbe.
+
+          Eine Silbe sprichst du lauter als die anderen. Das ist die **betonte Silbe**. Ihr Bogen ist dicker.
+      - type: vue-component
+        id: figur-boegen
+        component: SilbenBogenAnzeige
+        props:
+          woerter: { data: woerter }
+          zeige: [hose, wespe, regenwurm]
+          silbentext: true
+        nojs: |
+          Drei Wörter mit Bögen: Ho – se (Ho betont), Wes – pe (Wes betont), Re – gen – wurm (Re betont).
+      - type: definition
+        term: Silbe
+        explanation: Eine Silbe ist ein Sprechstück eines Wortes. Du sprichst sie in einem Klatscher.
+      - type: definition
+        term: Kern
+        explanation: Der Kern einer Silbe ist ihr Vokal, Umlaut oder Zwielaut.
+      - type: definition
+        term: betonte Silbe
+        explanation: Die betonte Silbe sprichst du lauter als die anderen Silben des Wortes.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: boegen-zwei
+        component: SilbenBogen
+        props:
+          modus: silben
+          gruppen: [t-mehr, t-ch, t-einzel]
+          woerter: { data: woerter }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer:
+                - 3
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1
+      - type: single-choice
+        id: kern-fehlt
+        text: "Ein Kind zerlegt das Wort „Fenster“ so: Fen – st – er. Was stimmt nicht?"
+        options:
+          - text: Das Wort hat vier Silben.
+            correct: false
+            info: Klatsche „Fenster“ mit. Du klatschst zweimal, nicht viermal.
+          - text: Im Teil „st“ fehlt ein Kern.
+            correct: true
+            info: Eine Silbe braucht einen Vokal, Umlaut oder Zwielaut. „st“ hat keinen.
+          - text: Jede Silbe muss mit einem Konsonanten beginnen.
+            correct: false
+            info: Silben dürfen mit einem Vokal beginnen, zum Beispiel „A-bend“.
+        explanation: Jede Silbe hat genau einen Kern. „st“ allein kann keine Silbe sein.
+      - type: multiple-choice
+        id: welche-drei
+        text: Welche Wörter haben drei Silben?
+        options:
+          - text: Ameise
+            correct: true
+            info: "A – mei – se: drei Klatscher, drei Kerne."
+          - text: Fenster
+            correct: false
+            info: "Fens – ter: zwei Klatscher."
+          - text: Regenbogen
+            correct: false
+            info: "Re – gen – bo – gen: Hier klatschst du viermal."
+          - text: Gemüse
+            correct: true
+            info: "Ge – mü – se: drei Klatscher."
+        explanation: Zähle die Klatscher. Jeder Klatscher gehört zu einem Kern.
+      - type: vue-component
+        id: boegen-drei
+        component: SilbenBogen
+        props:
+          modus: silben
+          gruppen: [silben3]
+          woerter: { data: woerter }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer:
+                - 3
+                - 6
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1
