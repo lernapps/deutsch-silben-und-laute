@@ -115,9 +115,9 @@ blocks:
           - text: "Ze▯el"
             correct: false
             info: "Zettel: kurzes e, ein t zu hören."
-          - text: "La▯pe"
+          - text: "Pi▯sel"
             correct: true
-            info: "Lampe: m und p sind schon zwei Konsonanten."
+            info: "Pinsel: n und s sind schon zwei Konsonanten."
         explanation: "Verdoppelt wird nur bei kurzem Vokal und einem Konsonanten."
       - type: vue-component
         id: doppelt-gemischt

@@ -89,20 +89,20 @@ blocks:
               seed: 1
       - type: multiple-choice
         id: probe
-        text: Bei welchen Wörtern schreibst du am Ende ß?
+        text: Bei welchen Wörtern schreibst du am Ende ß? Bilde dafür selbst die Mehrzahl.
         options:
-          - text: Spa▯, denn in Spä▯e zischt es nach langem ä
+          - text: Spa▯
             correct: true
-            info: "Lang und zischt: ß."
-          - text: Hal▯, denn in Häl▯e summt es
+            info: "Spaß: In „Späße“ zischt es nach langem ä."
+          - text: Hal▯
             correct: false
-            info: "Es summt: s."
-          - text: Nu▯, denn in Nü▯e zischt es nach kurzem ü
+            info: "Hals: In „Hälse“ summt es."
+          - text: Nu▯
             correct: false
-            info: "Kurz und zischt: ss."
-          - text: Strau▯, denn in Sträu▯e zischt es nach äu
+            info: "Nuss: In „Nüsse“ zischt es nach kurzem ü."
+          - text: Strau▯
             correct: true
-            info: "Zwielaut und zischt: ß."
+            info: "Strauß: In „Sträuße“ zischt es nach dem Zwielaut."
         explanation: Die lange Form zeigt den Klang und die Vokallänge.
       - type: true-false
         id: bis

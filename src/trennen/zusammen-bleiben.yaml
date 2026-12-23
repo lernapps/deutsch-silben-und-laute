@@ -67,10 +67,10 @@ blocks:
           - text: "Auge"
             correct: false
             info: "„Au“ sind zwei Buchstaben: Au-ge."
-          - text: "Ofen"
+          - text: "oben"
             correct: true
-            info: "Die erste Silbe wäre nur ein O."
-        explanation: "Ei und Au sind zwei Buchstaben, I, U und O nur einer."
+            info: "Die erste Silbe wäre nur ein o."
+        explanation: "Ei und Au sind zwei Buchstaben, I, U und o nur einer."
       - type: single-choice
         id: zucker
         text: Wie trennst du „Socke“?

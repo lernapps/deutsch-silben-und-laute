@@ -303,7 +303,7 @@ button.sb-buchstabe.sb-schnitt {
 
 .sb-kern {
   font-weight: 700;
-  border: 2px solid var(--page-text);
+  background: color-mix(in srgb, var(--page-accent) 25%, var(--page-surface));
 }
 
 .sb-bogen {

@@ -90,9 +90,9 @@ blocks:
         id: grenzen-vergleich
         text: "Bei welchen Wörtern liegen Silbengrenzen und Bausteingrenzen verschieden?"
         options:
-          - text: "Kinder"
+          - text: "Träume"
             correct: true
-            info: "Silben Kin-der, Bausteine Kind-er."
+            info: "Silben Träu-me, Bausteine Träum-e."
           - text: "Haustür"
             correct: false
             info: "Beide Male Haus-tür."

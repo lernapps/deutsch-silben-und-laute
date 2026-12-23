@@ -99,9 +99,9 @@ blocks:
           - text: "Winter"
             correct: false
             info: "Win-ter: geschlossen, also kurz."
-          - text: "Ofen"
+          - text: "Esel"
             correct: true
-            info: "O-fen: offen, also lang."
+            info: "E-sel: offen, also lang."
         explanation: "Achte darauf, wo die erste Silbe endet."
       - type: vue-component
         id: laenge-ueben

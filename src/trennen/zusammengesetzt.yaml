@@ -22,7 +22,7 @@ blocks:
             data: woerter
           texte:
             data: meldungen
-          ohne: [haustuer, freibad, schulhof, baumhaus, vereisen, hausmeister]
+          ohne: [haustuer, freibad, schulhof, baumhaus, vereisen, hausmeister, turmuhr]
         examples:
           accepted:
             - answer:
@@ -44,8 +44,8 @@ blocks:
           **Schul-hof**, **Baum-haus**.
 
 
-          Auch hinter einer **Vorsilbe** darfst du trennen: **ent-kom-men**, **ver-eisen**. Die Naht gewinnt: Du
-          trennst „vereisen“ nicht als „ve-reisen“.
+          Auch hinter einer **Vorsilbe** (zum Beispiel be-, ent-, er-, auf-) darfst du trennen: **ent-kom-men**,
+          **ver-eisen**. Die Naht gewinnt: Du trennst „vereisen“ nicht als „ve-reisen“.
 
 
           Erst wenn ein Teil selbst noch mehrere Silben hat, trennst du ihn nach den Regeln, die du kennst:
@@ -84,7 +84,7 @@ blocks:
             data: woerter
           texte:
             data: meldungen
-          ohne: [haustuer, freibad, schulhof, baumhaus, vereisen, hausmeister]
+          ohne: [haustuer, freibad, schulhof, baumhaus, vereisen, hausmeister, turmuhr]
         examples:
           accepted:
             - answer:
@@ -125,13 +125,11 @@ blocks:
             data: woerter
           texte:
             data: meldungen
-          ohne: [haustuer, freibad, schulhof, baumhaus, vereisen, hausmeister]
+          ohne: [haustuer, freibad, schulhof, baumhaus, vereisen, hausmeister, turmuhr]
         examples:
           accepted:
             - answer:
-                - 2
-                - 5
-                - 7
+                - 3
               seed: 1
           rejected:
             - answer:
@@ -164,7 +162,7 @@ blocks:
             data: woerter
           texte:
             data: meldungen
-          ohne: [haustuer, freibad, schulhof, baumhaus, vereisen, hausmeister]
+          ohne: [haustuer, freibad, schulhof, baumhaus, vereisen, hausmeister, turmuhr]
         examples:
           accepted:
             - answer:

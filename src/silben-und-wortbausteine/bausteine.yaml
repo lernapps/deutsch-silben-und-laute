@@ -47,8 +47,8 @@ blocks:
     blocks:
       - type: text
         text: |-
-          - Der **Stamm** trägt die Bedeutung. Er steckt in verwandten Wörtern: **Kauf**, **kauf**en, ver**käuf**lich. Manchmal ändert sich dabei a zu ä.
-          - Eine **Vorsilbe** steht vor dem Stamm: **ver**-, **be**-, **ent**-, **un**-.
+          - Der **Stamm** trägt die Bedeutung. Er steckt in verwandten Wörtern: **Kauf**, **kauf**en, ver**käuf**lich. Manchmal ändert sich dabei a zu ä oder au zu äu.
+          - Eine **Vorsilbe** steht vor dem Stamm: **ver**-, **be**-, **ent**-, **er**-, **auf**-, **un**-.
           - Eine **Nachsilbe** steht hinter dem Stamm und macht oft ein neues Wort: -**ung**, -**heit**, -**keit**, -**lich**, -**ig**, -**bar**, -**er**, -**in**, -**chen**.
           - Eine **Endung** steht ganz am Schluss und passt das Wort in den Satz: du lauf-**st**, die Kind-**er**.
 
@@ -94,7 +94,7 @@ blocks:
             right: bewohnbar
           - left: kaufen
             right: Verkäufer
-        explanation: Der Stamm trägt die Bedeutung. Dabei kann a zu ä werden.
+        explanation: Der Stamm trägt die Bedeutung. Dabei kann a zu ä werden und au zu äu.
       - type: single-choice
         id: vorsilbe
         text: In welchem Wort ist der erste Teil eine Vorsilbe?

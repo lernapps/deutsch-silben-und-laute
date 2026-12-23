@@ -36,7 +36,7 @@ Alle im Modul `SilbenBogen` (Modus = Prop `modus`), Wörter aus `src/data/woerte
 - `bausteine`: Grenzen setzen und jede Art wählen.
 - `trennen`: alle erlaubten Trennstellen; `aufgabe: zeile` = ein Trennstrich im Satz am Zeilenende, jede erlaubte Stelle gilt. Bei „alle“ gibt es die Antwort „Das Wort bleibt ganz“.
 - `vokal`: betonte Silbe offen/geschlossen und Vokal lang/kurz.
-- `luecke`: Buchstaben tippen; Bei echten Wörtern nennt der Hinweis nur, was man hört (Laut; bei s „summt“/„zischt“), nie die Länge und nie die Schreibung: die Länge entscheidet das Kind. Bei ausgedachten Wörtern nennt er die Länge. Merkwörter stehen vorher als Liste in der Regel.
+- `luecke`: Buchstaben tippen; Bei echten Wörtern nennt der Hinweis nur, was man hört (Laut; bei s „summt“/„zischt“), nie die Länge und nie die Schreibung: die Länge entscheidet das Kind. Bei ausgedachten Wörtern nennt er die Länge. Merkwörter stehen vorher als Liste in der Regel. Bei `s-stamm` und `s-ende` steht die längere Form erst hinter einem Aufklappfeld.
 
 `reason` nennt Probe oder Regel (Vorlagen in `src/data/meldungen.yaml`), nie die Lösung.
 
@@ -44,7 +44,7 @@ Gruppen mit eigener Aufgabe: `t-naht` (Trennung, die nur mit der Naht-Regel geli
 
 ## Figures
 
-`SilbenBogenAnzeige` (Wörter als Bögen mit Bausteinen, ohne Antwort). Im Modus `vokal` ist der betonte Vokal fett und umrahmt (kein Unterstrich, der wäre das Zeichen für lang). Betonte Silbe: dicker Bogen; langer Vokal Strich darunter, kurzer Punkt; Gelenk: die Bögen überlappen. Farbe trägt nie allein eine Bedeutung. Alt-/nojs-Text nennt Silben und Zeichen.
+`SilbenBogenAnzeige` (Wörter als Bögen mit Bausteinen, ohne Antwort). Im Modus `vokal` ist der betonte Vokal fett und farbig hinterlegt (kein Unterstrich, der wäre das Zeichen für lang). Betonte Silbe: dicker Bogen; langer Vokal Strich darunter, kurzer Punkt; Gelenk: die Bögen überlappen. Farbe trägt nie allein eine Bedeutung. Alt-/nojs-Text nennt Silben und Zeichen.
 
 ## Sources
 
