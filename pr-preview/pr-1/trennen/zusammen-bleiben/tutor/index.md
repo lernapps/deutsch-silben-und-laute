@@ -114,9 +114,9 @@ So, „Zu-cker“, schreibst du nur beim Trennen. Beim Sprechen hörst du das k 
   - ✗ Eimer – „Ei“ sind zwei Buchstaben. Darum darfst du Ei-mer trennen.
   - ✓ Ufer – Die erste Silbe wäre nur ein U.
   - ✗ Auge – „Au“ sind zwei Buchstaben: Au-ge.
-  - ✓ Ofen – Die erste Silbe wäre nur ein O.
-- Lösung: Igel; Ufer; Ofen
-- Erklärung: Ei und Au sind zwei Buchstaben, I, U und O nur einer.
+  - ✓ oben – Die erste Silbe wäre nur ein o.
+- Lösung: Igel; Ufer; oben
+- Erklärung: Ei und Au sind zwei Buchstaben, I, U und o nur einer.
 - Link: [../?via=tutor#ganz-bleibt](../?via=tutor#ganz-bleibt)
 
 ### Aufgabe zucker

@@ -134,11 +134,11 @@ Interaktiv: Kinder: Silben Kin – der, Bausteine Kind (Stamm) und er (Endung). 
 - Aufgabe: Bei welchen Wörtern liegen Silbengrenzen und Bausteingrenzen verschieden?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Kinder – Silben Kin-der, Bausteine Kind-er.
+  - ✓ Träume – Silben Träu-me, Bausteine Träum-e.
   - ✗ Haustür – Beide Male Haus-tür.
   - ✓ Spieler – Silben Spie-ler, Bausteine Spiel-er.
   - ✗ unklar – Beide Male un-klar.
-- Lösung: Kinder; Spieler
+- Lösung: Träume; Spieler
 - Erklärung: Sprich die Silben und vergleiche mit den Bausteinen.
 - Link: [../?via=tutor#grenzen-vergleich](../?via=tutor#grenzen-vergleich)
 

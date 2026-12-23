@@ -138,14 +138,14 @@ Ein paar kurze Wörter enden nur auf **s**: **bis**, **was**, **Bus**, **das**. 
 
 ### Aufgabe probe
 
-- Aufgabe: Bei welchen Wörtern schreibst du am Ende ß?
+- Aufgabe: Bei welchen Wörtern schreibst du am Ende ß? Bilde dafür selbst die Mehrzahl.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Spa▯, denn in Spä▯e zischt es nach langem ä – Lang und zischt: ß.
-  - ✗ Hal▯, denn in Häl▯e summt es – Es summt: s.
-  - ✗ Nu▯, denn in Nü▯e zischt es nach kurzem ü – Kurz und zischt: ss.
-  - ✓ Strau▯, denn in Sträu▯e zischt es nach äu – Zwielaut und zischt: ß.
-- Lösung: Spa▯, denn in Spä▯e zischt es nach langem ä; Strau▯, denn in Sträu▯e zischt es nach äu
+  - ✓ Spa▯ – Spaß: In „Späße“ zischt es nach langem ä.
+  - ✗ Hal▯ – Hals: In „Hälse“ summt es.
+  - ✗ Nu▯ – Nuss: In „Nüsse“ zischt es nach kurzem ü.
+  - ✓ Strau▯ – Strauß: In „Sträuße“ zischt es nach dem Zwielaut.
+- Lösung: Spa▯; Strau▯
 - Erklärung: Die lange Form zeigt den Klang und die Vokallänge.
 - Link: [../?via=tutor#probe](../?via=tutor#probe)
 

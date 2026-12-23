@@ -124,15 +124,15 @@ Nach **l, m, n, r** und nach **au, ei, eu** kommt nie tz oder ck.
   - Nr. 3: Welche Buchstaben gehören in die Lücke? Wir gehen über die Brü▯e. Hinweis: du hörst hier k. → Lösung: Brücke
   - Nr. 4: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Blo▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Blotze
   - Nr. 5: Welche Buchstaben gehören in die Lücke? Im Tee ist viel Zu▯er. Hinweis: du hörst hier k. → Lösung: Zucker
-  - Nr. 6: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Bla▯e. Hinweis: kurzes a, dann hörst du k. → Lösung: Blacke
-  - Nr. 7: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Plu▯e!“ Hinweis: kurzes u, dann hörst du k. → Lösung: Plucke
-  - Nr. 8: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Blu▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Blucke
+  - Nr. 6: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Blu▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Blucke
+  - Nr. 7: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Kro▯e!“ Hinweis: kurzes o, dann hörst du k. → Lösung: Krocke
+  - Nr. 8: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Plo▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Plocke
   - Nr. 9: Welche Buchstaben gehören in die Lücke? Alle si▯en im Kreis. Hinweis: du hörst hier z. → Lösung: sitzen
   - Nr. 10: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Blu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Blutze
   - Nr. 11: Welche Buchstaben gehören in die Lücke? Die Mü▯e ist rot. Hinweis: du hörst hier z. → Lösung: Mütze
   - Nr. 12: Welche Buchstaben gehören in die Lücke? Der Bleistift hat eine Spi▯e. Hinweis: du hörst hier z. → Lösung: Spitze
   - Nr. 13: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Kro▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Krotze
-  - Nr. 14: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Plo▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Plocke
+  - Nr. 14: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Plu▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Plucke
   - Nr. 15: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Blu▯e!“ Hinweis: kurzes u, dann hörst du k. → Lösung: Blucke
   - Nr. 16: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Blu▯e!“ Hinweis: kurzes u, dann hörst du z. → Lösung: Blutze
   - Nr. 17: Welche Buchstaben gehören in die Lücke? Die Ka▯e strickt eine Mütze. Hinweis: du hörst hier z. → Lösung: Katze
@@ -143,49 +143,47 @@ Nach **l, m, n, r** und nach **au, ei, eu** kommt nie tz oder ck.
   - Nr. 22: Welche Buchstaben gehören in die Lücke? Heute will ich ba▯en. Hinweis: du hörst hier k. → Lösung: backen
   - Nr. 23: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Blu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Blutze
   - Nr. 24: Welche Buchstaben gehören in die Lücke? Du musst fest drü▯en. Hinweis: du hörst hier k. → Lösung: drücken
-  - Nr. 25: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Mo▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Mocke
+  - Nr. 25: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Pru▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Prucke
   - Nr. 26: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Bla▯e. Hinweis: kurzes a, dann hörst du z. → Lösung: Blatze
   - Nr. 27: Welche Buchstaben gehören in die Lücke? Wir pu▯en die Fenster. Hinweis: du hörst hier z. → Lösung: putzen
   - Nr. 28: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Pli▯e. Hinweis: kurzes i, dann hörst du z. → Lösung: Plitze
   - Nr. 29: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Plu▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Plucke
-  - Nr. 30: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Bla▯e. Hinweis: kurzes a, dann hörst du k. → Lösung: Blacke
-  - Nr. 31: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Bla▯e!“ Hinweis: kurzes a, dann hörst du k. → Lösung: Blacke
-  - Nr. 32: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Plo▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Plocke
-  - Nr. 33: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Blo▯e!“ Hinweis: kurzes o, dann hörst du z. → Lösung: Blotze
-  - Nr. 34: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Kno▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Knotze
-  - Nr. 35: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Blu▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Blucke
-  - Nr. 36: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Kno▯e!“ Hinweis: kurzes o, dann hörst du z. → Lösung: Knotze
-  - Nr. 37: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Blu▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Blucke
-  - Nr. 38: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Kro▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Krocke
-  - Nr. 39: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Knu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Knutze
-  - Nr. 40: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Knu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Knutze
-  - Nr. 41: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Kro▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Krocke
-  - Nr. 42: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Bla▯e. Hinweis: kurzes a, dann hörst du k. → Lösung: Blacke
-  - Nr. 43: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Pli▯e. Hinweis: kurzes i, dann hörst du z. → Lösung: Plitze
-  - Nr. 44: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Plu▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Plucke
-  - Nr. 45: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Bla▯e. Hinweis: kurzes a, dann hörst du z. → Lösung: Blatze
-  - Nr. 46: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Knu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Knutze
-  - Nr. 47: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Mo▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Mocke
-  - Nr. 48: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Kro▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Krocke
-  - Nr. 49: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Blo▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Blotze
-  - Nr. 50: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Plu▯e!“ Hinweis: kurzes u, dann hörst du z. → Lösung: Plutze
-  - Nr. 51: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Kro▯e!“ Hinweis: kurzes o, dann hörst du k. → Lösung: Krocke
-  - Nr. 52: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Plu▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Plucke
-  - Nr. 53: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Mo▯e!“ Hinweis: kurzes o, dann hörst du k. → Lösung: Mocke
-  - Nr. 54: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Kno▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Knotze
-  - Nr. 55: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Plu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Plutze
-  - Nr. 56: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Pli▯e. Hinweis: kurzes i, dann hörst du z. → Lösung: Plitze
-  - Nr. 57: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Knu▯e!“ Hinweis: kurzes u, dann hörst du z. → Lösung: Knutze
-  - Nr. 58: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Plu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Plutze
-  - Nr. 59: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Plo▯e!“ Hinweis: kurzes o, dann hörst du k. → Lösung: Plocke
-  - Nr. 60: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Bla▯e. Hinweis: kurzes a, dann hörst du z. → Lösung: Blatze
-  - Nr. 61: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Pli▯e!“ Hinweis: kurzes i, dann hörst du z. → Lösung: Plitze
-  - Nr. 62: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Kno▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Knotze
-  - Nr. 63: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Kro▯e!“ Hinweis: kurzes o, dann hörst du z. → Lösung: Krotze
-  - Nr. 64: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Blu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Blutze
-  - Nr. 65: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Plo▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Plocke
-  - Nr. 66: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Blo▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Blotze
-  - Nr. 67: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Kro▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Krotze
+  - Nr. 30: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Blu▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Blucke
+  - Nr. 31: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Plo▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Plocke
+  - Nr. 32: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Blo▯e!“ Hinweis: kurzes o, dann hörst du z. → Lösung: Blotze
+  - Nr. 33: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Kno▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Knotze
+  - Nr. 34: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Kno▯e!“ Hinweis: kurzes o, dann hörst du z. → Lösung: Knotze
+  - Nr. 35: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Plo▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Plocke
+  - Nr. 36: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Kro▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Krocke
+  - Nr. 37: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Knu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Knutze
+  - Nr. 38: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Plu▯e!“ Hinweis: kurzes u, dann hörst du k. → Lösung: Plucke
+  - Nr. 39: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Knu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Knutze
+  - Nr. 40: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Kro▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Krocke
+  - Nr. 41: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Blu▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Blucke
+  - Nr. 42: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Pli▯e. Hinweis: kurzes i, dann hörst du z. → Lösung: Plitze
+  - Nr. 43: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Kro▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Krocke
+  - Nr. 44: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Bla▯e. Hinweis: kurzes a, dann hörst du z. → Lösung: Blatze
+  - Nr. 45: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Knu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Knutze
+  - Nr. 46: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Pru▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Prucke
+  - Nr. 47: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Blo▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Blotze
+  - Nr. 48: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Plu▯e!“ Hinweis: kurzes u, dann hörst du z. → Lösung: Plutze
+  - Nr. 49: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Plu▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Plucke
+  - Nr. 50: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Pru▯e!“ Hinweis: kurzes u, dann hörst du k. → Lösung: Prucke
+  - Nr. 51: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Plo▯e!“ Hinweis: kurzes o, dann hörst du k. → Lösung: Plocke
+  - Nr. 52: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Kno▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Knotze
+  - Nr. 53: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Plu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Plutze
+  - Nr. 54: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Pli▯e. Hinweis: kurzes i, dann hörst du z. → Lösung: Plitze
+  - Nr. 55: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Knu▯e!“ Hinweis: kurzes u, dann hörst du z. → Lösung: Knutze
+  - Nr. 56: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Plu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Plutze
+  - Nr. 57: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Bla▯e. Hinweis: kurzes a, dann hörst du z. → Lösung: Blatze
+  - Nr. 58: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Pli▯e!“ Hinweis: kurzes i, dann hörst du z. → Lösung: Plitze
+  - Nr. 59: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Kno▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Knotze
+  - Nr. 60: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Pru▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Prucke
+  - Nr. 61: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Kro▯e!“ Hinweis: kurzes o, dann hörst du z. → Lösung: Krotze
+  - Nr. 62: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Blu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Blutze
+  - Nr. 63: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Blo▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Blotze
+  - Nr. 64: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Kro▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Krotze
+  - Nr. 65: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Kro▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Krotze
 
 ### Aufgabe kreuz
 
@@ -217,11 +215,11 @@ Nach **l, m, n, r** und nach **au, ei, eu** kommt nie tz oder ck.
 - Link zu Nummer n: `../?ck-gemischt=n&via=tutor#ck-gemischt`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Welche Buchstaben gehören in die Lücke? Die Ente will schwi▯en. Hinweis: du hörst hier m. → Lösung: schwimmen
-  - Nr. 2: Welche Buchstaben gehören in die Lücke? Die Jacke hängt am Ha▯en. Hinweis: du hörst hier k. → Lösung: Haken
+  - Nr. 2: Welche Buchstaben gehören in die Lücke? Die Jacke hängt am Ha▯en. Hinweis: langes a, dann hörst du k. → Lösung: Haken
   - Nr. 3: Welche Buchstaben gehören in die Lücke? Am Hi▯el fliegt eine Gurke. Hinweis: du hörst hier m. → Lösung: Himmel
   - Nr. 4: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Blo▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Blotze
   - Nr. 5: Welche Buchstaben gehören in die Lücke? Der Bä▯er backt Brot. Hinweis: du hörst hier k. → Lösung: Bäcker
-  - Nr. 6: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Bla▯e. Hinweis: kurzes a, dann hörst du k. → Lösung: Blacke
+  - Nr. 6: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Blu▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Blucke
   - Nr. 7: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Kna▯e!“ Hinweis: kurzes a, dann hörst du m. → Lösung: Knamme
   - Nr. 8: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Plo▯e. Hinweis: kurzes o, dann hörst du n. → Lösung: Plonne
   - Nr. 9: Welche Buchstaben gehören in die Lücke? Die Schnecke will heute re▯en. Hinweis: du hörst hier n. → Lösung: rennen
@@ -229,16 +227,16 @@ Nach **l, m, n, r** und nach **au, ei, eu** kommt nie tz oder ck.
   - Nr. 11: Welche Buchstaben gehören in die Lücke? Der Bleistift hat eine Spi▯e. Hinweis: du hörst hier z. → Lösung: Spitze
   - Nr. 12: Welche Buchstaben gehören in die Lücke? Die Hei▯ung ist warm. Hinweis: du hörst hier z. → Lösung: Heizung
   - Nr. 13: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Kro▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Krotze
-  - Nr. 14: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Plu▯e. Hinweis: kurzes u, dann hörst du m. → Lösung: Plumme
+  - Nr. 14: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Pli▯e. Hinweis: kurzes i, dann hörst du m. → Lösung: Plimme
   - Nr. 15: Welche Buchstaben gehören in die Lücke? Du darfst gern ko▯en. Hinweis: du hörst hier m. → Lösung: kommen
   - Nr. 16: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Bli▯e!“ Hinweis: kurzes i, dann hörst du m. → Lösung: Blimme
-  - Nr. 17: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Blu▯e!“ Hinweis: kurzes u, dann hörst du k. → Lösung: Blucke
+  - Nr. 17: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Plo▯e!“ Hinweis: kurzes o, dann hörst du k. → Lösung: Plocke
   - Nr. 18: Welche Buchstaben gehören in die Lücke? Die Su▯e ist heiß. Hinweis: du hörst hier p. → Lösung: Suppe
   - Nr. 19: Welche Buchstaben gehören in die Lücke? Die Ka▯e strickt eine Mütze. Hinweis: du hörst hier z. → Lösung: Katze
   - Nr. 20: Welche Buchstaben gehören in die Lücke? Meine Mu▯er liest ein Buch. Hinweis: du hörst hier t. → Lösung: Mutter
   - Nr. 21: Welche Buchstaben gehören in die Lücke? Die Mü▯e ist rot. Hinweis: du hörst hier z. → Lösung: Mütze
   - Nr. 22: Welche Buchstaben gehören in die Lücke? Die We▯e nimmt die Sandburg mit. Hinweis: du hörst hier l. → Lösung: Welle
-  - Nr. 23: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Plo▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Plocke
+  - Nr. 23: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Plu▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Plucke
   - Nr. 24: Welche Buchstaben gehören in die Lücke? Zieh deine Ja▯e an. Hinweis: du hörst hier k. → Lösung: Jacke
   - Nr. 25: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Bla▯e!“ Hinweis: kurzes a, dann hörst du z. → Lösung: Blatze
   - Nr. 26: Welche Buchstaben gehören in die Lücke? Heute will ich ba▯en. Hinweis: du hörst hier k. → Lösung: backen
@@ -249,37 +247,37 @@ Nach **l, m, n, r** und nach **au, ei, eu** kommt nie tz oder ck.
   - Nr. 31: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Blu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Blutze
   - Nr. 32: Welche Buchstaben gehören in die Lücke? Der Ze▯el klebt am Kühlschrank. Hinweis: du hörst hier t. → Lösung: Zettel
   - Nr. 33: Welche Buchstaben gehören in die Lücke? Im Hafen liegen zwei Schi▯e. Hinweis: du hörst hier f. → Lösung: Schiffe
-  - Nr. 34: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Pru▯e. Hinweis: kurzes u, dann hörst du m. → Lösung: Prumme
+  - Nr. 34: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Gro▯e. Hinweis: kurzes o, dann hörst du n. → Lösung: Gronne
   - Nr. 35: Welche Buchstaben gehören in die Lücke? Die So▯e lacht vom Himmel. Hinweis: du hörst hier n. → Lösung: Sonne
-  - Nr. 36: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Mo▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Mocke
+  - Nr. 36: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Pru▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Prucke
   - Nr. 37: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Bla▯e. Hinweis: kurzes a, dann hörst du z. → Lösung: Blatze
   - Nr. 38: Welche Buchstaben gehören in die Lücke? Der Tisch ist aus Hol▯. Hinweis: du hörst hier l und z. → Lösung: Holz
   - Nr. 39: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Pli▯e. Hinweis: kurzes i, dann hörst du z. → Lösung: Plitze
   - Nr. 40: Welche Buchstaben gehören in die Lücke? Du musst fest drü▯en. Hinweis: du hörst hier k. → Lösung: drücken
-  - Nr. 41: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Plu▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Plucke
-  - Nr. 42: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Bla▯e. Hinweis: kurzes a, dann hörst du k. → Lösung: Blacke
-  - Nr. 43: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Bla▯e!“ Hinweis: kurzes a, dann hörst du m. → Lösung: Blamme
-  - Nr. 44: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Plo▯e. Hinweis: kurzes o, dann hörst du n. → Lösung: Plonne
-  - Nr. 45: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Blu▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Blucke
-  - Nr. 46: Welche Buchstaben gehören in die Lücke? Der Ha▯er liegt in der Kiste. Hinweis: du hörst hier m. → Lösung: Hammer
-  - Nr. 47: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Blo▯e!“ Hinweis: kurzes o, dann hörst du z. → Lösung: Blotze
-  - Nr. 48: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Plu▯e. Hinweis: kurzes u, dann hörst du m. → Lösung: Plumme
-  - Nr. 49: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Kno▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Knotze
-  - Nr. 50: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Pla▯e. Hinweis: kurzes a, dann hörst du m. → Lösung: Plamme
-  - Nr. 51: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Kro▯e!“ Hinweis: kurzes o, dann hörst du k. → Lösung: Krocke
-  - Nr. 52: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Pla▯e. Hinweis: kurzes a, dann hörst du m. → Lösung: Plamme
-  - Nr. 53: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Kni▯e. Hinweis: kurzes i, dann hörst du m. → Lösung: Knimme
-  - Nr. 54: Welche Buchstaben gehören in die Lücke? Auf dem Hügel steht eine Ta▯e. Hinweis: du hörst hier n. → Lösung: Tanne
-  - Nr. 55: Welche Buchstaben gehören in die Lücke? Im Tee ist viel Zu▯er. Hinweis: du hörst hier k. → Lösung: Zucker
-  - Nr. 56: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Knu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Knutze
-  - Nr. 57: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Kru▯e. Hinweis: kurzes u, dann hörst du f. → Lösung: Kruffe
-  - Nr. 58: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Gru▯e!“ Hinweis: kurzes u, dann hörst du n. → Lösung: Grunne
-  - Nr. 59: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Gro▯e. Hinweis: kurzes o, dann hörst du m. → Lösung: Gromme
-  - Nr. 60: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Knu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Knutze
-  - Nr. 61: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Kro▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Krocke
-  - Nr. 62: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Bla▯e. Hinweis: kurzes a, dann hörst du k. → Lösung: Blacke
-  - Nr. 63: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Bli▯e. Hinweis: kurzes i, dann hörst du m. → Lösung: Blimme
-  - Nr. 64: Welche Buchstaben gehören in die Lücke? Die Ker▯e flackert. Hinweis: du hörst hier r und z. → Lösung: Kerze
-  - Nr. 65: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Pli▯e. Hinweis: kurzes i, dann hörst du z. → Lösung: Plitze
-  - Nr. 66: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Kna▯e. Hinweis: kurzes a, dann hörst du m. → Lösung: Knamme
-  - Nr. 67: Welche Buchstaben gehören in die Lücke? Auf der Karte sind zwei Kreu▯e. Hinweis: du hörst hier z. → Lösung: Kreuze
+  - Nr. 41: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Blu▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Blucke
+  - Nr. 42: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Bla▯e!“ Hinweis: kurzes a, dann hörst du m. → Lösung: Blamme
+  - Nr. 43: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Plo▯e. Hinweis: kurzes o, dann hörst du n. → Lösung: Plonne
+  - Nr. 44: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Plo▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Plocke
+  - Nr. 45: Welche Buchstaben gehören in die Lücke? Der Ha▯er liegt in der Kiste. Hinweis: du hörst hier m. → Lösung: Hammer
+  - Nr. 46: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Blo▯e!“ Hinweis: kurzes o, dann hörst du z. → Lösung: Blotze
+  - Nr. 47: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Pli▯e. Hinweis: kurzes i, dann hörst du m. → Lösung: Plimme
+  - Nr. 48: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Kno▯e. Hinweis: kurzes o, dann hörst du z. → Lösung: Knotze
+  - Nr. 49: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Pla▯e. Hinweis: kurzes a, dann hörst du m. → Lösung: Plamme
+  - Nr. 50: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Kro▯e!“ Hinweis: kurzes o, dann hörst du k. → Lösung: Krocke
+  - Nr. 51: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Pla▯e. Hinweis: kurzes a, dann hörst du m. → Lösung: Plamme
+  - Nr. 52: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Kni▯e. Hinweis: kurzes i, dann hörst du m. → Lösung: Knimme
+  - Nr. 53: Welche Buchstaben gehören in die Lücke? Auf dem Hügel steht eine Ta▯e. Hinweis: du hörst hier n. → Lösung: Tanne
+  - Nr. 54: Welche Buchstaben gehören in die Lücke? Im Tee ist viel Zu▯er. Hinweis: du hörst hier k. → Lösung: Zucker
+  - Nr. 55: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Knu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Knutze
+  - Nr. 56: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Kru▯e. Hinweis: kurzes u, dann hörst du f. → Lösung: Kruffe
+  - Nr. 57: Welche Buchstaben gehören in die Lücke? Der Zauberer ruft: „Gru▯e!“ Hinweis: kurzes u, dann hörst du n. → Lösung: Grunne
+  - Nr. 58: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Gro▯e. Hinweis: kurzes o, dann hörst du m. → Lösung: Gromme
+  - Nr. 59: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Knu▯e. Hinweis: kurzes u, dann hörst du z. → Lösung: Knutze
+  - Nr. 60: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Kro▯e. Hinweis: kurzes o, dann hörst du k. → Lösung: Krocke
+  - Nr. 61: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Blu▯e. Hinweis: kurzes u, dann hörst du k. → Lösung: Blucke
+  - Nr. 62: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Bli▯e. Hinweis: kurzes i, dann hörst du m. → Lösung: Blimme
+  - Nr. 63: Welche Buchstaben gehören in die Lücke? Die Ker▯e flackert. Hinweis: du hörst hier r und z. → Lösung: Kerze
+  - Nr. 64: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Pli▯e. Hinweis: kurzes i, dann hörst du z. → Lösung: Plitze
+  - Nr. 65: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Kna▯e. Hinweis: kurzes a, dann hörst du m. → Lösung: Knamme
+  - Nr. 66: Welche Buchstaben gehören in die Lücke? Auf der Karte sind zwei Kreu▯e. Hinweis: du hörst hier z. → Lösung: Kreuze
+  - Nr. 67: Welche Buchstaben gehören in die Lücke? Er beißt sich auf die Li▯e. Hinweis: du hörst hier p. → Lösung: Lippe

@@ -58,7 +58,7 @@ Bei Zusammensetzungen und Vorsilben zuerst an der Naht trennen.
 
 Ist ein Wort aus zwei Wörtern gebaut, trennst du an der **Naht** zwischen ihnen: **Haus-tür**, **Schul-hof**, **Baum-haus**.
 
-Auch hinter einer **Vorsilbe** darfst du trennen: **ent-kom-men**, **ver-eisen**. Die Naht gewinnt: Du trennst „vereisen“ nicht als „ve-reisen“.
+Auch hinter einer **Vorsilbe** (zum Beispiel be-, ent-, er-, auf-) darfst du trennen: **ent-kom-men**, **ver-eisen**. Die Naht gewinnt: Du trennst „vereisen“ nicht als „ve-reisen“.
 
 Erst wenn ein Teil selbst noch mehrere Silben hat, trennst du ihn nach den Regeln, die du kennst: **Haus-meis-ter**.
 
@@ -133,8 +133,7 @@ Erst wenn ein Teil selbst noch mehrere Silben hat, trennst du ihn nach den Regel
   - Nr. 2: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. beachten → Lösung: be-ach-ten
   - Nr. 3: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. aufessen → Lösung: auf-es-sen
   - Nr. 4: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Butterbrot → Lösung: But-ter-brot
-  - Nr. 5: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Turmuhr → Lösung: Turm-uhr
-  - Nr. 6: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Rotauge → Lösung: Rot-au-ge
+  - Nr. 5: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Rotauge → Lösung: Rot-au-ge
 
 ### Aufgabe baumhaus
 
@@ -157,73 +156,73 @@ Erst wenn ein Teil selbst noch mehrere Silben hat, trennst du ihn nach den Regel
   - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
 - Link zu Nummer n: `../?gemischt=n&via=tutor#gemischt`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Regenbogen → Lösung: Re-gen-bo-gen
-  - Nr. 2: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Bäcker → Lösung: Bä-cker
-  - Nr. 3: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. besuchen → Lösung: be-su-chen
+  - Nr. 1: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Verlust → Lösung: Ver-lust
+  - Nr. 2: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. backen → Lösung: ba-cken
+  - Nr. 3: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. verpacken → Lösung: ver-pa-cken
   - Nr. 4: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Fenster → Lösung: Fens-ter
   - Nr. 5: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. suchen → Lösung: su-chen
   - Nr. 6: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Städte → Lösung: Städ-te
   - Nr. 7: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. beachten → Lösung: be-ach-ten
   - Nr. 8: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Wolke → Lösung: Wol-ke
-  - Nr. 9: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Entdeckung → Lösung: Ent-de-ckung
+  - Nr. 9: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Bezahlung → Lösung: Be-zah-lung
   - Nr. 10: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. entkommen → Lösung: ent-kom-men
   - Nr. 11: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Wespe → Lösung: Wes-pe
   - Nr. 12: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Tasche → Lösung: Ta-sche
-  - Nr. 13: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. bezahlen → Lösung: be-zah-len
-  - Nr. 14: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Lampe → Lösung: Lam-pe
-  - Nr. 15: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Karotte → Lösung: Ka-rot-te
-  - Nr. 16: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Eltern → Lösung: El-tern
-  - Nr. 17: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Kuchen → Lösung: Ku-chen
-  - Nr. 18: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Gemüse → Lösung: Ge-mü-se
-  - Nr. 19: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Lehrerin → Lösung: Leh-re-rin
-  - Nr. 20: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. backen → Lösung: ba-cken
-  - Nr. 21: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. unglücklich → Lösung: un-glück-lich
-  - Nr. 22: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Igel → Lösung: Igel bleibt ganz
-  - Nr. 23: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. singen → Lösung: sin-gen
-  - Nr. 24: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Schultasche → Lösung: Schul-ta-sche
-  - Nr. 25: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Hausschuh → Lösung: Haus-schuh
+  - Nr. 13: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Lampe → Lösung: Lam-pe
+  - Nr. 14: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Ameise → Lösung: Amei-se
+  - Nr. 15: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Eltern → Lösung: El-tern
+  - Nr. 16: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Kuchen → Lösung: Ku-chen
+  - Nr. 17: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Karotte → Lösung: Ka-rot-te
+  - Nr. 18: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Lehrerin → Lösung: Leh-re-rin
+  - Nr. 19: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. entdecken → Lösung: ent-de-cken
+  - Nr. 20: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Igel → Lösung: Igel bleibt ganz
+  - Nr. 21: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. singen → Lösung: sin-gen
+  - Nr. 22: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. besuchen → Lösung: be-su-chen
+  - Nr. 23: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Regenwurm → Lösung: Re-gen-wurm
+  - Nr. 24: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Hausschuh → Lösung: Haus-schuh
+  - Nr. 25: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Entdeckung → Lösung: Ent-de-ckung
   - Nr. 26: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Ader → Lösung: Ader bleibt ganz
-  - Nr. 27: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. drücken → Lösung: drü-cken
-  - Nr. 28: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. waschen → Lösung: wa-schen
-  - Nr. 29: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Ameise → Lösung: Amei-se
+  - Nr. 27: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Brücke → Lösung: Brü-cke
+  - Nr. 28: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. drücken → Lösung: drü-cken
+  - Nr. 29: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. waschen → Lösung: wa-schen
   - Nr. 30: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Ofen → Lösung: Ofen bleibt ganz
   - Nr. 31: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Katze → Lösung: Kat-ze
-  - Nr. 32: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Winter → Lösung: Win-ter
-  - Nr. 33: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. oben → Lösung: oben bleibt ganz
-  - Nr. 34: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Butterbrot → Lösung: But-ter-brot
-  - Nr. 35: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. sinken → Lösung: sin-ken
-  - Nr. 36: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Gartenzaun → Lösung: Gar-ten-zaun
-  - Nr. 37: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Tulpe → Lösung: Tul-pe
+  - Nr. 32: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Regenbogen → Lösung: Re-gen-bo-gen
+  - Nr. 33: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Abend → Lösung: Abend bleibt ganz
+  - Nr. 34: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Esel → Lösung: Esel bleibt ganz
+  - Nr. 35: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Lesezeichen → Lösung: Le-se-zei-chen
+  - Nr. 36: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. sinken → Lösung: sin-ken
+  - Nr. 37: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Gartenzaun → Lösung: Gar-ten-zaun
   - Nr. 38: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Flasche → Lösung: Fla-sche
-  - Nr. 39: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Welle → Lösung: Wel-le
+  - Nr. 39: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Tanne → Lösung: Tan-ne
   - Nr. 40: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Karpfen → Lösung: Karp-fen
-  - Nr. 41: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Verkäuferin → Lösung: Ver-käu-fe-rin
-  - Nr. 42: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. verpacken → Lösung: ver-pa-cken
-  - Nr. 43: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Verlust → Lösung: Ver-lust
-  - Nr. 44: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Bezahlung → Lösung: Be-zah-lung
-  - Nr. 45: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Sonnenblume → Lösung: Son-nen-blu-me
+  - Nr. 41: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. unglücklich → Lösung: un-glück-lich
+  - Nr. 42: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. verkaufen → Lösung: ver-kau-fen
+  - Nr. 43: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Entwurf → Lösung: Ent-wurf
+  - Nr. 44: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Butterbrot → Lösung: But-ter-brot
+  - Nr. 45: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Sauberkeit → Lösung: Sau-ber-keit
   - Nr. 46: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Helden → Lösung: Hel-den
-  - Nr. 47: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Sauberkeit → Lösung: Sau-ber-keit
-  - Nr. 48: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Regenwurm → Lösung: Re-gen-wurm
-  - Nr. 49: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. erinnern → Lösung: er-in-nern
-  - Nr. 50: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Apfelbaum → Lösung: Ap-fel-baum
+  - Nr. 47: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Verkäuferin → Lösung: Ver-käu-fe-rin
+  - Nr. 48: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. erinnern → Lösung: er-in-nern
+  - Nr. 49: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Apfelbaum → Lösung: Ap-fel-baum
+  - Nr. 50: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Bäcker → Lösung: Bä-cker
   - Nr. 51: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Zucker → Lösung: Zu-cker
-  - Nr. 52: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Abend → Lösung: Abend bleibt ganz
-  - Nr. 53: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. verkaufen → Lösung: ver-kau-fen
-  - Nr. 54: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Bücher → Lösung: Bü-cher
+  - Nr. 52: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Schultasche → Lösung: Schul-ta-sche
+  - Nr. 53: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Leberwurst → Lösung: Le-ber-wurst
+  - Nr. 54: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Sonnenblume → Lösung: Son-nen-blu-me
   - Nr. 55: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. machen → Lösung: ma-chen
-  - Nr. 56: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Entwurf → Lösung: Ent-wurf
-  - Nr. 57: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Kiste → Lösung: Kis-te
-  - Nr. 58: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. entdecken → Lösung: ent-de-cken
-  - Nr. 59: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. üben → Lösung: üben bleibt ganz
-  - Nr. 60: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. sitzen → Lösung: sit-zen
-  - Nr. 61: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Ufer → Lösung: Ufer bleibt ganz
-  - Nr. 62: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. rennen → Lösung: ren-nen
-  - Nr. 63: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Turmuhr → Lösung: Turm-uhr
-  - Nr. 64: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Brücke → Lösung: Brü-cke
-  - Nr. 65: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Tintenfisch → Lösung: Tin-ten-fisch
-  - Nr. 66: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. lachen → Lösung: la-chen
-  - Nr. 67: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Leberwurst → Lösung: Le-ber-wurst
+  - Nr. 56: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Tulpe → Lösung: Tul-pe
+  - Nr. 57: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Heimweg → Lösung: Heim-weg
+  - Nr. 58: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Kiste → Lösung: Kis-te
+  - Nr. 59: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. verstecken → Lösung: ver-ste-cken
+  - Nr. 60: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Winter → Lösung: Win-ter
+  - Nr. 61: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. oben → Lösung: oben bleibt ganz
+  - Nr. 62: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Bücher → Lösung: Bü-cher
+  - Nr. 63: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. üben → Lösung: üben bleibt ganz
+  - Nr. 64: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Ufer → Lösung: Ufer bleibt ganz
+  - Nr. 65: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. lachen → Lösung: la-chen
+  - Nr. 66: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Welle → Lösung: Wel-le
+  - Nr. 67: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Tintenfisch → Lösung: Tin-ten-fisch
 
 ### Aufgabe stellen-zahl
 

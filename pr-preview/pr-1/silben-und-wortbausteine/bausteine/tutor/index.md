@@ -56,8 +56,8 @@ Wörter sind aus **Bausteinen** gebaut. „Spielen“ hat zwei Teile: Ein Teil s
 
 ### Vier Arten von Bausteinen
 
-- Der **Stamm** trägt die Bedeutung. Er steckt in verwandten Wörtern: **Kauf**, **kauf**en, ver**käuf**lich. Manchmal ändert sich dabei a zu ä.
-- Eine **Vorsilbe** steht vor dem Stamm: **ver**-, **be**-, **ent**-, **un**-.
+- Der **Stamm** trägt die Bedeutung. Er steckt in verwandten Wörtern: **Kauf**, **kauf**en, ver**käuf**lich. Manchmal ändert sich dabei a zu ä oder au zu äu.
+- Eine **Vorsilbe** steht vor dem Stamm: **ver**-, **be**-, **ent**-, **er**-, **auf**-, **un**-.
 - Eine **Nachsilbe** steht hinter dem Stamm und macht oft ein neues Wort: -**ung**, -**heit**, -**keit**, -**lich**, -**ig**, -**bar**, -**er**, -**in**, -**chen**.
 - Eine **Endung** steht ganz am Schluss und passt das Wort in den Satz: du lauf-**st**, die Kind-**er**.
 
@@ -125,7 +125,7 @@ Interaktiv: Zwei Wörter mit Bausteinen: Lehr (Stamm), er (Nachsilbe), in (Nachs
 - Aufgabe: Welches Wort hat denselben Stamm?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: backen – Bäcker; fahren – Fähre; wohnen – bewohnbar; kaufen – Verkäufer
-- Erklärung: Der Stamm trägt die Bedeutung. Dabei kann a zu ä werden.
+- Erklärung: Der Stamm trägt die Bedeutung. Dabei kann a zu ä werden und au zu äu.
 - Link: [../?via=tutor#stamm-finden](../?via=tutor#stamm-finden)
 
 ### Aufgabe vorsilbe

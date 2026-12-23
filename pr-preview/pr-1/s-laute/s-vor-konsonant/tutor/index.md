@@ -113,18 +113,18 @@ Aber: Der **Stamm** behält seine Schreibung. Von **küssen** kommt **du küsst*
   - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
 - Link zu Nummer n: `../?vor-ueben=n&via=tutor#vor-ueben`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welche Buchstaben gehören in die Lücke? Du kü▯t den Frosch. Hinweis: das s zischt; das Wort kommt von küssen. → Lösung: küsst
+  - Nr. 1: Welche Buchstaben gehören in die Lücke? Du kü▯t den Frosch. Hinweis: das s zischt. → Lösung: küsst
   - Nr. 2: Welche Buchstaben gehören in die Lücke? Ein A▯t liegt im Weg. Hinweis: das s zischt, danach kommt noch ein t. → Lösung: Ast
-  - Nr. 3: Welche Buchstaben gehören in die Lücke? Die Kuh fri▯t Gras. Hinweis: das s zischt; das Wort kommt von fressen. → Lösung: frisst
+  - Nr. 3: Welche Buchstaben gehören in die Lücke? Die Kuh fri▯t Gras. Hinweis: das s zischt. → Lösung: frisst
   - Nr. 4: Welche Buchstaben gehören in die Lücke? Die We▯pe sitzt am Saft. Hinweis: das s zischt, danach kommt noch ein p. → Lösung: Wespe
   - Nr. 5: Welche Buchstaben gehören in die Lücke? Die Vögel bauen Ne▯ter. Hinweis: das s zischt, danach kommt noch ein t. → Lösung: Nester
   - Nr. 6: Welche Buchstaben gehören in die Lücke? Das Fen▯ter ist offen. Hinweis: das s zischt, danach kommt noch ein t. → Lösung: Fenster
-  - Nr. 7: Welche Buchstaben gehören in die Lücke? Sie mi▯t den Tisch. Hinweis: das s zischt; das Wort kommt von messen. → Lösung: misst
-  - Nr. 8: Welche Buchstaben gehören in die Lücke? Er lä▯t den Drachen los. Hinweis: das s zischt; das Wort kommt von lassen. → Lösung: lässt
-  - Nr. 9: Welche Buchstaben gehören in die Lücke? Du i▯t eine Gurke. Hinweis: das s zischt; das Wort kommt von essen. → Lösung: isst
+  - Nr. 7: Welche Buchstaben gehören in die Lücke? Sie mi▯t den Tisch. Hinweis: das s zischt. → Lösung: misst
+  - Nr. 8: Welche Buchstaben gehören in die Lücke? Er lä▯t den Drachen los. Hinweis: das s zischt. → Lösung: lässt
+  - Nr. 9: Welche Buchstaben gehören in die Lücke? Du i▯t eine Gurke. Hinweis: das s zischt. → Lösung: isst
   - Nr. 10: Welche Buchstaben gehören in die Lücke? In der Ki▯te liegen Socken. Hinweis: das s zischt, danach kommt noch ein t. → Lösung: Kiste
   - Nr. 11: Welche Buchstaben gehören in die Lücke? Die La▯t ist schwer. Hinweis: das s zischt, danach kommt noch ein t. → Lösung: Last
-  - Nr. 12: Welche Buchstaben gehören in die Lücke? Der Hut pa▯t dem Huhn. Hinweis: das s zischt; das Wort kommt von passen. → Lösung: passt
+  - Nr. 12: Welche Buchstaben gehören in die Lücke? Der Hut pa▯t dem Huhn. Hinweis: das s zischt. → Lösung: passt
 
 ### Aufgabe kuesst
 
@@ -172,7 +172,7 @@ Aber: Der **Stamm** behält seine Schreibung. Von **küssen** kommt **du küsst*
   - Nr. 9: Welche Buchstaben gehören in die Lücke? In der Ki▯te liegen Socken. Hinweis: das s zischt, danach kommt noch ein t. → Lösung: Kiste
   - Nr. 10: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Knau▯e. Hinweis: Zwielaut au, das s zischt. → Lösung: Knauße
   - Nr. 11: Welche Buchstaben gehören in die Lücke? Oma gibt mir einen Ku▯. Hinweis: am Wortende zischt es. → Lösung: Kuss
-  - Nr. 12: Welche Buchstaben gehören in die Lücke? Der Hut pa▯t dem Huhn. Hinweis: das s zischt; das Wort kommt von passen. → Lösung: passt
+  - Nr. 12: Welche Buchstaben gehören in die Lücke? Der Hut pa▯t dem Huhn. Hinweis: das s zischt. → Lösung: passt
   - Nr. 13: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Plau▯e. Hinweis: Zwielaut au, das s zischt. → Lösung: Plauße
   - Nr. 14: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Plu▯e. Hinweis: kurzes u, das s zischt. → Lösung: Plusse
   - Nr. 15: Welche Buchstaben gehören in die Lücke? Das Hau▯ hat ein rotes Dach. Hinweis: am Wortende zischt es. → Lösung: Haus
@@ -201,11 +201,11 @@ Aber: Der **Stamm** behält seine Schreibung. Von **küssen** kommt **du küsst*
   - Nr. 38: Welche Buchstaben gehören in die Lücke? Frösche wollen nicht kü▯en. Hinweis: das s zischt. → Lösung: küssen
   - Nr. 39: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Kni▯e. Hinweis: kurzes i, das s zischt. → Lösung: Knisse
   - Nr. 40: Welche Buchstaben gehören in die Lücke? Auf dem Mond wohnt eine Kno▯e. Hinweis: langes o, das s zischt. → Lösung: Knoße
-  - Nr. 41: Welche Buchstaben gehören in die Lücke? Sie mi▯t den Tisch. Hinweis: das s zischt; das Wort kommt von messen. → Lösung: misst
+  - Nr. 41: Welche Buchstaben gehören in die Lücke? Sie mi▯t den Tisch. Hinweis: das s zischt. → Lösung: misst
   - Nr. 42: Welche Buchstaben gehören in die Lücke? Unsere Kla▯e hat 24 Kinder. Hinweis: das s zischt. → Lösung: Klasse
   - Nr. 43: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Blu▯e. Hinweis: langes u, das s zischt. → Lösung: Bluße
   - Nr. 44: Welche Buchstaben gehören in die Lücke? Heute ist es drau▯en kalt. Hinweis: das s zischt. → Lösung: draußen
-  - Nr. 45: Welche Buchstaben gehören in die Lücke? Du kü▯t den Frosch. Hinweis: das s zischt; das Wort kommt von küssen. → Lösung: küsst
+  - Nr. 45: Welche Buchstaben gehören in die Lücke? Du kü▯t den Frosch. Hinweis: das s zischt. → Lösung: küsst
   - Nr. 46: Welche Buchstaben gehören in die Lücke? Das Tor ist aus Ei▯en. Hinweis: das s summt. → Lösung: Eisen
   - Nr. 47: Welche Buchstaben gehören in die Lücke? Im Keller steht eine alte Pla▯e. Hinweis: kurzes a, das s zischt. → Lösung: Plasse
   - Nr. 48: Welche Buchstaben gehören in die Lücke? Ein Fantasietier heißt Blu▯e. Hinweis: kurzes u, das s zischt. → Lösung: Blusse

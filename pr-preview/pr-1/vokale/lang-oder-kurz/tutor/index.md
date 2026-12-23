@@ -152,8 +152,8 @@ Manchmal ist es anders: **Mond** und **Wüs**-te haben eine geschlossene Silbe u
   - ✗ Insel – In-sel: Nach dem i steht noch ein n in der Silbe.
   - ✓ Nase – Na-se: Die Silbe endet mit dem a.
   - ✗ Winter – Win-ter: geschlossen, also kurz.
-  - ✓ Ofen – O-fen: offen, also lang.
-- Lösung: Igel; Nase; Ofen
+  - ✓ Esel – E-sel: offen, also lang.
+- Lösung: Igel; Nase; Esel
 - Erklärung: Achte darauf, wo die erste Silbe endet.
 - Link: [../?via=tutor#lang-finden](../?via=tutor#lang-finden)
 
