@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "strand": "deutsch/schreiben",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "silben-und-wortbausteine/boegen/",
+      "title": "Silbenbögen setzen",
+      "competencies": [
+        "silben-und-wortbausteine"
+      ]
+    }
+  ]
+}
