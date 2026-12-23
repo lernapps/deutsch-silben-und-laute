@@ -1,0 +1,107 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das summende s
+description: Ein s, das summt, schreibst du mit einem s.
+competencies:
+  - s-laute
+scope: Summendes s schreibt man mit s.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: >-
+          Sprich **Riese** und halte dabei die Finger an den Hals. Beim s summt es. Sprich nun **reißen**. Da zischt
+          es nur.
+
+
+          Hörst du keinen Unterschied? Das ist in manchen Gegenden so. Dann nimm das Zeichen **summt** oder
+          **zischt** neben dem Hinweis: Es sagt dir, wie das s klingt.
+      - type: vue-component
+        id: summt-start
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - s-summt
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: s
+              seed: 1
+          rejected:
+            - answer: ss
+              seed: 1
+  - type: section
+    id: regel
+    title: Summt es, schreibst du s
+    blocks:
+      - type: text
+        text: >-
+          Ein **summendes** s steht immer als **s**: Na-**s**e, Wie-**s**e, le-**s**en, Ei-**s**en.
+
+
+          Ein summendes s wird nie verdoppelt und nie als ß geschrieben. Ein **zischendes** s zwischen zwei Vokalen
+          schreibst du anders: ss oder ß. Das lernst du auf der nächsten Seite.
+      - type: definition
+        term: summendes s
+        explanation: Ein summendes s klingt weich, man spürt die Stimme am Hals, wie in Riese.
+      - type: definition
+        term: zischendes s
+        explanation: Ein zischendes s klingt scharf, die Stimme ist aus, wie in reißen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: riese
+        text: Welches Wort hat ein summendes s?
+        options:
+          - text: Tasse
+            correct: false
+            info: "Hier zischt es: Tasse."
+          - text: Fuß
+            correct: false
+            info: "Hier zischt es: Fuß."
+          - text: Besen
+            correct: true
+            info: "Be-sen: Das s summt."
+        explanation: Ein summendes s steht immer als s.
+      - type: vue-component
+        id: summt-ueben
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - s-summt
+          ohne:
+            - riese
+            - nase
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: s
+              seed: 1
+          rejected:
+            - answer: ss
+              seed: 1
+      - type: true-false
+        id: summt-ss
+        text: Ein summendes s kann mit ß geschrieben werden.
+        answer: false
+        explanation: Nein. Summt es, schreibst du s.
+      - type: matching
+        id: klang
+        text: Ordne zu.
+        pairs:
+          - left: Rose
+            right: summt
+          - left: Straße
+            right: zischt
+        explanation: Bei Rose summt das s, bei Straße zischt es.

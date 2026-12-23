@@ -3,8 +3,8 @@
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
 phase: code
-prePushFailures: 0
-failedChecks: { checks-pass: 3 }
+prePushFailures: 1
+failedChecks: { checks-pass: 4 }
 ---
 
 # Plan: deutsch-silben-und-laute, first version

@@ -1,0 +1,140 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: ss oder ß?
+description: "Zischendes s zwischen Vokalen: nach kurzem Vokal ss, nach langem Vokal und Zwielaut ß."
+competencies:
+  - s-laute
+scope: "Zischendes s zwischen Vokalen: ss nach kurzem Vokal, ß nach langem Vokal oder Zwielaut."
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: In **Wasser** und in **Straße** zischt das s. Trotzdem schreibst du es verschieden. Probier es.
+      - type: vue-component
+        id: ss-start
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - s-ss
+            - s-sz
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: ß
+              seed: 1
+          rejected:
+            - answer: ßß
+              seed: 1
+  - type: section
+    id: regel
+    title: Zwei Fragen
+    blocks:
+      - type: text
+        text: >-
+          Frag der Reihe nach:
+
+
+          1. **Summt** das s? Dann **s**.
+
+          2. Es **zischt**. Ist der Vokal davor **kurz**? Dann **ss**: Ta**ss**e, ku**ss**en.
+
+          3. Es zischt und davor steht ein **langer** Vokal oder ein **Zwielaut** (au, ei, eu)? Dann **ß**:
+          Stra**ß**e, drau**ß**en, hei**ß**en.
+
+
+          Das ß ist ein Zeichen für ein zischendes s nach lang oder Zwielaut. Nach kurzem Vokal steht es nie.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: strasse
+        text: Warum schreibst du „Straße“ mit ß?
+        options:
+          - text: Weil das a kurz ist.
+            correct: false
+            info: "Das a ist lang: Stra-ße."
+          - text: Weil das s zischt und davor ein langer Vokal steht.
+            correct: true
+            info: "Zischt und lang: ß."
+          - text: Weil das s summt.
+            correct: false
+            info: Summt es, wäre es s.
+        explanation: Erst Klang prüfen, dann Vokallänge.
+      - type: vue-component
+        id: ss-ueben
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - s-ss
+            - s-sz
+          fantasiearten:
+            - ss
+            - sz
+          fantasiesaetze: &a1
+            - Ein Fantasietier heißt {w}.
+            - Auf dem Mond wohnt eine {w}.
+            - "Der Zauberer ruft: „{w}!“"
+            - Im Keller steht eine alte {w}.
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+          fantasie:
+            data: fantasie
+        examples:
+          accepted:
+            - answer: ß
+              seed: 1
+          rejected:
+            - answer: ßß
+              seed: 1
+      - type: multiple-choice
+        id: sz-waehlen
+        text: Welche Wörter schreibt man mit **ß**?
+        options:
+          - text: drau▯en (hinaus)
+            correct: true
+            info: Zwielaut au.
+          - text: Ta▯e
+            correct: false
+            info: "Kurzes a: ss."
+          - text: flie▯en
+            correct: true
+            info: Langes i (ie), zischt.
+          - text: kü▯en
+            correct: false
+            info: "Kurzes ü: ss."
+        explanation: "Kurz: ss. Lang oder Zwielaut: ß."
+      - type: vue-component
+        id: ss-gemischt
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - s-ss
+            - s-sz
+            - s-summt
+          fantasiearten:
+            - ss
+            - sz
+          fantasiesaetze: *a1
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+          fantasie:
+            data: fantasie
+        examples:
+          accepted:
+            - answer: ss
+              seed: 1
+          rejected:
+            - answer: s
+              seed: 1

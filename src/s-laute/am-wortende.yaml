@@ -1,0 +1,126 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Am Wortende
+description: "Am Wortende zischt jedes s: Verlängern zeigt, ob s, ss oder ß."
+competencies:
+  - s-laute
+scope: s-Laut am Wortende über die Verlängerung entscheiden.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text:
+          "**Haus**, **Fluss** und **Fuß** enden alle mit einem zischenden Laut. Am Ende hörst du keinen Unterschied.
+          Was hilft? Schau auf die längere Form."
+      - type: vue-component
+        id: ende-start
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - s-ende
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: ß
+              seed: 1
+          rejected:
+            - answer: ßß
+              seed: 1
+  - type: section
+    id: regel
+    title: Verlängern
+    blocks:
+      - type: text
+        text: |-
+          Bilde eine längere Form (Mehrzahl oder mit -er): **Haus – Häuser**, **Fluss – Flüsse**, **Fuß – Füße**.
+
+          Dann entscheidest du wie vorher:
+
+          - Summt es in der langen Form, schreibst du **s**: Häu**s**er → Hau**s**.
+          - Zischt es und der Vokal ist kurz: **ss**: Flü**ss**e → Flu**ss**.
+          - Zischt es nach langem Vokal oder Zwielaut: **ß**: Fü**ß**e → Fu**ß**, hei**ß**er → hei**ß**.
+      - type: note
+        title: Merkkasten
+        blocks:
+          - type: text
+            text:
+              "Ein paar kurze Wörter enden nur auf **s**: **bis**, **was**, **Bus**, **das**. Auch die Nachsilbe **-nis**
+              hat nur ein s: Zeugni**s**."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: glas
+        text: Warum schreibst du „Glas“ mit s?
+        options:
+          - text: Weil der Vokal kurz ist.
+            correct: false
+            info: Das a ist lang.
+          - text: Weil man am Ende immer s schreibt.
+            correct: false
+            info: „Fuß“ endet nicht auf s.
+          - text: Weil das s in „Gläser“ summt.
+            correct: true
+            info: Die lange Form zeigt es.
+        explanation: Verlängern, dann hinhören.
+      - type: vue-component
+        id: ende-ueben
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - s-ende
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: ß
+              seed: 1
+          rejected:
+            - answer: ßß
+              seed: 1
+      - type: matching
+        id: probe
+        text: Welche lange Form hilft?
+        pairs:
+          - left: Gras
+            right: Gräser
+          - left: Kuss
+            right: Küsse
+          - left: groß
+            right: größer
+        explanation: Ein verwandtes längeres Wort zeigt den Klang.
+      - type: true-false
+        id: bis
+        text: Du schreibst „bis“ mit einem s.
+        answer: true
+        explanation: „bis“ ist ein Merkwort.
+      - type: vue-component
+        id: ende-gemischt
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - s-ende
+            - s-ss
+            - s-sz
+            - s-summt
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: ß
+              seed: 1
+          rejected:
+            - answer: ßß
+              seed: 1

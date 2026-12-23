@@ -9,13 +9,14 @@ intro: |
   Die App stellt dir immer neue Wörter. Manche Sätze sind ein bisschen verrückt, und manche Wörter gibt es gar nicht.
   Das ist Absicht: Die Regeln gelten auch dort, wo du ein Wort noch nie gesehen hast.
 languages: [de]
-chapters: [silben-und-wortbausteine, trennen, vokale]
+chapters: [silben-und-wortbausteine, trennen, vokale, s-laute]
 scope:
   text: |
     Wörter in Sprechsilben und Wortbausteine (Vorsilbe, Stamm, Nachsilbe, Endung) zerlegen. Jede Silbe hat einen
     Vokal, Umlaut oder Zwielaut als Kern.
     Wörter am Zeilenende trennen.
     Lange und kurze Vokale: Doppelkonsonant, ck, tz, ie, h, Doppelvokal.
+    Die s-Laute: s, ss oder ß.
   out:
     - Fremdwörter mit eigener Schreibung
     - Wortfamilien und Ableitungen als Rechtschreibstrategie
