@@ -5,59 +5,56 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Silben und Laute“ (Strang `deutsch/schreiben`, nur Deutsch). Auftrag: lernapps/apps#1480, E05 im Epic #488 (Spiegel in lernapps/app-templates, Branch konzepte/deutsch, `docs/konzepte/epic/`).
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Deutsch als Muttersprache, Richtstufe 5-6 der Lernlandkarte Deutsch (https://lernapps.net/apps/map/deutsch/). Titel und Texte nennen keine Klassenstufe. Rechtschreibung und Worttrennung nach dem Amtlichen Regelwerk (2024, §§ 1-12, 23-25, 85-90) und seinem Wörterverzeichnis; Fachausdrücke wie in den KMK-Bildungsstandards.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+- Kapitel `silben-und-wortbausteine`: `silben-und-wortbausteine` – „Ich kann Wörter in Silben und Bausteine zerlegen, um sie richtig zu schreiben.“ (Seiten `boegen`, `bausteine`, `silben-und-bausteine`)
+- Kapitel `trennen`: `silbentrennung` – „Ich kann Wörter am Zeilenende richtig trennen.“ (`zwischen-den-boegen`, `zusammen-bleiben`, `zusammengesetzt`)
+- Kapitel `vokale`: `dehnung` – „… langem Vokal … Dehnungs-h, ie und Doppelvokal.“ (`lang-oder-kurz`, `lang-ohne-zeichen`, `h-und-doppelvokal`); `schaerfung` – „… kurzem Vokal … doppeltem Konsonanten, ck und tz.“ (`doppelt`, `ck-und-tz`)
+- Kapitel `s-laute`: `s-laute` – „Ich kann entscheiden, ob ich s, ss oder ß schreibe.“ (`summt`, `ss-oder-sz`, `am-wortende`, `s-vor-konsonant`)
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Jede Seite: Sektion `einstieg` („Probier es aus“: zuerst eine `SilbenBogen`-Aufgabe), `regel` (Text, Figur oder `SilbenBogenAnzeige`, Definitionen), `uebung` (mindestens vier Übungen aus zwei Arten, mindestens eine feste Frage). Seiten in Reihenfolge wie oben. Die letzte Seite jedes Kapitels endet mit `schreiben` (`open-task` mit Checkliste und Musterlösung), die letzte Seite der App zusätzlich mit einer offenen Aufgabe über alles. Keine recap-Seiten.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Silbe (Sprechsilbe), Bogen, betonte Silbe, Kern (Vokal, Umlaut, Zwielaut), offen, geschlossen, lang, kurz, Gelenk, Konsonant, Vokal, Zwielaut, Vorsilbe, Stamm, Nachsilbe, Endung, Trennstrich, Dehnungs-h, silbentrennendes h, Doppelvokal, summt, zischt. Anrede „du“, einfache Sprache.
+
+Regeln: „offen heißt lang“ immer als „meist“; ch, sch, ng werden nie verdoppelt; la-chen, Ta-sche, Wüs-te, Mond stehen im Merkkasten, nie in Aufgaben. Sprechsilbe und Trennung sind zweierlei: das Gelenk zeigen nur die Bögen, Trennaufgaben folgen dem Regelwerk (Zu-cker, Kat-ze). Kein Ton: keine Aufgabe verlangt Hören; bei s-Lauten steht „summt“ oder „zischt“ als Zeichen an der Aufgabe.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+Alle im Modul `SilbenBogen` (Modus = Prop `modus`), Wörter aus `src/data/woerter.yaml`, Auswahl über `gruppen`, ausgedachte Wörter über `fantasie` (Logik `Wortkasten.ts`, `ziehe`):
+
+- `silben`: Bögen setzen (Grenzen antippen).
+- `bausteine`: Grenzen setzen und jede Art wählen.
+- `trennen`: alle erlaubten Trennstellen; `aufgabe: zeile` = ein Trennstrich im Satz am Zeilenende, jede erlaubte Stelle gilt.
+- `vokal`: betonte Silbe offen/geschlossen und Vokal lang/kurz.
+- `luecke`: Buchstaben tippen; Hinweis nennt Laut und Länge, nie die Schreibung.
+
+`reason` nennt Probe oder Regel (Vorlagen in `src/data/meldungen.yaml`), nie die Lösung.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+`SilbenBogenAnzeige` (Wörter als Bögen mit Bausteinen, ohne Antwort). Betonte Silbe: dicker Bogen; langer Vokal Strich darunter, kurzer Punkt; Gelenk: die Bögen überlappen. Farbe trägt nie allein eine Bedeutung. Alt-/nojs-Text nennt Silben und Zeichen.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Amtliches Regelwerk 2024 samt Wörterverzeichnis, Kopie beim MK Niedersachsen: https://www.mk.niedersachsen.de/download/133486/Regeln_und_Woerterverzeichnis_Aktualisierte_Fassung_des_amtlichen_Regelwerks_entsprechend_den_Empfehlungen_des_Rats_fuer_deutsche_Rechtschreibung_2024.pdf (die Adresse auf rechtschreibrat.com antwortete mit 404). Lernlandkarte Deutsch. Sätze sind selbst geschrieben, keine Texte Dritter.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Wörter in `src/data/woerter.yaml` mit Gruppe ergänzen (Silben, betonte Silbe, Länge, Art, Bausteine, Lücke, Hinweis); jedes Wort am Wörterverzeichnis prüfen.
+2. Test in `SilbenBogen.test.ts` läuft über alle Wörter.
+3. Seite nach dem Muster von `src/silben-und-wortbausteine/boegen.yaml`; `examples` je Komponente mit `seed` aus `solution`/`wrong`.
+4. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+None yet.
