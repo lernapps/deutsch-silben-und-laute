@@ -203,9 +203,10 @@ export function reason(task: Task, answer: Answer, props: Props, _lang?: string)
     const rechts = task.wort.slice(falsch);
     if (links.length === 1 || rechts.length === 1) return m("trennen.einzel");
     // ch, sch und ck gehören zusammen
-    const zerrissen = (links.endsWith("c") && /^[hk]/.test(rechts)) || (links.endsWith("s") && rechts.startsWith("ch"));
+    const zerrissen =
+      (links.endsWith("c") && rechts.startsWith("h")) || (links.endsWith("s") && rechts.startsWith("ch"));
     if (zerrissen) return m("trennen.zusammen");
-    if (links.endsWith("ck")) return m("trennen.ck");
+    if (links.endsWith("ck") || (links.endsWith("c") && rechts.startsWith("k"))) return m("trennen.ck");
     return m("trennen.stelle", { links, rechts });
   }
   if (task.modus === "vokal" && typeof answer === "object" && "silbe" in answer) {
@@ -217,6 +218,7 @@ export function reason(task: Task, answer: Answer, props: Props, _lang?: string)
     return m("bausteine.art");
   }
   if (task.modus === "luecke" && typeof answer === "string") {
+    if (answer.trim().toLowerCase() === task.luecke?.loesung.toLowerCase()) return m("luecke.gross");
     const gruppe = task.luecke?.gruppe ?? "";
     return m(`luecke.${gruppe}`) ?? m("luecke.anders");
   }

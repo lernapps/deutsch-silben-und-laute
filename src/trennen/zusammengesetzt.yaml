@@ -22,11 +22,13 @@ blocks:
             data: woerter
           texte:
             data: meldungen
+          ohne: [haustuer, freibad, schulhof, baumhaus, vereisen, hausmeister]
         examples:
           accepted:
             - answer:
                 - 2
-                - 5
+                - 4
+                - 7
               seed: 1
           rejected:
             - answer:
@@ -60,17 +62,17 @@ blocks:
     blocks:
       - type: single-choice
         id: vereisen
-        text: "Ein Schild warnt: „Die Brücke kann ver-eisen.“ Warum steht der Strich dort?"
+        text: Auf einem Schild steht am Zeilenende „un-echt“. Warum steht der Strich dort?
         options:
-          - text: Weil e und i nie zusammen stehen.
+          - text: Weil c und h nie in der ersten Silbe stehen.
             correct: false
-            info: „ei“ ist ein ganz normaler Laut, zum Beispiel in „Eis“.
-          - text: Weil hinter der Vorsilbe „ver“ die Naht ist.
+            info: In „Dach“ stehen c und h in derselben Silbe wie das a.
+          - text: Weil hinter der Vorsilbe „un“ die Naht ist.
             correct: true
-            info: "ver + eisen: An der Naht trennst du zuerst."
-          - text: Weil man nach jedem r trennt.
+            info: "un + echt: An der Naht trennst du zuerst."
+          - text: Weil man nach jedem n trennt.
             correct: false
-            info: "Das stimmt nicht: Bei „Karte“ trennst du Kar-te, weil r zur ersten Silbe gehört."
+            info: "Das stimmt nicht: Bei „Tante“ trennst du Tan-te, und bei „Sonne“ zwischen den beiden n."
         explanation: Die Naht zwischen Vorsilbe und Stamm gewinnt.
       - type: vue-component
         id: naht-ueben
@@ -83,11 +85,13 @@ blocks:
             data: woerter
           texte:
             data: meldungen
+          ohne: [haustuer, freibad, schulhof, baumhaus, vereisen, hausmeister]
         examples:
           accepted:
             - answer:
                 - 2
-                - 5
+                - 4
+                - 7
               seed: 1
           rejected:
             - answer:
@@ -95,17 +99,17 @@ blocks:
               seed: 1
       - type: single-choice
         id: baumhaus
-        text: Welche Trennung ist richtig?
+        text: Wie trennst du „Turmuhr“?
         options:
-          - text: Bau-mhaus
+          - text: Tur-muhr
             correct: false
-            info: „Baum“ ist ein eigenes Wort. Das m gehört zu „Baum“.
-          - text: Baum-haus
+            info: "„Turm“ ist ein eigenes Wort. Das m gehört dazu."
+          - text: Turm-uhr
             correct: true
-            info: An der Naht zwischen „Baum“ und „Haus“.
-          - text: Baumh-aus
+            info: An der Naht zwischen „Turm“ und „Uhr“.
+          - text: Turmu-hr
             correct: false
-            info: Die Naht liegt vor dem h, denn „Haus“ beginnt mit h.
+            info: Die Naht liegt vor dem u, denn „Uhr“ beginnt mit u.
         explanation: Suche zuerst die beiden Wörter.
       - type: vue-component
         id: gemischt
@@ -122,10 +126,11 @@ blocks:
             data: woerter
           texte:
             data: meldungen
+          ohne: [haustuer, freibad, schulhof, baumhaus, vereisen, hausmeister]
         examples:
           accepted:
             - answer:
-                - 3
+                - 4
               seed: 1
           rejected:
             - answer:
@@ -133,13 +138,13 @@ blocks:
               seed: 1
       - type: number
         id: stellen-zahl
-        text: Wie viele Trennstellen hat „Hausmeister“?
+        text: Wie viele Trennstellen hat „Schultasche“?
         answer: 2
         tolerance: 0
-        explanation: "Haus-meis-ter: eine an der Naht, eine in „Meister“."
+        explanation: "Schul-ta-sche: eine an der Naht, eine in „Tasche“."
         mistakes:
           - answer: 1
-            message: "Sieh dir auch „Meister“ an: Es hat zwei Silben."
+            message: "Sieh dir auch den zweiten Teil an: Er hat zwei Silben."
       - type: vue-component
         id: zeile-gemischt
         component: SilbenBogen
@@ -152,12 +157,13 @@ blocks:
           aufgabe: zeile
           rahmen:
             - Auf dem Zettel steht das Wort {w}.
-            - Mitten am Zeilenende kommt {w}.
+            - Am Ende der Zeile steht {w}.
             - Heute übt die Klasse das Wort {w}.
           woerter:
             data: woerter
           texte:
             data: meldungen
+          ohne: [haustuer, freibad, schulhof, baumhaus, vereisen, hausmeister]
         examples:
           accepted:
             - answer:

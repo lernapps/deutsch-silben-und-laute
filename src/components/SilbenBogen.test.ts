@@ -84,14 +84,14 @@ test("Jedes Wort: Silben ergeben das Wort, Lücken passen, betonte Silbe gibt es
   }
 });
 
-test("Ausgedachte Wörter: die Schreibung folgt dem Bauplan", () => {
-  expect(fantasie.length).toBe(6);
+test("Ausgedachte Wörter: jedes Wort der Liste passt zu seiner Schreibung und zum Hinweis", () => {
+  expect(fantasie.length).toBeGreaterThan(0);
   for (const plan of fantasie) {
-    const next = zufall(7);
-    for (let i = 0; i < 1000; i++) {
-      const f = erfinde(plan, next);
-      expect(f.vorne + f.loesung + f.hinten).toBe(f.wort);
+    for (const wort of plan.woerter) {
+      const f = erfinde({ art: plan.art, woerter: [wort] }, zufall(1));
+      expect(f.vorne + f.loesung + f.hinten).toBe(wort);
       expect(f.hinweis.replaceAll("dann ", "")).not.toContain(f.loesung);
+      expect(woerter.map((w) => w.wort)).not.toContain(wort);
     }
   }
 });

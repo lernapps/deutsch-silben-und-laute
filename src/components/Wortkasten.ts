@@ -48,18 +48,7 @@ export type Wort = {
   luecken?: Luecke[];
 };
 
-export type Bauplan = {
-  /** doppelt, ck, tz, ie, ss oder sz. @verbatim */
-  art: string;
-  /** @verbatim */
-  anfang: string[];
-  /** @verbatim */
-  vokale: string[];
-  /** Die Konsonanten im Gelenk. @verbatim */
-  mitte: string[];
-  /** @verbatim */
-  ende: string[];
-};
+export type Bauplan = { art: string; woerter: string[] };
 
 /** Ein kleiner Zufall mit Seed (mulberry32). */
 export function zufall(seed: number): () => number {
@@ -93,7 +82,7 @@ export function grenzen(silben: readonly string[]): number[] {
   return out;
 }
 
-/** Die Stellen, an denen man am Zeilenende trennen darf: nie ein einzelner Buchstabe allein (§ 85 E1). */
+/** Die Stellen, an denen man am Zeilenende trennen darf: nie ein einzelner Buchstabe allein (§ 84 E1). */
 export function trennstellen(wort: Wort): number[] {
   return grenzen(wort.silben).filter((g) => g > 1 && wort.wort.length - g > 1);
 }
@@ -137,13 +126,6 @@ export function kern(wort: Wort): [number, number] {
 
 export type Fantasie = { wort: string; vorne: string; loesung: string; hinten: string; hinweis: string; art: string };
 
-/** Die Namen, die wirkliche Wörter wären: sie werden nie gezogen. */
-const WIRKLICH = new Set(
-  "Mulle Wanne Kanne Pille Wille Tonne Nonne Wolle Rolle Halle Falle Kelle Delle Mappe Kappe Rippe Puppe Matte Ratte Flocke Glocke Socke Mücke Lücke Hecke Ecke Decke Macke Backe Tatze Glatze Mieze Fliege Tasse Masse Rasse Gasse Kasse Messe Nüsse Küsse Busse Nässe Maße Muße Buße Süße Soße Stoße Klöße Blöße Meiße Preise Reiße Schweiße".split(
-    " ",
-  ),
-);
-
 const HINWEIS: Record<string, (v: string, m: string) => string> = {
   doppelt: (v, m) => `kurzes ${v}, dann hörst du ${m}`,
   ck: (v) => `kurzes ${v}, dann hörst du k`,
@@ -153,30 +135,18 @@ const HINWEIS: Record<string, (v: string, m: string) => string> = {
   sz: (v) => `${v.length > 1 ? "Zwielaut" : "langes"} ${v}, das s zischt`,
 };
 
-const SCHREIBUNG: Record<string, (m: string) => string> = {
-  doppelt: (m) => m + m,
-  ck: () => "ck",
-  tz: () => "tz",
-  ie: () => "ie",
-  ss: () => "ss",
-  sz: () => "ß",
-};
-
-/** Ein ausgedachtes Wort nach einem Bauplan. Die Regel legt seine Schreibung fest. */
+/** Ein ausgedachtes Wort aus der geprüften Liste, an der gefragten Schreibung geteilt. */
 export function erfinde(plan: Bauplan, next: () => number): Fantasie {
-  for (let versuch = 0; versuch < 50; versuch++) {
-    const anfang = waehle(plan.anfang, next);
-    const vokal = waehle(plan.vokale, next);
-    const mitte = waehle(plan.mitte, next);
-    const ende = waehle(plan.ende, next);
-    const stelle = (SCHREIBUNG[plan.art] ?? SCHREIBUNG["doppelt"]!)(mitte);
-    const [vorne, loesung, hinten] = plan.art === "ie" ? [anfang, "ie", mitte + ende] : [anfang + vokal, stelle, ende];
-    const wort = vorne + loesung + hinten;
-    if (WIRKLICH.has(wort)) continue;
-    const laut = plan.art === "ie" ? mitte : mitte;
-    const basis = (HINWEIS[plan.art] ?? HINWEIS["doppelt"]!)(vokal, laut);
-    const hinweis = plan.art === "ie" ? `${basis}, dann hörst du ${mitte}` : basis;
-    return { wort, vorne, loesung, hinten, hinweis, art: plan.art };
-  }
-  throw new Error(`Kein freies Wort für ${plan.art}.`);
+  const wort = waehle(plan.woerter, next);
+  const gesucht = plan.art === "doppelt" ? /(.)\1/ : new RegExp(plan.art === "sz" ? "ß" : plan.art);
+  const treffer = gesucht.exec(wort);
+  if (!treffer) throw new Error(`„${wort}“ passt nicht zu ${plan.art}.`);
+  const loesung = treffer[0];
+  const vorne = wort.slice(0, treffer.index);
+  const hinten = wort.slice(treffer.index + loesung.length);
+  const vokal = /[aeiouäöü]*$/.exec(vorne)?.[0] ?? "";
+  const mitte = plan.art === "ie" ? (hinten[0] ?? "") : (loesung[0] ?? "");
+  const basis = (HINWEIS[plan.art] ?? HINWEIS["doppelt"]!)(vokal, mitte);
+  const hinweis = plan.art === "ie" ? `${basis}, dann hörst du ${mitte}` : basis;
+  return { wort, vorne, loesung, hinten, hinweis, art: plan.art };
 }

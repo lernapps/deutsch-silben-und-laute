@@ -38,8 +38,8 @@ blocks:
     blocks:
       - type: text
         text: >-
-          **ch**, **sch** und **ck** stehen zusammen für einen Laut. Sie bleiben zusammen und kommen auf die neue
-          Zeile: **la-chen**, **wa-schen**, **Zu-cker**.
+          **ch**, **sch** und **ck** stehen zusammen für einen Laut. Sie bleiben zusammen. Stehen sie zwischen zwei
+          Vokalen, kommen sie auf die neue Zeile: **la-chen**, **wa-schen**, **Zu-cker**.
 
 
           Du trennst **keinen einzelnen Buchstaben** ab. „Ofen“ bleibt ganz, nicht „O-fen“. „Abend“ bleibt ebenfalls
@@ -70,15 +70,15 @@ blocks:
         explanation: Ei und Au sind zwei Buchstaben, I und U nur einer.
       - type: single-choice
         id: zucker
-        text: Wie trennst du „Zucker“?
+        text: Wie trennst du „Socke“?
         options:
-          - text: Zu-cker
-            correct: true
-            info: ck bleibt zusammen und kommt auf die neue Zeile.
-          - text: Zuk-ker
+          - text: Sok-ke
             correct: false
             info: Beim Trennen kommt kein neuer Buchstabe dazu.
-          - text: Zuc-ker
+          - text: So-cke
+            correct: true
+            info: ck bleibt zusammen und kommt auf die neue Zeile.
+          - text: Soc-ke
             correct: false
             info: c und k gehören zusammen.
         explanation: ck bleibt zusammen.

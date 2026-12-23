@@ -24,10 +24,10 @@ blocks:
             data: meldungen
         examples:
           accepted:
-            - answer: uh
+            - answer: h
               seed: 1
           rejected:
-            - answer: u
+            - answer: hh
               seed: 1
   - type: section
     id: regel
@@ -35,8 +35,8 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Folgt auf einen langen Vokal gleich eine Silbe, die mit einem Vokal beginnt, schreibst du dazwischen ein
-          **h**: ge-**h**en, se-**h**en, Ru-**h**e.
+          Folgt auf einen einfachen langen Vokal gleich eine Silbe, die mit einem Vokal beginnt, schreibst du
+          dazwischen ein **h**: ge-**h**en, se-**h**en, Ru-**h**e.
 
 
           **Probe:** Sprich das Wort in zwei Silben oder verlängere es: Schuh – Schu-**h**e.
@@ -46,9 +46,9 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Steht das h **vor l, m, n oder r**, kannst du es nicht hören und nicht berechnen. Du lernst das Wort:
-          **Zahl**, **Sohn**, **Uhr**, **fahren**. Viele Wörter mit langem Vokal vor l, m, n, r haben aber **kein**
-          h: Tal, Name, Ton, Tür.
+          Steht das h **vor l, m, n oder r**, kannst du es nicht hören und nicht berechnen. Dieses h heißt
+          **Dehnungs-h**. Du lernst das Wort: **Zahl**, **Sohn**, **Uhr**, **fahren**. Viele Wörter mit langem Vokal
+          vor l, m, n, r haben aber **kein** h: Tal, Name, Ton, Tür.
 
 
           Nur wenige Wörter verdoppeln den Vokal: **aa**, **ee**, **oo**: Haar, Meer, Boot.
@@ -89,17 +89,23 @@ blocks:
           rejected:
             - answer: o
               seed: 1
-      - type: matching
+      - type: multiple-choice
         id: art
-        text: Ordne die Wörter zu.
-        pairs:
-          - left: gehen
-            right: h zwischen den Silben (Regel)
-          - left: Stuhl
-            right: h vor l (Merkwort)
-          - left: Schnee
-            right: doppelter Vokal (Merkwort)
-        explanation: Bei Regel-Wörtern hörst du zwei Silben mit Vokalen um das h.
+        text: Welche Wörter sind Merkwörter, bei denen die Verlängerung nicht hilft?
+        options:
+          - text: Bahn
+            correct: true
+            info: Das h steht vor n.
+          - text: Rehe
+            correct: false
+            info: "Re-he: h zwischen zwei Silben, das erklärt die Regel."
+          - text: Beet
+            correct: true
+            info: Doppelte Vokale merkst du dir.
+          - text: Zehen
+            correct: false
+            info: "Ze-hen: Du hörst zwei Silben mit Vokalen um das h."
+        explanation: "h vor l, m, n, r und doppelte Vokale sind Merkwörter."
       - type: true-false
         id: vor-m
         text: Vor m steht nach langem Vokal immer ein h.
@@ -123,10 +129,10 @@ blocks:
             data: meldungen
         examples:
           accepted:
-            - answer: eh
+            - answer: h
               seed: 1
           rejected:
-            - answer: e
+            - answer: hh
               seed: 1
   - type: section
     id: schreiben

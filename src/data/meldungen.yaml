@@ -49,7 +49,7 @@
     id: trennen.zusammen,
     text: "Hier zerreißt du ch oder sch. Diese Buchstaben stehen für einen Laut und bleiben zusammen.",
   }
-- { id: trennen.ck, text: "Bei ck trennst du nicht dahinter. Schau, wohin ck als Ganzes gehört." }
+- { id: trennen.ck, text: "Bei ck trennst du weder dazwischen noch dahinter. Schau, wohin ck als Ganzes gehört." }
 - { id: trennen.fehlt, text: "Es fehlt noch eine erlaubte Stelle. Sprich „{wort}“ in Silben und prüfe jeden Bogen." }
 - {
     id: trennen.stelle,
@@ -67,6 +67,7 @@
   }
 - { id: luecke.auftrag, text: "Welche Buchstaben gehören in die Lücke?" }
 - { id: luecke.leer, text: "Schreib zuerst etwas in die Lücke." }
+- { id: luecke.gross, text: "Die Buchstaben stimmen. Schau auf groß und klein." }
 - { id: luecke.anders, text: "Lies den Hinweis noch einmal: Ist der Vokal lang oder kurz?" }
 - {
     id: luecke.l-doppelt,

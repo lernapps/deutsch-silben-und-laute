@@ -64,18 +64,15 @@ blocks:
         component: SilbenBogen
         props:
           modus: luecke
-          gruppen:
-            - s-vor
-          woerter:
-            data: woerter
-          texte:
-            data: meldungen
+          gruppen: [s-vor, s-ss]
+          woerter: { data: woerter }
+          texte: { data: meldungen }
         examples:
           accepted:
-            - answer: s
+            - answer: ss
               seed: 1
           rejected:
-            - answer: ss
+            - answer: s
               seed: 1
       - type: single-choice
         id: kuesst

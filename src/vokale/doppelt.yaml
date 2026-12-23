@@ -37,8 +37,12 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Ist der betonte Vokal **kurz** und folgt **nur ein** Konsonant, schreibst du ihn **doppelt**: So**nn**e,
-          We**tt**er, ko**mm**en.
+          Ist der betonte Vokal **kurz** und folgt **nur ein** Konsonant, schreibst du ihn meist **doppelt**:
+          So**nn**e, We**tt**er, ko**mm**en.
+
+
+          **ch**, **sch** und **ng** verdoppelst du nie (lachen, Tasche, singen). Auch manche kurze Wörter bleiben
+          einfach: mit, bis, was, Bus.
 
 
           Folgen schon **zwei verschiedene** Konsonanten, verdoppelst du nicht: Win-ter, Lam-pe.

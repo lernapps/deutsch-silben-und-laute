@@ -87,17 +87,23 @@ blocks:
           rejected:
             - answer: ßß
               seed: 1
-      - type: matching
+      - type: multiple-choice
         id: probe
-        text: Welche lange Form hilft?
-        pairs:
-          - left: Gras
-            right: Gräser
-          - left: Kuss
-            right: Küsse
-          - left: groß
-            right: größer
-        explanation: Ein verwandtes längeres Wort zeigt den Klang.
+        text: Bei welchen Wörtern schreibst du am Ende ß?
+        options:
+          - text: Spa▯, denn in Spä▯e zischt es nach langem ä
+            correct: true
+            info: "Lang und zischt: ß."
+          - text: Hal▯, denn in Häl▯e summt es
+            correct: false
+            info: "Es summt: s."
+          - text: Nu▯, denn in Nü▯e zischt es nach kurzem ü
+            correct: false
+            info: "Kurz und zischt: ss."
+          - text: Strau▯, denn in Sträu▯e zischt es nach äu
+            correct: true
+            info: "Zwielaut und zischt: ß."
+        explanation: Die lange Form zeigt den Klang und die Vokallänge.
       - type: true-false
         id: bis
         text: Du schreibst „bis“ mit einem s.

@@ -53,9 +53,11 @@ blocks:
           - Eine **Vorsilbe** steht vor dem Stamm: **ver**-, **be**-, **ent**-, **un**-.
 
           - Eine **Nachsilbe** steht hinter dem Stamm und macht oft ein neues Wort: -**ung**, -**heit**, -**keit**,
-          -**lich**, -**ig**, -**bar**, -**er**, -**in**.
+          -**lich**, -**ig**, -**bar**, -**er**, -**in**, -**chen**.
 
-          - Eine **Endung** steht ganz am Schluss und passt das Wort in den Satz: du lauf-**st**, die Kind-**er**.
+          - „er“ kann beides sein: Entsteht ein neues Wort (lehren → Lehr-**er**), ist es eine Nachsilbe. Zeigt es
+          nur die Mehrzahl (Kind → Kind-**er**), ist es eine Endung. - Eine **Endung** steht ganz am Schluss und
+          passt das Wort in den Satz: du lauf-**st**, die Kind-**er**.
       - type: vue-component
         id: figur-bausteine
         component: SilbenBogenAnzeige

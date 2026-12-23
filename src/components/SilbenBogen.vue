@@ -222,7 +222,9 @@ const verl = computed(() => {
       </p>
       <p class="sb-hinweis">
         <strong>{{ t("hinweis") }}</strong> {{ task.luecke.hinweis }}
-        <span v-if="task.luecke.slaut" class="sb-laut">{{ task.luecke.slaut }}</span>
+        <span v-if="task.luecke.slaut && !task.luecke.hinweis.includes(task.luecke.slaut)" class="sb-laut">{{
+          task.luecke.slaut
+        }}</span>
         <span v-if="task.fantasie" class="sb-laut">{{ t("ausgedacht") }}</span>
       </p>
       <p v-if="verl" class="sb-hinweis">

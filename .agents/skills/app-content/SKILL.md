@@ -9,7 +9,7 @@ Explainer „Silben und Laute“ (Strang `deutsch/schreiben`, nur Deutsch). Auft
 
 ## Curriculum
 
-Deutsch als Muttersprache, Richtstufe 5-6 der Lernlandkarte Deutsch (https://lernapps.net/apps/map/deutsch/). Titel und Texte nennen keine Klassenstufe. Rechtschreibung und Worttrennung nach dem Amtlichen Regelwerk (2024, §§ 1-12, 23-25, 85-90) und seinem Wörterverzeichnis; Fachausdrücke wie in den KMK-Bildungsstandards.
+Deutsch als Muttersprache, Richtstufe 5-6 der Lernlandkarte Deutsch (https://lernapps.net/apps/map/deutsch/). Titel und Texte nennen keine Klassenstufe. Rechtschreibung und Worttrennung nach dem Amtlichen Regelwerk (2024, §§ 1-12, 23-25, 84-90) und seinem Wörterverzeichnis; Fachausdrücke wie in den KMK-Bildungsstandards.
 
 ## Competencies
 
