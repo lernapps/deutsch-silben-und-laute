@@ -36,7 +36,14 @@ blocks:
       - type: text
         text: |
           Unter jede Silbe malst du einen **Bogen**. Jede Silbe hat genau einen **Kern**: einen Vokal (a, e, i, o, u),
-          einen Umlaut (ä, ö, ü) oder einen Zwielaut (au, ei, eu). Ohne Kern gibt es keine Silbe.
+          einen Umlaut (ä, ö, ü) oder einen Zwielaut (au, äu, ei, ai, eu). Auch „ie“ (wie in „Wie-se“) ist ein Kern.
+          Ohne Kern gibt es keine Silbe.
+
+          Beim Klatschen hörst du nicht immer genau, wo die Grenze liegt. Dann hilft die Schreibung:
+
+          - Steht zwischen zwei Kernen nur ein Konsonant, beginnt er die nächste Silbe: Ho – se.
+          - Stehen mehrere, geht nur der letzte in die nächste Silbe: Wes – pe, Tan – ne.
+          - ch, sch und ck zählen wie ein Konsonant und bleiben zusammen: Ku – chen, Zu – cker.
 
           Eine Silbe sprichst du lauter als die anderen. Das ist die **betonte Silbe**. Ihr Bogen ist dicker.
       - type: vue-component
@@ -66,13 +73,14 @@ blocks:
         component: SilbenBogen
         props:
           modus: silben
-          gruppen: [t-mehr, t-ch, t-einzel]
+          gruppen: [t-mehr, t-ch, t-einzel, silben3]
           woerter: { data: woerter }
           texte: { data: meldungen }
         examples:
           accepted:
             - answer:
                 - 3
+                - 5
               seed: 1
           rejected:
             - answer:
@@ -80,7 +88,7 @@ blocks:
               seed: 1
       - type: single-choice
         id: kern-fehlt
-        text: "Ein Kind zerlegt das Wort „Fenster“ so: Fen – st – er. Was stimmt nicht?"
+        text: "Ein Kind zerlegt das Wort „Fenster“ so: Fen – st – er. Was ist an dieser Zerlegung falsch?"
         options:
           - text: Das Wort hat vier Silben.
             correct: false
@@ -92,23 +100,20 @@ blocks:
             correct: false
             info: Silben dürfen mit einem Vokal beginnen, zum Beispiel „A-bend“.
         explanation: Jede Silbe hat genau einen Kern. „st“ allein kann keine Silbe sein.
-      - type: multiple-choice
-        id: welche-drei
-        text: Welche Wörter haben drei Silben?
+      - type: single-choice
+        id: freibad
+        text: "Mira setzt unter „Freibad“ drei Bögen, weil sie drei Vokale zählt: e, i und a. Was hat sie übersehen?"
         options:
-          - text: Ameise
+          - text: "„ei“ ist zusammen ein Kern, ein Zwielaut."
             correct: true
-            info: "A – mei – se: drei Klatscher, drei Kerne."
-          - text: Fenster
+            info: "Zwei Vokalbuchstaben können zusammen ein Kern sein: „Frei – bad“ hat zwei Silben."
+          - text: "„a“ ist kein Kern."
             correct: false
-            info: "Fens – ter: zwei Klatscher."
-          - text: Regenbogen
+            info: "„a“ ist ein Vokal und damit ein Kern. Klatsche „Freibad“ mit."
+          - text: "Jeder Vokalbuchstabe braucht einen eigenen Bogen, sie hat recht."
             correct: false
-            info: "Re – gen – bo – gen: Hier klatschst du viermal."
-          - text: Gemüse
-            correct: true
-            info: "Ge – mü – se: drei Klatscher."
-        explanation: Zähle die Klatscher. Jeder Klatscher gehört zu einem Kern.
+            info: "Klatsche „Freibad“ mit: Du klatschst nur zweimal."
+        explanation: Ein Kern ist ein Vokal, ein Umlaut oder ein Zwielaut wie „ei“. Zähle Kerne, nicht Buchstaben.
       - type: vue-component
         id: boegen-drei
         component: SilbenBogen

@@ -1011,12 +1011,12 @@
   betont: 0
   gruppen: ["bau", "silben2"]
   bausteine: [{ "t": "klein", "art": "stamm", "n": 1 }, { "t": "lich", "art": "nachsilbe", "n": 2 }]
-- id: "herrlich"
-  wort: "herrlich"
-  silben: ["herr", "lich"]
+- id: "freundlich"
+  wort: "freundlich"
+  silben: ["freund", "lich"]
   betont: 0
   gruppen: ["bau", "silben2"]
-  bausteine: [{ "t": "herr", "art": "stamm", "n": 1 }, { "t": "lich", "art": "nachsilbe", "n": 2 }]
+  bausteine: [{ "t": "freund", "art": "stamm", "n": 1 }, { "t": "lich", "art": "nachsilbe", "n": 2 }]
 - id: "dankbar"
   wort: "dankbar"
   silben: ["dank", "bar"]
@@ -1082,7 +1082,7 @@
 - id: "unklar"
   wort: "unklar"
   silben: ["un", "klar"]
-  betont: 1
+  betont: 0
   gruppen: ["bau", "silben2"]
   bausteine: [{ "t": "un", "art": "vorsilbe", "n": 1 }, { "t": "klar", "art": "stamm", "n": 2 }]
 - id: "bezahlen"
@@ -1121,7 +1121,7 @@
 - id: "ungluecklich"
   wort: "unglücklich"
   silben: ["un", "glück", "lich"]
-  betont: 1
+  betont: 0
   gruppen: ["bau", "silben3"]
   bausteine:
     [
@@ -1526,7 +1526,7 @@
         "loesung": "mm",
         "hinten": "en",
         "hinweis": "kurzes i, dann hörst du m",
-        "satz": "Die Ente lernt das {w}.",
+        "satz": "Die Ente will {w}.",
         "art": "doppelt",
         "laenge": "kurz",
         "n": 1,
@@ -2057,7 +2057,7 @@
         "loesung": "üh",
         "hinten": "er",
         "hinweis": "ein langes ü",
-        "satz": "{w} war alles grün.",
+        "satz": "Damals, also {w}, war alles grün.",
         "art": "h-silbe",
         "laenge": "lang",
         "n": 1,
@@ -2754,7 +2754,7 @@
         "loesung": "ß",
         "hinten": "en",
         "hinweis": "Zwielaut au, das s zischt",
-        "satz": "{w} ist es kalt.",
+        "satz": "Heute ist es {w} kalt.",
         "art": "s",
         "laenge": "lang",
         "slaut": "zischt",

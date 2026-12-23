@@ -178,6 +178,15 @@ export function reason(task: Task, answer: Answer, props: Props, _lang?: string)
       (x) => !x.split("").some((b) => "aeiouäöü".includes(b.toLowerCase())),
     );
     if (ohneKern) return m("silben.kern", { teil: ohneKern });
+    // ch, sch und ck bleiben zusammen
+    if (
+      answer.some(
+        (g) =>
+          /(c\|[hk]|s\|ch|sc\|h|ck\|)/.test(`${task.wort.slice(Math.max(0, g - 2), g)}|${task.wort.slice(g, g + 2)}`) &&
+          !soll.includes(g),
+      )
+    )
+      return m("silben.zusammen");
     if (answer.length > soll.length) return m("silben.zuviel");
     if (answer.length < soll.length) return m("silben.zuwenig");
     return m("silben.anders");

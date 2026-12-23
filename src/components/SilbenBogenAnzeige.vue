@@ -10,6 +10,8 @@ const props = defineProps<{
   /** Die ids der gezeigten Wörter. @verbatim */
   zeige: string[];
   bausteine?: boolean;
+  /** Strich (lang) oder Punkt (kurz) unter dem betonten Vokal. */
+  laenge?: boolean;
   /** Die Silben mit Bindestrich neben den Bögen. */
   silbentext?: boolean;
 }>();
@@ -52,7 +54,7 @@ const liste = computed(() =>
             >{{ b }}</span
           >
           <span
-            v-if="e.w.laenge"
+            v-if="laenge && e.w.laenge"
             class="sba-mal"
             :class="e.w.laenge === 'lang' ? 'sba-strich' : 'sba-punkt'"
             aria-hidden="true"
@@ -78,7 +80,7 @@ const liste = computed(() =>
         </div>
       </div>
       <p v-if="silbentext" class="sba-text">
-        Silben: {{ e.silben }}<span v-if="e.w.laenge">, betonter Vokal {{ e.w.laenge }}</span>
+        Silben: {{ e.silben }}<span v-if="laenge && e.w.laenge">, betonter Vokal {{ e.w.laenge }}</span>
       </p>
     </li>
   </ul>

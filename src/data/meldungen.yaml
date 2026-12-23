@@ -15,6 +15,10 @@
     id: silben.kern,
     text: "Der Teil „{teil}“ hat keinen Vokal, Umlaut oder Zwielaut. Jede Silbe braucht einen als Kern.",
   }
+- {
+    id: silben.zusammen,
+    text: "Hier trennst du Buchstaben, die zusammengehören. ch, sch und ck stehen für einen Laut und bleiben in einer Silbe.",
+  }
 - { id: silben.zuviel, text: "„{wort}“ hat weniger Silben. Sprich das Wort und klatsche mit: Wie oft klatschst du?" }
 - { id: silben.zuwenig, text: "„{wort}“ hat mehr Silben. Sprich das Wort langsam und klatsche jede Silbe mit." }
 - {
