@@ -107,7 +107,7 @@ Nur beim Trennen auf dem Blatt steht so „Zu-cker“. Beim Sprechen hörst du d
 
 ### Aufgabe ganz-bleibt
 
-- Aufgabe: Welche Wörter darfst du **nicht** trennen?
+- Aufgabe: Welche Wörter darfst du nicht trennen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Igel – Die erste Silbe wäre nur ein I. Ein einzelner Buchstabe bleibt nicht allein.
