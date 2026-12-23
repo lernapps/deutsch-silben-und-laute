@@ -39,13 +39,11 @@
 - { id: bausteine.waehlen, text: "Art wählen" }
 - {
     id: trennen.auftrag,
-    text: "Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, drücke „Prüfen“ ohne Auswahl.",
+    text: "Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“.",
   }
 - { id: trennen.auftrag.zeile, text: "Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort." }
-- {
-    id: trennen.leer,
-    text: "Du hast noch keine Stelle gewählt. Bei manchen Wörtern gibt es keine: Sieh dir die Regel zum einzelnen Buchstaben an.",
-  }
+- { id: trennen.leer, text: "Du hast noch nichts gewählt. Setz Trennstellen oder wähle „Das Wort bleibt ganz“." }
+- { id: trennen.ganz, text: "Das Wort bleibt ganz" }
 - { id: trennen.einzel, text: "Ein einzelner Buchstabe bleibt nicht allein auf der Zeile." }
 - {
     id: trennen.zusammen,
@@ -55,7 +53,7 @@
 - { id: trennen.fehlt, text: "Es fehlt noch eine erlaubte Stelle. Sprich „{wort}“ in Silben und prüfe jeden Bogen." }
 - {
     id: trennen.stelle,
-    text: "Zwischen „{links}“ und „{rechts}“ wird nicht getrennt. Trenne nach Sprechsilben: Stehen mehrere Konsonanten zwischen Vokalen, kommt nur der letzte auf die neue Zeile.",
+    text: "Zwischen „{links}“ und „{rechts}“ wird nicht getrennt. Trenne nach Sprechsilben: Stehen mehrere Konsonanten zwischen Vokalen, kommt nur der letzte auf die neue Zeile. Zusammensetzungen und Vorsilben trennst du zuerst an der Naht.",
   }
 - { id: vokal.auftrag, text: "Schau auf den dicken Bogen: die betonte Silbe." }
 - { id: vokal.hinweis, text: "Betonte Silbe: „{silbe}“. Der betonte Vokal ist unterstrichen: {vokal}." }

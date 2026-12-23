@@ -36,6 +36,7 @@ const arten = ref<string[]>([]);
 const silbe = ref("");
 const laenge = ref("");
 const eingabe = ref("");
+const ganz = ref(false);
 
 const buchstaben = computed(() => task.value.wort.split(""));
 const gruppenTeile = computed(() => teile(task.value.wort, stellen.value));
@@ -67,13 +68,14 @@ function melde(): void {
   } else if (props.modus === "luecke") {
     emit("answer", eingabe.value.trim() ? eingabe.value.trim() : undefined);
   } else {
-    emit("answer", stellen.value.length ? [...stellen.value].sort((a, b) => a - b) : undefined);
+    emit("answer", stellen.value.length || ganz.value ? [...stellen.value].sort((a, b) => a - b) : undefined);
   }
 }
 
 function setze(i: number): void {
   const g = i + 1;
   if (g >= task.value.wort.length) return;
+  ganz.value = false;
   if (stellen.value.includes(g)) stellen.value = stellen.value.filter((x) => x !== g);
   else if (task.value.modus === "trennen" && task.value.aufgabe === "zeile") stellen.value = [g];
   else stellen.value = [...stellen.value, g];
@@ -81,7 +83,14 @@ function setze(i: number): void {
   melde();
 }
 
+function bleibtGanz(): void {
+  ganz.value = !ganz.value;
+  stellen.value = [];
+  melde();
+}
+
 function zurueck(): void {
+  ganz.value = false;
   stellen.value = [];
   arten.value = [];
   silbe.value = "";
@@ -141,6 +150,16 @@ const verl = computed(() => {
       </div>
       <p class="sb-stand" aria-live="polite">{{ t(task.modus === "silben" ? "silben" : "teile") }} {{ ansage }}</p>
 
+      <button
+        v-if="task.modus === 'trennen' && task.aufgabe !== 'zeile'"
+        type="button"
+        class="sb-zurueck"
+        :class="{ 'sb-an': ganz }"
+        :aria-pressed="ganz"
+        @click="bleibtGanz"
+      >
+        {{ t("trennen.ganz") }}
+      </button>
       <ul v-if="task.modus === 'bausteine'" class="sb-arten">
         <li v-for="(teil, i) in gruppenTeile" :key="`${teil}${i}`">
           <label>
@@ -234,6 +253,11 @@ const verl = computed(() => {
 </template>
 
 <style scoped>
+.sb-an {
+  font-weight: 700;
+  outline: 3px solid var(--page-accent);
+}
+
 .sb-rahmen {
   container-type: inline-size;
   max-width: 34rem;

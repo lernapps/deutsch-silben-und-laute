@@ -1,0 +1,187 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zusammensetzungen trennen
+description: Bei Zusammensetzungen und Vorsilben zuerst an der Naht trennen.
+competencies:
+  - silbentrennung
+scope: Zusammensetzungen und Wörter mit Vorsilbe an der Naht trennen, sonst nach Sprechsilben.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: „Haustür“ besteht aus „Haus“ und „Tür“. Wo trennst du? Und wo bei „Freibad“?
+      - type: vue-component
+        id: naht-start
+        component: SilbenBogen
+        props:
+          modus: trennen
+          gruppen:
+            - t-zus
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 2
+                - 5
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1
+  - type: section
+    id: regel
+    title: Zuerst die Naht suchen
+    blocks:
+      - type: text
+        text: >-
+          Ist ein Wort aus zwei Wörtern gebaut, trennst du an der **Naht** zwischen ihnen: **Haus-tür**,
+          **Schul-hof**, **Baum-haus**.
+
+
+          Auch hinter einer **Vorsilbe** darfst du trennen: **ent-kom-men**, **ver-eisen**. Die Naht gewinnt: Du
+          trennst „vereisen“ nicht als „ve-reisen“.
+
+
+          Erst wenn ein Teil selbst noch mehrere Silben hat, trennst du ihn nach den Regeln, die du kennst:
+          **Haus-meis-ter**.
+      - type: definition
+        term: Zusammensetzung
+        explanation: Eine Zusammensetzung ist ein Wort aus zwei oder mehr Wörtern, zum Beispiel Haus + Tür.
+      - type: definition
+        term: Naht
+        explanation: Die Naht ist die Stelle, an der zwei Wörter oder eine Vorsilbe und der Rest aneinanderstoßen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: vereisen
+        text: "Ein Schild warnt: „Die Brücke kann ver-eisen.“ Warum steht der Strich dort?"
+        options:
+          - text: Weil e und i nie zusammen stehen.
+            correct: false
+            info: „ei“ ist ein ganz normaler Laut, zum Beispiel in „Eis“.
+          - text: Weil hinter der Vorsilbe „ver“ die Naht ist.
+            correct: true
+            info: "ver + eisen: An der Naht trennst du zuerst."
+          - text: Weil man nach jedem r trennt.
+            correct: false
+            info: "Das stimmt nicht: Bei „Karte“ trennst du Kar-te, weil r zur ersten Silbe gehört."
+        explanation: Die Naht zwischen Vorsilbe und Stamm gewinnt.
+      - type: vue-component
+        id: naht-ueben
+        component: SilbenBogen
+        props:
+          modus: trennen
+          gruppen:
+            - t-zus
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 2
+                - 5
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1
+      - type: single-choice
+        id: baumhaus
+        text: Welche Trennung ist richtig?
+        options:
+          - text: Bau-mhaus
+            correct: false
+            info: „Baum“ ist ein eigenes Wort. Das m gehört zu „Baum“.
+          - text: Baum-haus
+            correct: true
+            info: An der Naht zwischen „Baum“ und „Haus“.
+          - text: Baumh-aus
+            correct: false
+            info: Die Naht liegt vor dem h, denn „Haus“ beginnt mit h.
+        explanation: Suche zuerst die beiden Wörter.
+      - type: vue-component
+        id: gemischt
+        component: SilbenBogen
+        props:
+          modus: trennen
+          gruppen:
+            - t-zus
+            - t-ch
+            - t-mehr
+            - t-einzel
+            - silben3
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 3
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1
+      - type: number
+        id: stellen-zahl
+        text: Wie viele Trennstellen hat „Hausmeister“?
+        answer: 2
+        tolerance: 0
+        explanation: "Haus-meis-ter: eine an der Naht, eine in „Meister“."
+        mistakes:
+          - answer: 1
+            message: "Sieh dir auch „Meister“ an: Es hat zwei Silben."
+      - type: vue-component
+        id: zeile-gemischt
+        component: SilbenBogen
+        props:
+          modus: trennen
+          gruppen:
+            - t-zus
+            - t-ch
+            - silben3
+          aufgabe: zeile
+          rahmen:
+            - Auf dem Zettel steht das Wort {w}.
+            - Mitten am Zeilenende kommt {w}.
+            - Heute übt die Klasse das Wort {w}.
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 3
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1
+  - type: section
+    id: schreiben
+    title: Ein Zettel mit Trennstrichen
+    blocks:
+      - type: open-task
+        id: trennzettel
+        task: Schreib zwei Sätze mit mindestens vier langen Wörtern. Trenne vier davon mit Trennstrich. Mindestens eines
+          soll eine Zusammensetzung sein, eines soll **ch**, **sch** oder **ck** haben.
+        points:
+          - text: Jeder Trennstrich steht zwischen zwei Sprechsilben.
+            source: /trennen/zwischen-den-boegen/#regel
+          - text: ch, sch und ck sind nicht zerrissen und kein Buchstabe steht allein.
+            source: /trennen/zusammen-bleiben/#regel
+          - text: Zusammensetzungen sind an der Naht getrennt.
+            source: /trennen/zusammengesetzt/#regel
+          - text: Deine Sätze beginnen groß und enden mit einem Satzzeichen.
+            kind: form
+        solution: "So kann es aussehen: Im Baum-haus backen wir Ku-chen. Die Schne-cke kriecht durch den Schul-hof."

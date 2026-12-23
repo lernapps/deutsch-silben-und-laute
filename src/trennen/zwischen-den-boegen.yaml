@@ -1,0 +1,139 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zwischen den Bögen trennen
+description: Am Zeilenende zwischen zwei Silben trennen.
+competencies:
+  - silbentrennung
+scope: Trennung zwischen Sprechsilben; bei mehreren Konsonanten kommt nur der letzte auf die neue Zeile.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text:
+          "Du weißt schon: Jede Silbe hat einen Bogen. Wenn die Zeile zu Ende ist, darfst du zwischen zwei Bögen einen
+          Trennstrich setzen. Probier es: Tippe den Buchstaben an, **hinter** dem du trennst."
+      - type: vue-component
+        id: trennen-start
+        component: SilbenBogen
+        props:
+          modus: trennen
+          gruppen:
+            - t-eins
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 2
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1
+  - type: section
+    id: regel
+    title: Die Regel
+    blocks:
+      - type: text
+        text: >-
+          Du trennst, wie du in Silben sprichst.
+
+
+          - Steht **ein** Konsonant zwischen zwei Vokalen, kommt er auf die neue Zeile: **Ho-se**, **Re-gen**.
+
+          - Stehen **mehrere** Konsonanten dazwischen, kommt nur der **letzte** auf die neue Zeile: **Wes-pe**,
+          **Kat-ze**, **Was-ser**.
+
+
+          Bei „Katze“ und „Wasser“ klingt in der Silbe nur ein Konsonant. Beim Trennen stehen die beiden Buchstaben
+          trotzdem auf zwei Zeilen.
+      - type: note
+        title: Kurz gemerkt
+        blocks:
+          - type: text
+            text: "Trennen heißt nicht neu schreiben: Kein Buchstabe fällt weg und keiner kommt dazu."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: wespe
+        text: Welche Trennung ist richtig?
+        options:
+          - text: We-spe
+            correct: false
+            info: "Vor der neuen Zeile bleibt noch ein Konsonant übrig: Nur der letzte geht mit."
+          - text: Wesp-e
+            correct: false
+            info: Die neue Zeile beginnt mit einem Konsonanten, wenn es mehrere gibt.
+          - text: Wes-pe
+            correct: true
+            info: s und p stehen zwischen den Vokalen. Nur p, der letzte, kommt auf die neue Zeile.
+        explanation: Bei mehreren Konsonanten kommt nur der letzte auf die neue Zeile.
+      - type: vue-component
+        id: trennen-ueben
+        component: SilbenBogen
+        props:
+          modus: trennen
+          gruppen:
+            - t-eins
+            - t-mehr
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 3
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1
+      - type: true-false
+        id: doppelt
+        text: In „Sonne“ darfst du zwischen den beiden n trennen.
+        answer: true
+        explanation: "n und n stehen zwischen den Vokalen. Eines bleibt oben, eines geht auf die neue Zeile: Son-ne."
+      - type: vue-component
+        id: trennen-zeile
+        component: SilbenBogen
+        props:
+          modus: trennen
+          gruppen:
+            - t-mehr
+          aufgabe: zeile
+          rahmen:
+            - Auf dem Zettel steht das Wort {w}.
+            - Mitten am Zeilenende kommt {w}.
+            - Heute übt die Klasse das Wort {w}.
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 3
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1
+      - type: matching
+        id: paare
+        text: Ordne jedem Wort seine Trennung zu.
+        pairs:
+          - left: Karte
+            right: Kar-te
+          - left: Kiste
+            right: Kis-te
+          - left: Regen
+            right: Re-gen
+          - left: Butter
+            right: But-ter
+        explanation: "Zähle die Konsonanten zwischen den Vokalen: Einer geht mit, sind es mehrere, nur der letzte."
