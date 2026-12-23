@@ -167,12 +167,12 @@ page, which a link. -->
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, bau die 14 Seiten nach diesem Muster. Spätere Runden mischen Zusammensetzungen, Vorsilben, ch, sch, ck. Wortliste nur teilweise abgeglichen im Content-Guide nennen.
-- [ ] Kapitel 1: bausteine, silben-und-bausteine (mit open-task)
-- [ ] Kapitel 2 Silbentrennung: drei Seiten (mit open-task)
-- [ ] Kapitel 3 Dehnung und Schärfung: fünf Seiten (mit open-task)
-- [ ] Kapitel 4 S-Laute: vier Seiten (mit open-task für Kapitel und App), scope
+- [x] Kapitel 1: bausteine, silben-und-bausteine (mit open-task)
+- [x] Kapitel 2 Silbentrennung: drei Seiten (mit open-task)
+- [x] Kapitel 3 Dehnung und Schärfung: fünf Seiten (mit open-task)
+- [x] Kapitel 4 S-Laute: vier Seiten (mit open-task für Kapitel und App), scope
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.

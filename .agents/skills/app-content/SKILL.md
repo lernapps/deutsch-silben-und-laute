@@ -20,7 +20,7 @@ Deutsch als Muttersprache, Richtstufe 5-6 der Lernlandkarte Deutsch (https://ler
 
 ## Content structure
 
-Jede Seite: Sektion `einstieg` („Probier es aus“: zuerst eine `SilbenBogen`-Aufgabe), `regel` (Text, Figur oder `SilbenBogenAnzeige`, Definitionen), `uebung` (mindestens vier Übungen aus zwei Arten, mindestens eine feste Frage). Seiten in Reihenfolge wie oben. Die letzte Seite jedes Kapitels endet mit `schreiben` (`open-task` mit Checkliste und Musterlösung), die letzte Seite der App zusätzlich mit einer offenen Aufgabe über alles. Keine recap-Seiten.
+Jede Seite: Sektion `einstieg` („Probier es aus“: zuerst eine `SilbenBogen`-Aufgabe), `regel` (Text, Figur oder `SilbenBogenAnzeige`, Definitionen), `uebung` (mindestens vier Übungen aus zwei Arten, mindestens eine feste Frage). Seiten in Reihenfolge wie oben. Die letzte Seite jedes Kapitels endet mit `schreiben` (`open-task` mit Checkliste und Musterlösung), die offene Aufgabe der letzten Seite der App (`s-brief`) greift alle vier Kapitel auf. Keine recap-Seiten.
 
 ## Terminology
 
@@ -30,11 +30,11 @@ Regeln: „offen heißt lang“ immer als „meist“; ch, sch, ng werden nie ve
 
 ## Exercise patterns
 
-Alle im Modul `SilbenBogen` (Modus = Prop `modus`), Wörter aus `src/data/woerter.yaml`, Auswahl über `gruppen`, ausgedachte Wörter über `fantasie` (Logik `Wortkasten.ts`, `ziehe`):
+Alle im Modul `SilbenBogen` (Modus = Prop `modus`), Wörter aus `src/data/woerter.yaml`, Auswahl über `gruppen`, ausgedachte Wörter über `fantasie` und `fantasiearten` (`src/data/fantasie.yaml`, `erfinde` in `Wortkasten.ts`; jede dritte Aufgabe). `ohne` nimmt Wörter heraus, die der Seitentext schon vormacht. Wörter über 11 Buchstaben werden nie gezogen (Buchstaben am Handy sonst zu schmal).
 
 - `silben`: Bögen setzen (Grenzen antippen).
 - `bausteine`: Grenzen setzen und jede Art wählen.
-- `trennen`: alle erlaubten Trennstellen; `aufgabe: zeile` = ein Trennstrich im Satz am Zeilenende, jede erlaubte Stelle gilt.
+- `trennen`: alle erlaubten Trennstellen; `aufgabe: zeile` = ein Trennstrich im Satz am Zeilenende, jede erlaubte Stelle gilt. Bei „alle“ gibt es die Antwort „Das Wort bleibt ganz“.
 - `vokal`: betonte Silbe offen/geschlossen und Vokal lang/kurz.
 - `luecke`: Buchstaben tippen; Hinweis nennt Laut und Länge, nie die Schreibung.
 
@@ -46,7 +46,7 @@ Alle im Modul `SilbenBogen` (Modus = Prop `modus`), Wörter aus `src/data/woerte
 
 ## Sources
 
-Amtliches Regelwerk 2024 samt Wörterverzeichnis, Kopie beim MK Niedersachsen: https://www.mk.niedersachsen.de/download/133486/Regeln_und_Woerterverzeichnis_Aktualisierte_Fassung_des_amtlichen_Regelwerks_entsprechend_den_Empfehlungen_des_Rats_fuer_deutsche_Rechtschreibung_2024.pdf (die Adresse auf rechtschreibrat.com antwortete mit 404). Lernlandkarte Deutsch. Sätze sind selbst geschrieben, keine Texte Dritter.
+Amtliches Regelwerk 2024 samt Wörterverzeichnis, Kopie beim MK Niedersachsen: https://www.mk.niedersachsen.de/download/133486/Regeln_und_Woerterverzeichnis_Aktualisierte_Fassung_des_amtlichen_Regelwerks_entsprechend_den_Empfehlungen_des_Rats_fuer_deutsche_Rechtschreibung_2024.pdf (die Adresse auf rechtschreibrat.com antwortete mit 404). Lernlandkarte Deutsch. Sätze sind selbst geschrieben, keine Texte Dritter. Die Wortliste ist nur zum Teil am Wörterverzeichnis abgeglichen: 88 der rund 208 Wörter stehen dort nicht (das Verzeichnis führt vor allem schreibschwierige Wörter); diese sind ungeprüft.
 
 ## Adding a chapter or round
 
@@ -57,4 +57,7 @@ Amtliches Regelwerk 2024 samt Wörterverzeichnis, Kopie beim MK Niedersachsen: h
 
 ## Rules learned from mistakes
 
-None yet.
+- An der Naht von Zusammensetzungen und Vorsilben wird zuerst getrennt (ver-eisen, Haus-tür); „immer nach dem ersten Konsonanten“ darf keine Aufgabe als Regel nahelegen, spätere Runden mischen Zusammensetzungen, ch, sch, ck.
+- Ein einzelner Buchstabe wird nicht abgetrennt, auch wenn er eine eigene Sprechsilbe ist (A – bend).
+- Die Kern-Liste nennt auch ai, äu und ie.
+- Strich (lang) und Punkt (kurz) erst zeigen, wenn die Seite sie erklärt (`laenge: true`).
