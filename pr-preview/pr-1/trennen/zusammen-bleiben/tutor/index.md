@@ -56,7 +56,7 @@ Trenne die Wörter unten. Manche Wörter kannst du gar nicht trennen. Dann wähl
 
 ### Zwei Ausnahmen
 
-**ch**, **sch** und **ck** stehen zusammen für einen Laut. Sie bleiben zusammen und kommen auf die neue Zeile: **la-chen**, **wa-schen**, **Zu-cker**.
+**ch**, **sch** und **ck** stehen zusammen für einen Laut. Sie bleiben zusammen. Stehen sie zwischen zwei Vokalen, kommen sie auf die neue Zeile: **la-chen**, **wa-schen**, **Zu-cker**.
 
 Du trennst **keinen einzelnen Buchstaben** ab. „Ofen“ bleibt ganz, nicht „O-fen“. „Abend“ bleibt ebenfalls ganz: Die Silben heißen A – bend, aber das A darf nicht allein stehen.
 
@@ -120,13 +120,13 @@ Nur beim Trennen auf dem Blatt steht so „Zu-cker“. Beim Sprechen hörst du d
 
 ### Aufgabe zucker
 
-- Aufgabe: Wie trennst du „Zucker“?
+- Aufgabe: Wie trennst du „Socke“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zu-cker – ck bleibt zusammen und kommt auf die neue Zeile.
-  - ✗ Zuk-ker – Beim Trennen kommt kein neuer Buchstabe dazu.
-  - ✗ Zuc-ker – c und k gehören zusammen.
-- Lösung: Zu-cker
+  - ✗ Sok-ke – Beim Trennen kommt kein neuer Buchstabe dazu.
+  - ✓ So-cke – ck bleibt zusammen und kommt auf die neue Zeile.
+  - ✗ Soc-ke – c und k gehören zusammen.
+- Lösung: So-cke
 - Erklärung: ck bleibt zusammen.
 - Link: [../?via=tutor#zucker](../?via=tutor#zucker)
 

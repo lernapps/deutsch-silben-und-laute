@@ -138,10 +138,15 @@ Ein paar kurze Wörter enden nur auf **s**: **bis**, **was**, **Bus**, **das**. 
 
 ### Aufgabe probe
 
-- Aufgabe: Welche lange Form hilft?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Gras – Gräser; Kuss – Küsse; groß – größer
-- Erklärung: Ein verwandtes längeres Wort zeigt den Klang.
+- Aufgabe: Bei welchen Wörtern schreibst du am Ende ß?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Spa▯, denn in Spä▯e zischt es nach langem ä – Lang und zischt: ß.
+  - ✗ Hal▯, denn in Häl▯e summt es – Es summt: s.
+  - ✗ Nu▯, denn in Nü▯e zischt es nach kurzem ü – Kurz und zischt: ss.
+  - ✓ Strau▯, denn in Sträu▯e zischt es nach äu – Zwielaut und zischt: ß.
+- Lösung: Spa▯, denn in Spä▯e zischt es nach langem ä; Strau▯, denn in Sträu▯e zischt es nach äu
+- Erklärung: Die lange Form zeigt den Klang und die Vokallänge.
 - Link: [../?via=tutor#probe](../?via=tutor#probe)
 
 ### Aufgabe bis

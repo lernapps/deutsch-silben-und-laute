@@ -58,8 +58,10 @@ Sprich **Ofen** und **offen** laut. Das o klingt nicht gleich. Schau bei den Wö
 
 Die **betonte Silbe** ist die, die du lauter sprichst.
 
-- Endet sie mit dem Vokal, ist sie **offen**. Der Vokal ist dann **lang**: **Ha**-se, **O**-fen, **Re**-gen.
+- Endet sie mit dem Vokal, ist sie **offen**. Der Vokal ist dann **meist lang**: **Ha**-se, **O**-fen, **Re**-gen.
 - Folgt nach dem Vokal noch ein Konsonant in dieser Silbe, ist sie **geschlossen**. Der Vokal ist dann **meist kurz**: **Kan**-te, **Win**-ter, **Fens**-ter.
+
+Überlappen zwei Bögen, gehört ein Konsonant zu beiden Silben (Gelenk, wie in Sup-pe). Die erste Silbe ist dann geschlossen. Im Bild zeigt ein Strich einen langen und ein Punkt einen kurzen Vokal.
 
 Interaktiv: Hase: Ha – se, betont Ha, offen, a lang (Strich). Kante: Kan – te, betont Kan, geschlossen, a kurz (Punkt).
 

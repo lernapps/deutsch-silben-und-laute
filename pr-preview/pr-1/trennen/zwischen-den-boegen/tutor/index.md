@@ -106,13 +106,13 @@ Trennen heißt nicht neu schreiben: Kein Buchstabe fällt weg und keiner kommt d
 
 ### Aufgabe wespe
 
-- Aufgabe: Welche Trennung ist richtig?
+- Aufgabe: Welche Trennung von „Kasten“ ist richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ We-spe – Vor der neuen Zeile bleibt noch ein Konsonant übrig: Nur der letzte geht mit.
-  - ✗ Wesp-e – Die neue Zeile beginnt mit einem Konsonanten, wenn es mehrere gibt.
-  - ✓ Wes-pe – s und p stehen zwischen den Vokalen. Nur p, der letzte, kommt auf die neue Zeile.
-- Lösung: Wes-pe
+  - ✗ Ka-sten – Nur der letzte Konsonant kommt auf die neue Zeile. Das s bleibt oben.
+  - ✗ Kast-en – Bei mehreren Konsonanten beginnt die neue Zeile mit dem letzten von ihnen.
+  - ✓ Kas-ten – s und t stehen zwischen den Vokalen. Nur t kommt auf die neue Zeile.
+- Lösung: Kas-ten
 - Erklärung: Bei mehreren Konsonanten kommt nur der letzte auf die neue Zeile.
 - Link: [../?via=tutor#wespe](../?via=tutor#wespe)
 
@@ -176,12 +176,12 @@ Trennen heißt nicht neu schreiben: Kein Buchstabe fällt weg und keiner kommt d
   - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
 - Link zu Nummer n: `../?trennen-zeile=n&via=tutor#trennen-zeile`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt Katze. → Lösung: Kat-ze
+  - Nr. 1: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht Katze. → Lösung: Kat-ze
   - Nr. 2: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Heute übt die Klasse das Wort Winter. → Lösung: Win-ter
-  - Nr. 3: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt Welle. → Lösung: Wel-le
+  - Nr. 3: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht Welle. → Lösung: Wel-le
   - Nr. 4: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Heute übt die Klasse das Wort Wespe. → Lösung: Wes-pe
   - Nr. 5: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Auf dem Zettel steht das Wort Wolke. → Lösung: Wol-ke
-  - Nr. 6: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt Wespe. → Lösung: Wes-pe
+  - Nr. 6: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht Wespe. → Lösung: Wes-pe
   - Nr. 7: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Auf dem Zettel steht das Wort Wespe. → Lösung: Wes-pe
   - Nr. 8: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Auf dem Zettel steht das Wort Lampe. → Lösung: Lam-pe
   - Nr. 9: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Auf dem Zettel steht das Wort Helden. → Lösung: Hel-den
@@ -189,9 +189,9 @@ Trennen heißt nicht neu schreiben: Kein Buchstabe fällt weg und keiner kommt d
   - Nr. 11: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Heute übt die Klasse das Wort Karpfen. → Lösung: Karp-fen
   - Nr. 12: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Heute übt die Klasse das Wort Welle. → Lösung: Wel-le
   - Nr. 13: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Auf dem Zettel steht das Wort Tanne. → Lösung: Tan-ne
-  - Nr. 14: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt Kiste. → Lösung: Kis-te
-  - Nr. 15: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt Tanne. → Lösung: Tan-ne
-  - Nr. 16: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt Karpfen. → Lösung: Karp-fen
+  - Nr. 14: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht Kiste. → Lösung: Kis-te
+  - Nr. 15: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht Tanne. → Lösung: Tan-ne
+  - Nr. 16: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht Karpfen. → Lösung: Karp-fen
   - Nr. 17: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Heute übt die Klasse das Wort rennen. → Lösung: ren-nen
   - Nr. 18: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Auf dem Zettel steht das Wort singen. → Lösung: sin-gen
   - Nr. 19: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Auf dem Zettel steht das Wort Welle. → Lösung: Wel-le
@@ -200,41 +200,46 @@ Trennen heißt nicht neu schreiben: Kein Buchstabe fällt weg und keiner kommt d
   - Nr. 22: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Auf dem Zettel steht das Wort Winter. → Lösung: Win-ter
   - Nr. 23: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Heute übt die Klasse das Wort sinken. → Lösung: sin-ken
   - Nr. 24: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Auf dem Zettel steht das Wort Karpfen. → Lösung: Karp-fen
-  - Nr. 25: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt Eltern. → Lösung: El-tern
+  - Nr. 25: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht Eltern. → Lösung: El-tern
   - Nr. 26: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Auf dem Zettel steht das Wort Eltern. → Lösung: El-tern
   - Nr. 27: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Heute übt die Klasse das Wort Wolke. → Lösung: Wol-ke
   - Nr. 28: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Heute übt die Klasse das Wort Städte. → Lösung: Städ-te
-  - Nr. 29: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt Helden. → Lösung: Hel-den
+  - Nr. 29: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht Helden. → Lösung: Hel-den
   - Nr. 30: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Auf dem Zettel steht das Wort Fenster. → Lösung: Fens-ter
   - Nr. 31: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Heute übt die Klasse das Wort Eltern. → Lösung: El-tern
-  - Nr. 32: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt sitzen. → Lösung: sit-zen
+  - Nr. 32: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht sitzen. → Lösung: sit-zen
   - Nr. 33: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Heute übt die Klasse das Wort Fenster. → Lösung: Fens-ter
   - Nr. 34: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Heute übt die Klasse das Wort sitzen. → Lösung: sit-zen
   - Nr. 35: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Auf dem Zettel steht das Wort Tulpe. → Lösung: Tul-pe
   - Nr. 36: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Heute übt die Klasse das Wort Tulpe. → Lösung: Tul-pe
-  - Nr. 37: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt Städte. → Lösung: Städ-te
+  - Nr. 37: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht Städte. → Lösung: Städ-te
   - Nr. 38: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Auf dem Zettel steht das Wort Katze. → Lösung: Kat-ze
-  - Nr. 39: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt Wolke. → Lösung: Wol-ke
+  - Nr. 39: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht Wolke. → Lösung: Wol-ke
   - Nr. 40: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Heute übt die Klasse das Wort Helden. → Lösung: Hel-den
-  - Nr. 41: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt Winter. → Lösung: Win-ter
+  - Nr. 41: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht Winter. → Lösung: Win-ter
   - Nr. 42: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Heute übt die Klasse das Wort Katze. → Lösung: Kat-ze
   - Nr. 43: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Auf dem Zettel steht das Wort Kiste. → Lösung: Kis-te
   - Nr. 44: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Auf dem Zettel steht das Wort sinken. → Lösung: sin-ken
-  - Nr. 45: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt singen. → Lösung: sin-gen
+  - Nr. 45: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht singen. → Lösung: sin-gen
   - Nr. 46: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Heute übt die Klasse das Wort Tanne. → Lösung: Tan-ne
-  - Nr. 47: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt Lampe. → Lösung: Lam-pe
+  - Nr. 47: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht Lampe. → Lösung: Lam-pe
   - Nr. 48: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Heute übt die Klasse das Wort singen. → Lösung: sin-gen
-  - Nr. 49: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt Tulpe. → Lösung: Tul-pe
+  - Nr. 49: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht Tulpe. → Lösung: Tul-pe
   - Nr. 50: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Auf dem Zettel steht das Wort rennen. → Lösung: ren-nen
-  - Nr. 51: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt sinken. → Lösung: sin-ken
-  - Nr. 52: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt rennen. → Lösung: ren-nen
-  - Nr. 53: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Mitten am Zeilenende kommt Fenster. → Lösung: Fens-ter
+  - Nr. 51: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht sinken. → Lösung: sin-ken
+  - Nr. 52: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht rennen. → Lösung: ren-nen
+  - Nr. 53: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht Fenster. → Lösung: Fens-ter
   - Nr. 54: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Heute übt die Klasse das Wort Lampe. → Lösung: Lam-pe
 
 ### Aufgabe paare
 
-- Aufgabe: Ordne jedem Wort seine Trennung zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Karte – Kar-te; Kiste – Kis-te; Regen – Re-gen; Butter – But-ter
+- Aufgabe: Welche Trennungen sind richtig?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Gar-ten – Zwei Konsonanten, nur der letzte geht mit.
+  - ✗ Ta-nte – n und t: Nur t kommt auf die neue Zeile.
+  - ✓ Na-gel – Ein Konsonant zwischen zwei Vokalen kommt auf die neue Zeile.
+  - ✗ Mitt-ag – Von zwei gleichen Konsonanten bleibt nur einer oben.
+- Lösung: Gar-ten; Na-gel
 - Erklärung: Zähle die Konsonanten zwischen den Vokalen: Einer geht mit, sind es mehrere, nur der letzte.
 - Link: [../?via=tutor#paare](../?via=tutor#paare)
