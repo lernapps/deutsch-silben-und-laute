@@ -1,5 +1,6 @@
 # Texte für Kinder (Regeln #488, Nachtrag 3). Platzhalter in {…} füllt die Komponente. Keine Meldung nennt die Lösung.
 - { id: teile, text: "Deine Teile:" }
+- { id: silben, text: "Deine Silben:" }
 - { id: zuruecksetzen, text: "Zurücksetzen" }
 - { id: grenze.nach, text: "Buchstabe {n}: {buchstabe}. Antippen setzt die Grenze danach." }
 - { id: hinweis, text: "Hinweis:" }
@@ -8,7 +9,7 @@
 - { id: luecke.feld, text: "Schreib die fehlenden Buchstaben:" }
 - {
     id: silben.auftrag,
-    text: "Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe.",
+    text: "Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen.",
   }
 - { id: silben.leer, text: "Du hast noch keine Grenze gesetzt. Tippe einen Buchstaben an." }
 - {
@@ -23,7 +24,7 @@
 - { id: silben.zuwenig, text: "„{wort}“ hat mehr Silben. Sprich das Wort langsam und klatsche jede Silbe mit." }
 - {
     id: silben.anders,
-    text: "Die Anzahl stimmt, aber eine Grenze sitzt falsch. Sprich „{wort}“ langsam: Wo beginnt die nächste Silbe?",
+    text: "Die Anzahl stimmt, aber eine Grenze sitzt falsch. Prüf die Regel: Ein Konsonant zwischen zwei Kernen beginnt die nächste Silbe, von mehreren nur der letzte. Zusammengesetzte Wörter teilst du zuerst an der Naht.",
   }
 - { id: bausteine.auftrag, text: "Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art." }
 - { id: bausteine.leer, text: "Setz zuerst die Grenzen und wähle jede Art." }

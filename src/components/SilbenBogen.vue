@@ -13,6 +13,8 @@ const props = defineProps<{
   woerter: Wort[];
   /** Die Übungsgruppen, aus denen die Wörter kommen. @verbatim */
   gruppen: string[];
+  /** ids der Wörter, die nicht gezogen werden. @verbatim */
+  ohne?: string[];
   fantasie?: Bauplan[];
   /** @verbatim */
   fantasiearten?: string[];
@@ -137,7 +139,7 @@ const verl = computed(() => {
           ></span>
         </div>
       </div>
-      <p class="sb-stand" aria-live="polite">{{ t("teile") }} {{ ansage }}</p>
+      <p class="sb-stand" aria-live="polite">{{ t(task.modus === "silben" ? "silben" : "teile") }} {{ ansage }}</p>
 
       <ul v-if="task.modus === 'bausteine'" class="sb-arten">
         <li v-for="(teil, i) in gruppenTeile" :key="`${teil}${i}`">
@@ -312,6 +314,15 @@ button.sb-buchstabe.sb-schnitt {
 .sb-arten select,
 .sb-zurueck {
   min-height: 2.75rem;
+}
+
+.sb-zurueck {
+  padding: 0 0.75rem;
+  border: 1px solid var(--page-accent);
+  border-radius: 0.3rem;
+  background: var(--page-background);
+  color: var(--page-text);
+  font: inherit;
 }
 
 .sb-wahl {

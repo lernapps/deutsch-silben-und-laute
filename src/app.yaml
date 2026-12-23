@@ -3,7 +3,7 @@ format: 2
 strand: deutsch/schreiben
 title: Silben und Laute
 intro: |
-  Sprich ein Wort in **Silben**. Jede Silbe ist ein **Bogen**. An den Bögen liest du ab, wie du das Wort schreibst und
+  Sprich ein Wort in **Silben**. Unter jede Silbe kommt ein **Bogen**. An den Bögen liest du ab, wie du das Wort schreibst und
   wo du es am Zeilenende trennst.
 
   Die App stellt dir immer neue Wörter. Manche Sätze sind ein bisschen verrückt, und manche Wörter gibt es gar nicht.

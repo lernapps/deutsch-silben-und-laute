@@ -33,7 +33,16 @@ const liste = computed(() =>
       n += b.t.length;
       return { von, bis: n, art: NAMEN[b.art] ?? b.art };
     });
-    return [{ w, boegen: boegen(w), kern: kern(w), silben: teile(w.wort, grenzen(w.silben)).join(" – "), bau }];
+    return [
+      {
+        w,
+        boegen: boegen(w),
+        kern: kern(w),
+        silben: teile(w.wort, grenzen(w.silben)).join(" – "),
+        betont: w.silben[w.betont] ?? "",
+        bau,
+      },
+    ];
   }),
 );
 </script>
@@ -80,7 +89,9 @@ const liste = computed(() =>
         </div>
       </div>
       <p v-if="silbentext" class="sba-text">
-        Silben: {{ e.silben }}<span v-if="laenge && e.w.laenge">, betonter Vokal {{ e.w.laenge }}</span>
+        Silben: {{ e.silben }} (betont: {{ e.betont }})<span v-if="laenge && e.w.laenge"
+          >, betonter Vokal {{ e.w.laenge }}</span
+        >
       </p>
     </li>
   </ul>
@@ -131,7 +142,7 @@ const liste = computed(() =>
 }
 
 .sba-betont {
-  border-bottom-width: 5px;
+  border-bottom-width: 7px;
 }
 
 .sba-baustein {

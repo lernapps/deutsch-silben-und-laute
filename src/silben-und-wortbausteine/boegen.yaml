@@ -10,14 +10,15 @@ blocks:
     blocks:
       - type: text
         text: |
-          Sprich das Wort unten und klatsche dabei. Bei jedem Klatschen entsteht eine **Silbe**. Setz die Grenzen dort,
-          wo eine neue Silbe beginnt.
+          Sprich das Wort unten und klatsche dabei: Jeder Klatscher ist eine **Silbe**. Unter dem Wort liegt erst ein
+          einziger Bogen. Teile ihn, bis unter jeder Silbe ein eigener Bogen liegt.
       - type: vue-component
         id: boegen-start
         component: SilbenBogen
         props:
           modus: silben
           gruppen: [t-eins, t-mehr]
+          ohne: [hose, wespe, tanne, kuchen, zucker, wiese, regenwurm, butterbrot, vereisen, abend, freibad, fenster]
           woerter: { data: woerter }
           texte: { data: meldungen }
         examples:
@@ -35,17 +36,22 @@ blocks:
     blocks:
       - type: text
         text: |
-          Unter jede Silbe malst du einen **Bogen**. Jede Silbe hat genau einen **Kern**: einen Vokal (a, e, i, o, u),
+          Unter jede Silbe kommt ein **Bogen**. Jede Silbe hat genau einen **Kern**: einen Vokal (a, e, i, o, u),
           einen Umlaut (ä, ö, ü) oder einen Zwielaut (au, äu, ei, ai, eu). Auch „ie“ (wie in „Wie-se“) ist ein Kern.
           Ohne Kern gibt es keine Silbe.
+          Alle anderen Buchstaben heißen **Konsonanten**.
 
           Beim Klatschen hörst du nicht immer genau, wo die Grenze liegt. Dann hilft die Schreibung:
 
           - Steht zwischen zwei Kernen nur ein Konsonant, beginnt er die nächste Silbe: Ho – se.
           - Stehen mehrere, geht nur der letzte in die nächste Silbe: Wes – pe, Tan – ne.
           - ch, sch und ck zählen wie ein Konsonant und bleiben zusammen: Ku – chen, Zu – cker.
+          - Zusammengesetzte Wörter und Wörter mit Vorsilbe teilst du zuerst an der Naht: But – ter – brot, ver – ei – sen.
 
-          Eine Silbe sprichst du lauter als die anderen. Das ist die **betonte Silbe**. Ihr Bogen ist dicker.
+          Das A in „A – bend“ ist beim Sprechen eine Silbe. Am Zeilenende trennt man einen einzelnen Buchstaben aber nicht
+          ab. Das lernst du im Kapitel über die Trennung.
+
+          Eine Silbe sprichst du lauter: die **betonte Silbe**. Ihr Bogen ist dicker.
       - type: vue-component
         id: figur-boegen
         component: SilbenBogenAnzeige
@@ -57,7 +63,7 @@ blocks:
           Drei Wörter mit Bögen: Ho – se (Ho betont), Wes – pe (Wes betont), Re – gen – wurm (Re betont).
       - type: definition
         term: Silbe
-        explanation: Eine Silbe ist ein Sprechstück eines Wortes. Du sprichst sie in einem Klatscher.
+        explanation: Eine Silbe ist ein Teil eines Wortes, den du in einem Klatscher sprichst.
       - type: definition
         term: Kern
         explanation: Der Kern einer Silbe ist ihr Vokal, Umlaut oder Zwielaut.
@@ -74,13 +80,14 @@ blocks:
         props:
           modus: silben
           gruppen: [t-mehr, t-ch, t-einzel, silben3]
+          ohne: [hose, wespe, tanne, kuchen, zucker, wiese, regenwurm, butterbrot, vereisen, abend, freibad, fenster]
           woerter: { data: woerter }
           texte: { data: meldungen }
         examples:
           accepted:
             - answer:
-                - 3
-                - 5
+                - 4
+                - 8
               seed: 1
           rejected:
             - answer:
@@ -102,7 +109,7 @@ blocks:
         explanation: Jede Silbe hat genau einen Kern. „st“ allein kann keine Silbe sein.
       - type: single-choice
         id: freibad
-        text: "Mira setzt unter „Freibad“ drei Bögen, weil sie drei Vokale zählt: e, i und a. Was hat sie übersehen?"
+        text: "Mira setzt unter „Freibad“ drei Bögen, weil sie die Buchstaben e, i und a zählt. Was hat sie übersehen?"
         options:
           - text: "„ei“ ist zusammen ein Kern, ein Zwielaut."
             correct: true
@@ -120,13 +127,14 @@ blocks:
         props:
           modus: silben
           gruppen: [silben3]
+          ohne: [hose, wespe, tanne, kuchen, zucker, wiese, regenwurm, butterbrot, vereisen, abend, freibad, fenster]
           woerter: { data: woerter }
           texte: { data: meldungen }
         examples:
           accepted:
             - answer:
-                - 3
-                - 6
+                - 2
+                - 4
               seed: 1
           rejected:
             - answer:

@@ -18,6 +18,8 @@ export interface Props {
   modus: string;
   woerter: Wort[];
   gruppen: string[];
+  /** ids der Wörter, die der Text der Seite schon vormacht. */
+  ohne?: string[] | undefined;
   /** Ausgedachte Wörter: die Baupläne; nur im Modus luecke. */
   fantasie?: Bauplan[] | undefined;
   fantasiearten?: string[] | undefined;
@@ -56,6 +58,8 @@ export const ARTNAME: Record<string, string> = {
 export function auswahl(props: Props): Wort[] {
   return props.woerter.filter((w) => {
     if (!w.gruppen.some((g) => props.gruppen.includes(g))) return false;
+    // längere Wörter hätten am Handy zu schmale Buchstaben zum Antippen
+    if (w.wort.length > 11 || props.ohne?.includes(w.id)) return false;
     if (props.modus === "bausteine") return !!w.bausteine;
     if (props.modus === "vokal") return !!w.laenge && w.silben.length === 2;
     if (props.modus === "luecke") return !!w.luecken?.some((l) => props.gruppen.includes(l.gruppe));
@@ -227,8 +231,8 @@ const mitStrichen = (w: string, stellen: readonly number[]) => teile(w, stellen)
 
 export function describe(task: Task, props: Props, _lang?: string): { task: string; solution: string } {
   const auftrag = meldung(props.texte, `${task.modus}.auftrag${task.aufgabe === "zeile" ? ".zeile" : ""}`) ?? "";
-  if (task.modus === "silben")
-    return { task: `${auftrag} Wort: ${task.wort}`, solution: mitStrichen(task.wort, grenzen(task.silben)) };
+  const sprechen = teile(task.wort, grenzen(task.silben)).join(" – ");
+  if (task.modus === "silben") return { task: `${auftrag} Wort: ${task.wort}`, solution: sprechen };
   if (task.modus === "trennen") {
     const s = erlaubt(task);
     return {
@@ -238,7 +242,7 @@ export function describe(task: Task, props: Props, _lang?: string): { task: stri
   }
   if (task.modus === "vokal") {
     return {
-      task: `${auftrag} Wort: ${mitStrichen(task.wort, grenzen(task.silben))}`,
+      task: `${auftrag} Wort: ${sprechen}`,
       solution: `${silbenart(task)} und ${task.laenge}`,
     };
   }
