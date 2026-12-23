@@ -34,7 +34,7 @@
   }
 - {
     id: bausteine.art,
-    text: "Die Grenzen stimmen, aber eine Art nicht. Der Stamm trägt die Bedeutung, die Vorsilbe steht davor, Nachsilbe und Endung dahinter.",
+    text: "Die Grenzen stimmen, aber die Art von „{teil}“ nicht. Der Stamm trägt die Bedeutung, die Vorsilbe steht davor, Nachsilbe und Endung dahinter.",
   }
 - { id: bausteine.waehlen, text: "Art wählen" }
 - {
@@ -56,7 +56,7 @@
     text: "Zwischen „{links}“ und „{rechts}“ wird nicht getrennt. Trenne nach Sprechsilben: Stehen mehrere Konsonanten zwischen Vokalen, kommt nur der letzte auf die neue Zeile. Zusammensetzungen und Vorsilben trennst du zuerst an der Naht.",
   }
 - { id: vokal.auftrag, text: "Schau auf den dicken Bogen: die betonte Silbe." }
-- { id: vokal.hinweis, text: "Betonte Silbe: „{silbe}“. Der betonte Vokal ist unterstrichen: {vokal}." }
+- { id: vokal.hinweis, text: "Betonte Silbe: „{silbe}“. Der betonte Vokal ist fett und umrahmt: {vokal}." }
 - { id: vokal.silbe.frage, text: "Die betonte Silbe ist …" }
 - { id: vokal.laenge.frage, text: "Der Vokal ist …" }
 - { id: vokal.leer, text: "Wähle bei beiden Fragen eine Antwort." }
@@ -68,6 +68,8 @@
 - { id: luecke.auftrag, text: "Welche Buchstaben gehören in die Lücke?" }
 - { id: luecke.leer, text: "Schreib zuerst etwas in die Lücke." }
 - { id: luecke.gross, text: "Die Buchstaben stimmen. Schau auf groß und klein." }
+- { id: verlaengert.selbst, text: "Verlängere erst selbst. Dann hier vergleichen." }
+- { id: luecke.s-stamm, text: "Von welchem Wort kommt diese Form? Schau, wie dessen Stamm geschrieben wird." }
 - { id: luecke.anders, text: "Lies den Hinweis noch einmal: Ist der Vokal lang oder kurz?" }
 - {
     id: luecke.l-doppelt,

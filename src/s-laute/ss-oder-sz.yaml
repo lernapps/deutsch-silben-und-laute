@@ -54,18 +54,18 @@ blocks:
     blocks:
       - type: single-choice
         id: strasse
-        text: Warum schreibst du „Straße“ mit ß?
+        text: "Warum schreibst du „Straße“ mit ß?"
         options:
-          - text: Weil das a kurz ist.
-            correct: false
-            info: "Das a ist lang: Stra-ße."
-          - text: Weil das s zischt und davor ein langer Vokal steht.
+          - text: "Weil das s zischt und davor ein langer Vokal steht."
             correct: true
             info: "Zischt und lang: ß."
-          - text: Weil das s summt.
+          - text: "Weil davor ein kurzer Vokal steht und das s zischt."
             correct: false
-            info: Summt es, wäre es s.
-        explanation: Erst Klang prüfen, dann Vokallänge.
+            info: "Das a ist lang: Stra-ße."
+          - text: "Weil das s zwischen zwei Vokalen summt."
+            correct: false
+            info: "Summt es, wäre es s."
+        explanation: "Erst Klang prüfen, dann Vokallänge."
       - type: vue-component
         id: ss-ueben
         component: SilbenBogen
@@ -97,20 +97,23 @@ blocks:
               seed: 1
       - type: multiple-choice
         id: sz-waehlen
-        text: Welche Wörter schreibt man mit ß?
+        text: "Welche Wörter schreibt man mit ß?"
         options:
-          - text: drau▯en
+          - text: "drau▯en"
             correct: true
-            info: Zwielaut au.
-          - text: Ta▯e
+            info: "Zwielaut au."
+          - text: "Ta▯e"
             correct: false
             info: "Kurzes a: ss."
-          - text: flie▯en
+          - text: "flie▯en"
             correct: true
-            info: Langes i (ie), zischt.
-          - text: kü▯en
+            info: "Langes i (ie), zischt."
+          - text: "kü▯en"
             correct: false
             info: "Kurzes ü: ss."
+          - text: "au▯er"
+            correct: true
+            info: "Zwielaut au."
         explanation: "Kurz: ss. Lang oder Zwielaut: ß."
       - type: vue-component
         id: ss-gemischt

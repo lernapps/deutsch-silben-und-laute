@@ -10,8 +10,10 @@ blocks:
     title: Probier es aus
     blocks:
       - type: text
-        text: Sprich **Ofen** und **offen** laut. Das o klingt nicht gleich. Schau bei den Wörtern unten auf den dicken
-          Bogen und entscheide.
+        text: >-
+          Sprich **Ofen** und **offen** laut. Das o klingt nicht gleich. Schau bei den Wörtern unten auf den dicken
+          Bogen und entscheide. „Offen“ heißt: Die Silbe endet mit dem Vokal. „Geschlossen“ heißt: Danach kommt noch
+          ein Konsonant.
       - type: vue-component
         id: laenge-start
         component: SilbenBogen
@@ -83,21 +85,24 @@ blocks:
     blocks:
       - type: multiple-choice
         id: lang-finden
-        text: Bei welchen Wörtern ist der betonte Vokal lang?
+        text: "Bei welchen Wörtern ist der betonte Vokal lang?"
         options:
-          - text: Igel
+          - text: "Igel"
             correct: true
             info: "I-gel: Die betonte Silbe ist offen."
-          - text: Insel
+          - text: "Insel"
             correct: false
             info: "In-sel: Nach dem i steht noch ein n in der Silbe."
-          - text: Nase
+          - text: "Nase"
             correct: true
             info: "Na-se: Die Silbe endet mit dem a."
-          - text: Winter
+          - text: "Winter"
             correct: false
             info: "Win-ter: geschlossen, also kurz."
-        explanation: Achte darauf, wo die erste Silbe endet.
+          - text: "Ofen"
+            correct: true
+            info: "O-fen: offen, also lang."
+        explanation: "Achte darauf, wo die erste Silbe endet."
       - type: vue-component
         id: laenge-ueben
         component: SilbenBogen
@@ -127,30 +132,30 @@ blocks:
         id: stift
         text: Welches Wort hat eine geschlossene betonte Silbe mit kurzem Vokal?
         options:
-          - text: Rose
-            correct: false
-            info: Ro-se endet in der ersten Silbe mit o.
           - text: Lampe
             correct: true
             info: "Lam-pe: Nach dem a folgt noch ein m."
+          - text: Rose
+            correct: false
+            info: Ro-se endet in der ersten Silbe mit o.
           - text: Ufer
             correct: false
             info: U-fer ist offen.
         explanation: Sprich die Silben einzeln.
       - type: single-choice
         id: tueten
-        text: Warum ist das ü in „Tüte“ lang?
+        text: "Warum ist das ü in „Tüte“ lang?"
         options:
-          - text: Weil die betonte Silbe „Tü“ offen ist.
+          - text: "Weil das Wort aus genau zwei Silben besteht."
+            correct: false
+            info: "„Wolke“ hat auch zwei Silben, das o ist kurz."
+          - text: "Weil ein ü in jedem Wort lang gesprochen wird."
+            correct: false
+            info: "In „Hütte“ ist das ü kurz."
+          - text: "Weil die betonte Silbe „Tü“ offen ist."
             correct: true
             info: "Tü-te: Die erste Silbe endet mit dem Vokal."
-          - text: Weil das Wort zwei Silben hat.
-            correct: false
-            info: „Wolke“ hat auch zwei Silben, das o ist kurz.
-          - text: Weil ü immer lang ist.
-            correct: false
-            info: In „Hütte“ ist das ü kurz.
-        explanation: Es zählt, wie die betonte Silbe endet.
+        explanation: "Es zählt, wie die betonte Silbe endet."
       - type: true-false
         id: mond
         text: Jeder betonte Vokal in einer geschlossenen Silbe ist kurz.

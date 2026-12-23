@@ -30,19 +30,21 @@ Regeln: „offen heißt lang“ immer als „meist“; ch, sch, ng werden nie ve
 
 ## Exercise patterns
 
-Alle im Modul `SilbenBogen` (Modus = Prop `modus`), Wörter aus `src/data/woerter.yaml`, Auswahl über `gruppen`, ausgedachte Wörter über `fantasie` und `fantasiearten` (`src/data/fantasie.yaml`, `erfinde` in `Wortkasten.ts`; jede dritte Aufgabe). `ohne` nimmt Wörter heraus, die der Seitentext schon vormacht. Wörter über 11 Buchstaben werden nie gezogen (Buchstaben am Handy sonst zu schmal).
+Alle im Modul `SilbenBogen` (Modus = Prop `modus`), Wörter aus `src/data/woerter.yaml`, Auswahl über `gruppen`, ausgedachte Wörter über `fantasie` und `fantasiearten` (`src/data/fantasie.yaml`: eine von Hand geprüfte Wortliste je Schreibung, `erfinde` in `Wortkasten.ts`; knapp jede dritte Aufgabe). `ohne` nimmt Wörter heraus, die der Seitentext schon vormacht. Wörter über 11 Buchstaben werden nie gezogen (Buchstaben am Handy sonst zu schmal).
 
 - `silben`: Bögen setzen (Grenzen antippen).
 - `bausteine`: Grenzen setzen und jede Art wählen.
 - `trennen`: alle erlaubten Trennstellen; `aufgabe: zeile` = ein Trennstrich im Satz am Zeilenende, jede erlaubte Stelle gilt. Bei „alle“ gibt es die Antwort „Das Wort bleibt ganz“.
 - `vokal`: betonte Silbe offen/geschlossen und Vokal lang/kurz.
-- `luecke`: Buchstaben tippen; Hinweis nennt Laut und Länge, nie die Schreibung.
+- `luecke`: Buchstaben tippen; Bei echten Wörtern nennt der Hinweis nur, was man hört (Laut; bei s „summt“/„zischt“), nie die Länge und nie die Schreibung: die Länge entscheidet das Kind. Bei ausgedachten Wörtern nennt er die Länge. Merkwörter stehen vorher als Liste in der Regel.
 
 `reason` nennt Probe oder Regel (Vorlagen in `src/data/meldungen.yaml`), nie die Lösung.
 
+Gruppen mit eigener Aufgabe: `t-naht` (Trennung, die nur mit der Naht-Regel gelingt), `s-stamm` (ss aus dem Stamm, z. B. küsst).
+
 ## Figures
 
-`SilbenBogenAnzeige` (Wörter als Bögen mit Bausteinen, ohne Antwort). Betonte Silbe: dicker Bogen; langer Vokal Strich darunter, kurzer Punkt; Gelenk: die Bögen überlappen. Farbe trägt nie allein eine Bedeutung. Alt-/nojs-Text nennt Silben und Zeichen.
+`SilbenBogenAnzeige` (Wörter als Bögen mit Bausteinen, ohne Antwort). Im Modus `vokal` ist der betonte Vokal fett und umrahmt (kein Unterstrich, der wäre das Zeichen für lang). Betonte Silbe: dicker Bogen; langer Vokal Strich darunter, kurzer Punkt; Gelenk: die Bögen überlappen. Farbe trägt nie allein eine Bedeutung. Alt-/nojs-Text nennt Silben und Zeichen.
 
 ## Sources
 
@@ -61,4 +63,7 @@ Amtliches Regelwerk 2024 samt Wörterverzeichnis, Kopie beim MK Niedersachsen: h
 - An der Naht von Zusammensetzungen und Vorsilben wird zuerst getrennt (ver-eisen, Haus-tür); „immer nach dem ersten Konsonanten“ darf keine Aufgabe als Regel nahelegen, spätere Runden mischen Zusammensetzungen, ch, sch, ck.
 - Ein einzelner Buchstabe wird nicht abgetrennt, auch wenn er eine eigene Sprechsilbe ist (A – bend).
 - Die Kern-Liste nennt auch ai, äu und ie.
+- Ausgedachte Wörter nie frei zusammensetzen: ein Baukasten erzeugte anstößige und wirkliche Wörter.
+- Keine Antwort, die im Regeltext derselben Seite steht oder die man an den Buchstaben ablesen kann.
+- Richtige Antwort nicht an immer derselben Stelle und nicht immer die längste (Test für die Lage).
 - Strich (lang) und Punkt (kurz) erst zeigen, wenn die Seite sie erklärt (`laenge: true`).

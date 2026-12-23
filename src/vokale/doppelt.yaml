@@ -59,18 +59,18 @@ blocks:
     blocks:
       - type: single-choice
         id: welle
-        text: Warum schreibst du „Welle“ mit zwei l?
+        text: "Warum schreibst du „Welle“ mit zwei l?"
         options:
-          - text: Weil nach dem kurzen e nur ein l zu hören ist.
+          - text: "Weil das Wort aus zwei Silben besteht."
+            correct: false
+            info: "„Held“ und „Wolke“ zeigen: Die Silbenzahl spielt keine Rolle."
+          - text: "Weil nach einem e immer zwei l stehen."
+            correct: false
+            info: "„Held“ hat nach e ein l und dann ein d."
+          - text: "Weil nach dem kurzen e nur ein l zu hören ist."
             correct: true
             info: "Kurzer Vokal und ein Konsonant: Du verdoppelst ihn."
-          - text: Weil das Wort lang ist.
-            correct: false
-            info: Die Wortlänge spielt keine Rolle. Es zählt der Vokal.
-          - text: Weil nach e immer zwei l stehen.
-            correct: false
-            info: „Held“ hat nach e ein l und dann ein d.
-        explanation: Kurzer Vokal und ein Konsonant danach.
+        explanation: "Kurzer Vokal und ein Konsonant danach."
       - type: vue-component
         id: doppelt-ueben
         component: SilbenBogen
@@ -101,21 +101,24 @@ blocks:
               seed: 1
       - type: multiple-choice
         id: nicht-doppelt
-        text: In welchen Wörtern verdoppelst du nicht?
+        text: "In welche Lücke kommt nur ein Buchstabe?"
         options:
-          - text: Wolke
+          - text: "Wo▯ke"
             correct: true
-            info: Nach o stehen l und k, also zwei Konsonanten.
-          - text: Hammer
+            info: "Wolke: Nach o stehen l und k, also wird nicht verdoppelt."
+          - text: "Ha▯er"
             correct: false
-            info: Nach a folgt nur ein m.
-          - text: Hose
+            info: "Hammer: kurzes a, ein m zu hören."
+          - text: "Ho▯e"
             correct: true
-            info: Das o ist lang.
-          - text: Zettel
+            info: "Hose: Das o ist lang."
+          - text: "Ze▯el"
             correct: false
-            info: Kurzes e und ein t.
-        explanation: Verdoppelt wird nur bei kurzem Vokal und einem Konsonanten.
+            info: "Zettel: kurzes e, ein t zu hören."
+          - text: "La▯pe"
+            correct: true
+            info: "Lampe: m und p sind schon zwei Konsonanten."
+        explanation: "Verdoppelt wird nur bei kurzem Vokal und einem Konsonanten."
       - type: vue-component
         id: doppelt-gemischt
         component: SilbenBogen

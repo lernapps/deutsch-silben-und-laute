@@ -96,12 +96,26 @@ blocks:
         text: Ein summendes s kann mit ß geschrieben werden.
         answer: false
         explanation: Nein. Summt es, schreibst du s.
-      - type: matching
+      - type: multiple-choice
         id: klang
-        text: Ordne zu.
-        pairs:
-          - left: Rose
-            right: summt
-          - left: Straße
-            right: zischt
-        explanation: Bei Rose summt das s, bei Straße zischt es.
+        text: "In welchen Wörtern summt das s?"
+        options:
+          - text: "Rose"
+            correct: true
+            info: "Ro-se: Das s summt."
+          - text: "Straße"
+            correct: false
+            info: "ß steht immer für ein zischendes s."
+          - text: "Besen"
+            correct: true
+            info: "Be-sen: Das s summt."
+          - text: "Tasse"
+            correct: false
+            info: "ss zischt."
+          - text: "Wiese"
+            correct: true
+            info: "Wie-se: Das s summt."
+          - text: "reißen"
+            correct: false
+            info: "ß zischt."
+        explanation: "ss und ß zischen immer. Ein summendes s ist ein einfaches s."

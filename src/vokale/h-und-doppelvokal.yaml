@@ -50,8 +50,12 @@ blocks:
           **Dehnungs-h**. Du lernst das Wort: **Zahl**, **Sohn**, **Uhr**, **fahren**. Viele Wörter mit langem Vokal
           vor l, m, n, r haben aber **kein** h: Tal, Name, Ton, Tür.
 
+          **Diese Merkwörter übst du hier:** Kahn, Zahl, Sohn, Uhr, fahren, Stuhl, Höhle, Bühne, wählen, bohren.
+          Lies sie dir gut durch.
 
-          Nur wenige Wörter verdoppeln den Vokal: **aa**, **ee**, **oo**: Haar, Meer, Boot.
+
+          Nur wenige Wörter verdoppeln den Vokal: **aa**, **ee**, **oo**: Haar, Meer, Boot, Schnee, Saal, Zoo, Tee,
+          Moos.
   - type: section
     id: uebung
     title: Übung
@@ -123,16 +127,19 @@ blocks:
             - l-ie
             - l-doppelt
             - l-ck
+            - l-tz
+            - l-ohne
+            - l-einfach
           woerter:
             data: woerter
           texte:
             data: meldungen
         examples:
           accepted:
-            - answer: h
+            - answer: tz
               seed: 1
           rejected:
-            - answer: hh
+            - answer: t
               seed: 1
   - type: section
     id: schreiben

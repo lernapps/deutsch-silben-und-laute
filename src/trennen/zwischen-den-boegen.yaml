@@ -66,12 +66,12 @@ blocks:
           - text: Ka-sten
             correct: false
             info: Nur der letzte Konsonant kommt auf die neue Zeile. Das s bleibt oben.
-          - text: Kast-en
-            correct: false
-            info: Bei mehreren Konsonanten beginnt die neue Zeile mit dem letzten von ihnen.
           - text: Kas-ten
             correct: true
             info: s und t stehen zwischen den Vokalen. Nur t kommt auf die neue Zeile.
+          - text: Kast-en
+            correct: false
+            info: Bei mehreren Konsonanten beginnt die neue Zeile mit dem letzten von ihnen.
         explanation: Bei mehreren Konsonanten kommt nur der letzte auf die neue Zeile.
       - type: vue-component
         id: trennen-ueben

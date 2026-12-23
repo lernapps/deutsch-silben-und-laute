@@ -227,9 +227,10 @@ const verl = computed(() => {
         }}</span>
         <span v-if="task.fantasie" class="sb-laut">{{ t("ausgedacht") }}</span>
       </p>
-      <p v-if="verl" class="sb-hinweis">
+      <details v-if="verl" :key="task.wort" class="sb-hinweis">
+        <summary>{{ t("verlaengert.selbst") }}</summary>
         <strong>{{ t("verlaengert") }}</strong> {{ verl }} ({{ task.luecke.verlhinweis }})
-      </p>
+      </details>
       <label class="sb-eingabe"
         ><span>{{ t("luecke.feld") }}</span>
         <span class="sb-reihe"
@@ -301,9 +302,8 @@ button.sb-buchstabe.sb-schnitt {
 }
 
 .sb-kern {
-  text-decoration: underline;
-  text-decoration-thickness: 3px;
-  text-underline-offset: 0.25rem;
+  font-weight: 700;
+  border: 2px solid var(--page-text);
 }
 
 .sb-bogen {

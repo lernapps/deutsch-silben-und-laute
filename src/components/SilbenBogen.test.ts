@@ -95,3 +95,17 @@ test("Ausgedachte Wörter: jedes Wort der Liste passt zu seiner Schreibung und z
     }
   }
 });
+
+test("ausgedachte Wörter bleiben die Ausnahme", () => {
+  const props: Props = {
+    modus: "luecke",
+    woerter,
+    texte,
+    gruppen: ["l-ck", "l-tz"],
+    fantasie,
+    fantasiearten: ["ck", "tz"],
+  };
+  const n = Array.from({ length: 1000 }, (_, i) => generate(i + 1, props)).filter((t) => t.fantasie).length;
+  expect(n).toBeGreaterThan(200);
+  expect(n).toBeLessThan(400);
+});

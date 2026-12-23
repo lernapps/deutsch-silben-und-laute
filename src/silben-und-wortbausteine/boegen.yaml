@@ -18,7 +18,35 @@ blocks:
         props:
           modus: silben
           gruppen: [t-eins, t-mehr]
-          ohne: [hose, wespe, tanne, kuchen, zucker, wiese, regenwurm, butterbrot, vereisen, abend, freibad, fenster]
+          ohne:
+            [
+              hose,
+              wespe,
+              tanne,
+              kuchen,
+              zucker,
+              wiese,
+              regenwurm,
+              butterbrot,
+              vereisen,
+              abend,
+              freibad,
+              fenster,
+              verkaufen,
+              verpacken,
+              besuchen,
+              entkommen,
+              bezahlen,
+              verstecken,
+              entdecken,
+              ungluecklich,
+              verkaeuferin,
+              freundlichkeit,
+              sauberkeit,
+              bezahlung,
+              entdeckung,
+              lehrerin,
+            ]
           woerter: { data: woerter }
           texte: { data: meldungen }
         examples:
@@ -80,29 +108,56 @@ blocks:
         props:
           modus: silben
           gruppen: [t-mehr, t-ch, t-einzel, silben3]
-          ohne: [hose, wespe, tanne, kuchen, zucker, wiese, regenwurm, butterbrot, vereisen, abend, freibad, fenster]
+          ohne:
+            [
+              hose,
+              wespe,
+              tanne,
+              kuchen,
+              zucker,
+              wiese,
+              regenwurm,
+              butterbrot,
+              vereisen,
+              abend,
+              freibad,
+              fenster,
+              verkaufen,
+              verpacken,
+              besuchen,
+              entkommen,
+              bezahlen,
+              verstecken,
+              entdecken,
+              ungluecklich,
+              verkaeuferin,
+              freundlichkeit,
+              sauberkeit,
+              bezahlung,
+              entdeckung,
+              lehrerin,
+            ]
           woerter: { data: woerter }
           texte: { data: meldungen }
         examples:
           accepted:
             - answer:
-                - 4
-                - 8
+                - 1
               seed: 1
           rejected:
             - answer:
-                - 1
+                - 2
               seed: 1
       - type: single-choice
         id: kern-fehlt
         text: "Ein Kind zerlegt das Wort „Fenster“ so: Fen – st – er. Was ist an dieser Zerlegung falsch?"
         options:
-          - text: Das Wort hat vier Silben.
-            correct: false
-            info: Klatsche „Fenster“ mit. Du klatschst zweimal, nicht viermal.
           - text: Im Teil „st“ fehlt ein Kern.
             correct: true
             info: Eine Silbe braucht einen Vokal, Umlaut oder Zwielaut. „st“ hat keinen.
+          - text: Das Wort hat vier Silben.
+            correct: false
+            info: Klatsche „Fenster“ mit. Du klatschst zweimal, nicht viermal.
           - text: Jede Silbe muss mit einem Konsonanten beginnen.
             correct: false
             info: Silben dürfen mit einem Vokal beginnen, zum Beispiel „A-bend“.
@@ -111,15 +166,15 @@ blocks:
         id: freibad
         text: "Mira setzt unter „Freibad“ drei Bögen, weil sie die Buchstaben e, i und a zählt. Was hat sie übersehen?"
         options:
-          - text: "„ei“ ist zusammen ein Kern, ein Zwielaut."
-            correct: true
-            info: "Zwei Vokalbuchstaben können zusammen ein Kern sein: „Frei – bad“ hat zwei Silben."
           - text: "„a“ ist kein Kern."
             correct: false
             info: "„a“ ist ein Vokal und damit ein Kern. Klatsche „Freibad“ mit."
           - text: "Jeder Vokalbuchstabe braucht einen eigenen Bogen, sie hat recht."
             correct: false
             info: "Klatsche „Freibad“ mit: Du klatschst nur zweimal."
+          - text: "„ei“ ist zusammen ein Kern, ein Zwielaut."
+            correct: true
+            info: "Zwei Vokalbuchstaben können zusammen ein Kern sein: „Frei – bad“ hat zwei Silben."
         explanation: Ein Kern ist ein Vokal, ein Umlaut oder ein Zwielaut wie „ei“. Zähle Kerne, nicht Buchstaben.
       - type: vue-component
         id: boegen-drei
@@ -127,14 +182,42 @@ blocks:
         props:
           modus: silben
           gruppen: [silben3]
-          ohne: [hose, wespe, tanne, kuchen, zucker, wiese, regenwurm, butterbrot, vereisen, abend, freibad, fenster]
+          ohne:
+            [
+              hose,
+              wespe,
+              tanne,
+              kuchen,
+              zucker,
+              wiese,
+              regenwurm,
+              butterbrot,
+              vereisen,
+              abend,
+              freibad,
+              fenster,
+              verkaufen,
+              verpacken,
+              besuchen,
+              entkommen,
+              bezahlen,
+              verstecken,
+              entdecken,
+              ungluecklich,
+              verkaeuferin,
+              freundlichkeit,
+              sauberkeit,
+              bezahlung,
+              entdeckung,
+              lehrerin,
+            ]
           woerter: { data: woerter }
           texte: { data: meldungen }
         examples:
           accepted:
             - answer:
                 - 2
-                - 4
+                - 5
               seed: 1
           rejected:
             - answer:

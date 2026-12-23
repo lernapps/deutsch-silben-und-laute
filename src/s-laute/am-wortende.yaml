@@ -59,15 +59,15 @@ blocks:
         id: glas
         text: Warum schreibst du „Glas“ mit s?
         options:
+          - text: Weil das s in „Gläser“ summt.
+            correct: true
+            info: Die lange Form zeigt es.
           - text: Weil der Vokal kurz ist.
             correct: false
             info: Das a ist lang.
           - text: Weil man am Ende immer s schreibt.
             correct: false
             info: „Fuß“ endet nicht auf s.
-          - text: Weil das s in „Gläser“ summt.
-            correct: true
-            info: Die lange Form zeigt es.
         explanation: Verlängern, dann hinhören.
       - type: vue-component
         id: ende-ueben

@@ -46,28 +46,31 @@ blocks:
           ganz: Die Silben heißen A – bend, aber das A darf nicht allein stehen.
 
 
-          Nur beim Trennen auf dem Blatt steht so „Zu-cker“. Beim Sprechen hörst du das k auch in der ersten Silbe.
+          So, „Zu-cker“, schreibst du nur beim Trennen. Beim Sprechen hörst du das k auch in der ersten Silbe.
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: multiple-choice
         id: ganz-bleibt
-        text: Welche Wörter darfst du nicht trennen?
+        text: "Welche Wörter darfst du nicht trennen?"
         options:
-          - text: Igel
+          - text: "Igel"
             correct: true
-            info: Die erste Silbe wäre nur ein I. Ein einzelner Buchstabe bleibt nicht allein.
-          - text: Eimer
+            info: "Die erste Silbe wäre nur ein I. Ein einzelner Buchstabe bleibt nicht allein."
+          - text: "Eimer"
             correct: false
-            info: „Ei“ sind zwei Buchstaben. Darum darfst du Ei-mer trennen.
-          - text: Ufer
+            info: "„Ei“ sind zwei Buchstaben. Darum darfst du Ei-mer trennen."
+          - text: "Ufer"
             correct: true
-            info: Die erste Silbe wäre nur ein U.
-          - text: Auge
+            info: "Die erste Silbe wäre nur ein U."
+          - text: "Auge"
             correct: false
             info: "„Au“ sind zwei Buchstaben: Au-ge."
-        explanation: Ei und Au sind zwei Buchstaben, I und U nur einer.
+          - text: "Ofen"
+            correct: true
+            info: "Die erste Silbe wäre nur ein O."
+        explanation: "Ei und Au sind zwei Buchstaben, I, U und O nur einer."
       - type: single-choice
         id: zucker
         text: Wie trennst du „Socke“?
@@ -75,12 +78,12 @@ blocks:
           - text: Sok-ke
             correct: false
             info: Beim Trennen kommt kein neuer Buchstabe dazu.
-          - text: So-cke
-            correct: true
-            info: ck bleibt zusammen und kommt auf die neue Zeile.
           - text: Soc-ke
             correct: false
             info: c und k gehören zusammen.
+          - text: So-cke
+            correct: true
+            info: ck bleibt zusammen und kommt auf die neue Zeile.
         explanation: ck bleibt zusammen.
       - type: vue-component
         id: bleibt-ueben
@@ -90,6 +93,7 @@ blocks:
           gruppen:
             - t-ch
             - t-einzel
+            - t-eins
           woerter:
             data: woerter
           texte:
@@ -97,7 +101,7 @@ blocks:
         examples:
           accepted:
             - answer:
-                - 3
+                - 2
               seed: 1
           rejected:
             - answer:
@@ -110,12 +114,12 @@ blocks:
           - text: Kü-che
             correct: false
             info: "ch bleibt zusammen: Das ist richtig."
-          - text: Fla-sche
-            correct: false
-            info: "sch bleibt zusammen: Das ist richtig."
           - text: Büc-her
             correct: true
             info: Hier wird ch zerrissen. Richtig ist Bü-cher.
+          - text: Fla-sche
+            correct: false
+            info: "sch bleibt zusammen: Das ist richtig."
         explanation: ch, sch und ck zerreißt du nicht.
       - type: vue-component
         id: bleibt-gemischt

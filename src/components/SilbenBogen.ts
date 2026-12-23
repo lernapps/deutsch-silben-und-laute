@@ -72,8 +72,8 @@ export function generate(seed: number, props: Props): Task {
   const next = zufall(seed * 7919 + 13);
   const aufgabe = props.aufgabe ?? "alle";
   const plaene = (props.fantasie ?? []).filter((p) => (props.fantasiearten ?? []).includes(p.art));
-  // jede dritte Aufgabe ist ausgedacht, wenn es Baupläne gibt
-  if (props.modus === "luecke" && plaene.length && seed % 3 === 0) {
+  // ausgedachte Wörter bleiben die Ausnahme: knapp jede dritte Aufgabe
+  if (props.modus === "luecke" && plaene.length && next() < 0.3) {
     const f = erfinde(waehle(plaene, next), next);
     const satz = waehle(props.fantasiesaetze ?? ["Ein Fantasietier heißt {w}."], next);
     return {
@@ -215,7 +215,8 @@ export function reason(task: Task, answer: Answer, props: Props, _lang?: string)
   }
   if (task.modus === "bausteine" && typeof answer === "object" && "arten" in answer) {
     if (!gleich(answer.grenzen, bauGrenzen(task))) return m("bausteine.grenzen");
-    return m("bausteine.art");
+    const i = task.bausteine.findIndex((b, n) => b.art !== answer.arten[n]);
+    return m("bausteine.art", { teil: task.bausteine[i]?.t ?? "" });
   }
   if (task.modus === "luecke" && typeof answer === "string") {
     if (answer.trim().toLowerCase() === task.luecke?.loesung.toLowerCase()) return m("luecke.gross");

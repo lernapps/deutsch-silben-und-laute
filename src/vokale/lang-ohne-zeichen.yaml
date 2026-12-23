@@ -56,18 +56,18 @@ blocks:
     blocks:
       - type: single-choice
         id: i-schreiben
-        text: Welches Wort ist richtig geschrieben?
+        text: "Welches Wort ist richtig geschrieben?"
         options:
-          - text: Bine
+          - text: "Bine"
             correct: false
             info: "Das i ist lang und steht in einem deutschen Wort: Biene."
-          - text: Winnter
-            correct: false
-            info: Winter hat schon zwei Konsonanten n und t.
-          - text: Stiefel
+          - text: "Stiefel"
             correct: true
-            info: Langes i als ie.
-        explanation: Langes i schreibt man meist ie.
+            info: "Langes i als ie."
+          - text: "Stiffel"
+            correct: false
+            info: "Das i ist lang, dann wird f nicht verdoppelt."
+        explanation: "Langes i schreibt man meist ie."
       - type: vue-component
         id: lang-ueben
         component: SilbenBogen
@@ -98,21 +98,21 @@ blocks:
               seed: 1
       - type: multiple-choice
         id: ie-nicht
-        text: In welchen Wörtern steht kein ie, obwohl das i lang ist?
+        text: "In welche Lücke gehört ie?"
         options:
-          - text: Igel
-            correct: true
-            info: I-gel ist ein Merkwort.
-          - text: Ziege
+          - text: "T▯ger"
             correct: false
-            info: Ziege hat ie.
-          - text: wir
+            info: "Tiger ist ein Merkwort mit i."
+          - text: "Z▯ge"
             correct: true
-            info: Auch „wir“ ist ein Merkwort.
-          - text: Lieder
+            info: "Ziege hat ie."
+          - text: "w▯r"
             correct: false
-            info: Lieder hat ie.
-        explanation: Merkwörter prägst du dir ein.
+            info: "„wir“ ist ein Merkwort mit i."
+          - text: "Br▯f"
+            correct: true
+            info: "Brief hat ie."
+        explanation: "Meist ie, aber Merkwörter prägst du dir ein."
       - type: true-false
         id: o-zeichen
         text: Jeder lange Vokal braucht ein zweites Zeichen.

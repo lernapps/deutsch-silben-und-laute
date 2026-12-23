@@ -46,18 +46,13 @@ blocks:
     title: Vier Arten von Bausteinen
     blocks:
       - type: text
-        text: >-
-          - Der **Stamm** trägt die Bedeutung. Er steckt in verwandten Wörtern: **Kauf**, **kauf**en,
-          ver**käuf**lich. Manchmal ändert sich dabei a zu ä.
-
+        text: |-
+          - Der **Stamm** trägt die Bedeutung. Er steckt in verwandten Wörtern: **Kauf**, **kauf**en, ver**käuf**lich. Manchmal ändert sich dabei a zu ä.
           - Eine **Vorsilbe** steht vor dem Stamm: **ver**-, **be**-, **ent**-, **un**-.
+          - Eine **Nachsilbe** steht hinter dem Stamm und macht oft ein neues Wort: -**ung**, -**heit**, -**keit**, -**lich**, -**ig**, -**bar**, -**er**, -**in**, -**chen**.
+          - Eine **Endung** steht ganz am Schluss und passt das Wort in den Satz: du lauf-**st**, die Kind-**er**.
 
-          - Eine **Nachsilbe** steht hinter dem Stamm und macht oft ein neues Wort: -**ung**, -**heit**, -**keit**,
-          -**lich**, -**ig**, -**bar**, -**er**, -**in**, -**chen**.
-
-          - „er“ kann beides sein: Entsteht ein neues Wort (lehren → Lehr-**er**), ist es eine Nachsilbe. Zeigt es
-          nur die Mehrzahl (Kind → Kind-**er**), ist es eine Endung. - Eine **Endung** steht ganz am Schluss und
-          passt das Wort in den Satz: du lauf-**st**, die Kind-**er**.
+          „er“ kann beides sein: Entsteht ein neues Wort (lehren → Lehr-**er**), ist es eine Nachsilbe. Zeigt es nur die Mehrzahl (Kind → Kind-**er**), ist es eine Endung.
       - type: vue-component
         id: figur-bausteine
         component: SilbenBogenAnzeige
@@ -91,15 +86,15 @@ blocks:
         id: stamm-finden
         text: Welches Wort hat denselben Stamm?
         pairs:
+          - left: backen
+            right: Bäcker
           - left: fahren
-            right: Fahrt
+            right: Fähre
           - left: wohnen
             right: bewohnbar
-          - left: lesen
-            right: Leser
-          - left: sitzen
-            right: besitzen
-        explanation: "Suche den Teil, der die Bedeutung trägt: fahr, wohn, les, sitz."
+          - left: kaufen
+            right: Verkäufer
+        explanation: Der Stamm trägt die Bedeutung. Dabei kann a zu ä werden.
       - type: single-choice
         id: vorsilbe
         text: In welchem Wort ist der erste Teil eine Vorsilbe?
@@ -151,18 +146,21 @@ blocks:
               seed: 1
       - type: multiple-choice
         id: nachsilben
-        text: Welche Wörter haben die Nachsilbe -ig?
+        text: "Welche Wörter haben die Nachsilbe -ig?"
         options:
-          - text: sonnig
+          - text: "sonnig"
             correct: true
             info: "sonn + ig: Aus der Sonne wird eine Eigenschaft."
-          - text: König
+          - text: "König"
             correct: false
-            info: „König“ ist heute nicht mehr in Stamm und Nachsilbe zu teilen.
-          - text: witzig
+            info: "„König“ ist heute nicht mehr in Stamm und Nachsilbe zu teilen."
+          - text: "witzig"
             correct: true
             info: "witz + ig: Zum Witz gehört die Eigenschaft „witzig“."
-          - text: Igel
+          - text: "Igel"
             correct: false
-            info: „Ig“ steht am Anfang und gehört zum Stamm.
-        explanation: Eine Nachsilbe steht hinter einem Stamm, den du aus anderen Wörtern kennst.
+            info: "„Ig“ steht am Anfang und gehört zum Stamm."
+          - text: "ruhig"
+            correct: true
+            info: "ruh + ig: Zur Ruhe gehört „ruhig“."
+        explanation: "Eine Nachsilbe steht hinter einem Stamm, den du aus anderen Wörtern kennst."

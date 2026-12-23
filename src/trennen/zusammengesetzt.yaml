@@ -64,12 +64,12 @@ blocks:
         id: vereisen
         text: Auf einem Schild steht am Zeilenende „un-echt“. Warum steht der Strich dort?
         options:
-          - text: Weil c und h nie in der ersten Silbe stehen.
-            correct: false
-            info: In „Dach“ stehen c und h in derselben Silbe wie das a.
           - text: Weil hinter der Vorsilbe „un“ die Naht ist.
             correct: true
             info: "un + echt: An der Naht trennst du zuerst."
+          - text: Weil c und h nie in der ersten Silbe stehen.
+            correct: false
+            info: In „Dach“ stehen c und h in derselben Silbe wie das a.
           - text: Weil man nach jedem n trennt.
             correct: false
             info: "Das stimmt nicht: Bei „Tante“ trennst du Tan-te, und bei „Sonne“ zwischen den beiden n."
@@ -79,8 +79,7 @@ blocks:
         component: SilbenBogen
         props:
           modus: trennen
-          gruppen:
-            - t-zus
+          gruppen: [t-naht]
           woerter:
             data: woerter
           texte:
@@ -91,7 +90,6 @@ blocks:
             - answer:
                 - 2
                 - 4
-                - 7
               seed: 1
           rejected:
             - answer:
@@ -104,12 +102,12 @@ blocks:
           - text: Tur-muhr
             correct: false
             info: "„Turm“ ist ein eigenes Wort. Das m gehört dazu."
-          - text: Turm-uhr
-            correct: true
-            info: An der Naht zwischen „Turm“ und „Uhr“.
           - text: Turmu-hr
             correct: false
             info: Die Naht liegt vor dem u, denn „Uhr“ beginnt mit u.
+          - text: Turm-uhr
+            correct: true
+            info: An der Naht zwischen „Turm“ und „Uhr“.
         explanation: Suche zuerst die beiden Wörter.
       - type: vue-component
         id: gemischt
@@ -118,6 +116,7 @@ blocks:
           modus: trennen
           gruppen:
             - t-zus
+            - t-naht
             - t-ch
             - t-mehr
             - t-einzel
@@ -130,7 +129,9 @@ blocks:
         examples:
           accepted:
             - answer:
-                - 4
+                - 2
+                - 5
+                - 7
               seed: 1
           rejected:
             - answer:
@@ -167,11 +168,11 @@ blocks:
         examples:
           accepted:
             - answer:
-                - 3
+                - 4
               seed: 1
           rejected:
             - answer:
-                - 1
+                - 2
               seed: 1
   - type: section
     id: schreiben

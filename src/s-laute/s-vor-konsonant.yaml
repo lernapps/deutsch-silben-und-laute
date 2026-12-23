@@ -52,19 +52,19 @@ blocks:
           - text: Kisste
             correct: false
             info: "Nach i folgen s und t: Ein s genügt."
-          - text: Kiste
-            correct: true
-            info: "Zwei verschiedene Konsonanten: keine Verdopplung."
           - text: Kiße
             correct: false
             info: Nach kurzem Vokal steht kein ß.
+          - text: Kiste
+            correct: true
+            info: "Zwei verschiedene Konsonanten: keine Verdopplung."
         explanation: "Schon zwei verschiedene Konsonanten: nicht verdoppeln."
       - type: vue-component
         id: vor-ueben
         component: SilbenBogen
         props:
           modus: luecke
-          gruppen: [s-vor, s-ss]
+          gruppen: [s-vor, s-stamm]
           woerter: { data: woerter }
           texte: { data: meldungen }
         examples:
@@ -76,35 +76,38 @@ blocks:
               seed: 1
       - type: single-choice
         id: kuesst
-        text: Warum schreibst du „du küsst“ mit ss?
+        text: "Warum schreibst du „du küsst“ mit ss?"
         options:
-          - text: Weil der Stamm von „küssen“ ss hat.
+          - text: "Weil vor einem t immer ein doppeltes s steht."
+            correct: false
+            info: "„Kiste“ hat nur ein s."
+          - text: "Weil der Stamm von „küssen“ ss hat."
             correct: true
-            info: Der Stamm behält seine Schreibung.
-          - text: Weil vor t immer ss steht.
+            info: "Der Stamm behält seine Schreibung."
+          - text: "Weil das ü in diesem Wort lang ist."
             correct: false
-            info: „Kiste“ hat nur ein s.
-          - text: Weil das ü lang ist.
-            correct: false
-            info: Das ü ist kurz.
-        explanation: Verwandte Wörter zeigen den Stamm.
+            info: "Das ü ist kurz."
+        explanation: "Verwandte Wörter zeigen den Stamm."
       - type: multiple-choice
         id: richtig-s
-        text: Welche Wörter sind richtig?
+        text: "Welche Wörter sind richtig geschrieben?"
         options:
-          - text: Nest
+          - text: "Nest"
             correct: true
-            info: Ein s vor t.
-          - text: Wessepe
+            info: "Ein s vor t."
+          - text: "Wesspe"
             correct: false
-            info: Wespe hat nur ein s.
-          - text: es passt
+            info: "Nach dem s folgt ein p: Ein s genügt."
+          - text: "es passt"
             correct: true
-            info: Stamm von „passen“.
-          - text: Fennster
+            info: "Stamm von „passen“."
+          - text: "Kisste"
             correct: false
-            info: Nach dem n folgt ein s, nichts wird verdoppelt.
-        explanation: Entweder ein s oder der Stamm hat ss.
+            info: "Kiste hat keinen Stamm mit ss."
+          - text: "du frisst"
+            correct: true
+            info: "Stamm von „fressen“."
+        explanation: "Entweder ein s oder der Stamm hat ss."
       - type: vue-component
         id: s-alle
         component: SilbenBogen
@@ -116,6 +119,7 @@ blocks:
             - s-sz
             - s-ende
             - s-vor
+            - s-stamm
           fantasiearten:
             - ss
             - sz

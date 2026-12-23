@@ -2,10 +2,9 @@
 # Wörter. Nur dort, wo die Regel die Schreibung sicher festlegt (Issue #1480).
 - {
     art: doppelt,
-    woerter:
-      [Blamme, Blonne, Blumme, Blimme, Plamme, Plonne, Plumme, Gromme, Grunne, Knamme, Knimme, Pronne, Prumme, Kruffe],
+    woerter: [Blamme, Blonne, Blimme, Plamme, Plonne, Plumme, Gromme, Grunne, Knamme, Knimme, Pronne, Prumme, Kruffe],
   }
-- { art: ck, woerter: [Blacke, Blucke, Plocke, Plucke, Snocke, Snucke, Krocke, Mocke] }
+- { art: ck, woerter: [Blacke, Blucke, Plocke, Plucke, Krocke, Mocke] }
 - { art: tz, woerter: [Blatze, Blotze, Blutze, Plutze, Plitze, Knotze, Knutze, Krotze] }
 - { art: ie, woerter: [Miepe, Kniepe, Blieme, Bliepe, Bliefe, Plieme, Pliepe, Grieme, Kriefe, Kriepe] }
 - { art: ss, woerter: [Blusse, Blisse, Plosse, Plusse, Plasse, Knosse, Knusse, Knisse] }

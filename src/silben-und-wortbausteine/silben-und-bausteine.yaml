@@ -10,8 +10,9 @@ blocks:
     title: Probier es aus
     blocks:
       - type: text
-        text: Zerlege zuerst in **Silben**. Vergleiche danach mit den Bausteinen derselben Art von Wörtern. Stimmen die
-          Grenzen überein?
+        text:
+          Zerlege das Wort in **Silben** und merk dir, wo die Grenzen liegen. Darunter erfährst du, ob die Bausteine an
+          denselben Stellen getrennt sind.
       - type: vue-component
         id: silben-vergleich
         component: SilbenBogen
@@ -75,16 +76,33 @@ blocks:
         id: kinder-grenze
         text: Ina zerlegt „Häuser“ in die Bausteine „Häu – ser“. Was hat sie verwechselt?
         options:
-          - text: Sie hat in Silben zerlegt, nicht in Bausteine.
-            correct: true
-            info: Häu – ser sind die Silben. Die Bausteine heißen Häus – er, weil „Häus“ der Stamm ist.
           - text: „Häuser“ hat gar keine Bausteine.
             correct: false
             info: Das Wort hat den Stamm „Häus“ (wie in „Haus“) und die Endung „er“.
+          - text: Sie hat in Silben zerlegt, nicht in Bausteine.
+            correct: true
+            info: Häu – ser sind die Silben. Die Bausteine heißen Häus – er, weil „Häus“ der Stamm ist.
           - text: Der Stamm heißt „Häu“.
             correct: false
             info: „Häu“ kommt in „Haus“ nicht vor. Zum Stamm gehört das s.
         explanation: Der Stamm steckt in verwandten Wörtern. Darum liegt die Grenze hinter dem s.
+      - type: multiple-choice
+        id: grenzen-vergleich
+        text: "Bei welchen Wörtern liegen Silbengrenzen und Bausteingrenzen verschieden?"
+        options:
+          - text: "Kinder"
+            correct: true
+            info: "Silben Kin-der, Bausteine Kind-er."
+          - text: "Haustür"
+            correct: false
+            info: "Beide Male Haus-tür."
+          - text: "Spieler"
+            correct: true
+            info: "Silben Spie-ler, Bausteine Spiel-er."
+          - text: "unklar"
+            correct: false
+            info: "Beide Male un-klar."
+        explanation: "Sprich die Silben und vergleiche mit den Bausteinen."
       - type: matching
         id: art-zuordnen
         text: Ordne jedem Teil seine Art zu.
@@ -143,12 +161,12 @@ blocks:
         id: kind-d
         text: Warum schreibst du „Hund“ mit d, obwohl du am Ende ein t hörst?
         options:
-          - text: Weil es ein Merkwort ist, das man auswendig lernt.
-            correct: false
-            info: "Du kannst es prüfen: Verlängere das Wort zu „Hunde“, dann hörst du d."
           - text: "Weil der Stamm seine Schreibung behält: „Hunde“ hat ein hörbares d."
             correct: true
             info: Der Stamm „Hund“ bleibt gleich. In „Hunde“ hörst du das d.
+          - text: Weil es ein Merkwort ist, das man auswendig lernt.
+            correct: false
+            info: "Du kannst es prüfen: Verlängere das Wort zu „Hunde“, dann hörst du d."
           - text: Weil nach n immer d steht.
             correct: false
             info: "Das stimmt nicht: „bunt“ und „Ente“ haben nach n ein t."

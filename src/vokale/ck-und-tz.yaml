@@ -99,18 +99,18 @@ blocks:
               seed: 1
       - type: single-choice
         id: kreuz
-        text: Warum schreibst du „Kreuze“ ohne t?
+        text: "Warum schreibst du „Kreuze“ ohne t?"
         options:
-          - text: Weil vor dem z ein Zwielaut steht.
+          - text: "Weil vor dem z ein Zwielaut steht."
             correct: true
-            info: Nach au, ei, eu kommt kein tz.
-          - text: Weil das Wort mit K beginnt.
+            info: "Nach au, ei, eu kommt kein tz."
+          - text: "Weil ein Wort mit K am Anfang nie tz hat."
             correct: false
-            info: Der Anfang ist nicht wichtig.
-          - text: Weil z nie mit t steht.
+            info: "„Katze“ beginnt mit K und hat tz."
+          - text: "Weil vor einem z niemals ein t stehen kann."
             correct: false
-            info: „Katze“ hat tz.
-        explanation: Schau direkt vor das z.
+            info: "„Katze“ hat tz."
+        explanation: "Schau direkt vor das z."
       - type: true-false
         id: nach-n
         text: Nach einem n kann tz stehen.
