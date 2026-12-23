@@ -98,7 +98,7 @@ blocks:
               seed: 1
       - type: multiple-choice
         id: ie-nicht
-        text: In welchen Wörtern steht **kein** ie, obwohl das i lang ist?
+        text: In welchen Wörtern steht kein ie, obwohl das i lang ist?
         options:
           - text: Igel
             correct: true

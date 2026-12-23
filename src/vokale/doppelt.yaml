@@ -97,7 +97,7 @@ blocks:
               seed: 1
       - type: multiple-choice
         id: nicht-doppelt
-        text: In welchen Wörtern verdoppelst du **nicht**?
+        text: In welchen Wörtern verdoppelst du nicht?
         options:
           - text: Wolke
             correct: true

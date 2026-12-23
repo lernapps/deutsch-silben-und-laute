@@ -80,7 +80,7 @@ blocks:
     blocks:
       - type: multiple-choice
         id: lang-finden
-        text: Bei welchen Wörtern ist der betonte Vokal **lang**?
+        text: Bei welchen Wörtern ist der betonte Vokal lang?
         options:
           - text: Igel
             correct: true

@@ -97,9 +97,9 @@ blocks:
               seed: 1
       - type: multiple-choice
         id: sz-waehlen
-        text: Welche Wörter schreibt man mit **ß**?
+        text: Welche Wörter schreibt man mit ß?
         options:
-          - text: drau▯en (hinaus)
+          - text: drau▯en
             correct: true
             info: Zwielaut au.
           - text: Ta▯e

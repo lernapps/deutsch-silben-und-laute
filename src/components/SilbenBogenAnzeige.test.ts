@@ -16,3 +16,15 @@ test("jede Anzeige zeigt Wörter der Liste", () => {
   expect(zeigt.length).toBeGreaterThan(0);
   for (const id of zeigt) expect(ids).toContain(id);
 });
+
+type Frage = { type?: string; options?: { correct: boolean }[]; blocks?: Frage[] };
+const einfach = (b: Frage): number[] => [
+  ...(b.type === "single-choice" ? [b.options!.findIndex((o) => o.correct)] : []),
+  ...(b.blocks ?? []).flatMap(einfach),
+];
+
+test("die richtige Antwort steht nicht immer an derselben Stelle", () => {
+  const lagen = Object.values(seiten).flatMap((s) => einfach(parse(s) as Frage));
+  const anzahl = [0, 1, 2].map((i) => lagen.filter((l) => l === i).length);
+  for (const n of anzahl) expect(n / lagen.length).toBeGreaterThanOrEqual(0.2);
+});

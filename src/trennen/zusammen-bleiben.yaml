@@ -53,7 +53,7 @@ blocks:
     blocks:
       - type: multiple-choice
         id: ganz-bleibt
-        text: Welche Wörter darfst du **nicht** trennen?
+        text: Welche Wörter darfst du nicht trennen?
         options:
           - text: Igel
             correct: true
