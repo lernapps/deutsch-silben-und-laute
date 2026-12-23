@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: plan
+phase: code
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -119,8 +119,9 @@ Quellen: Lernlandkarte Deutsch; Amtliches Regelwerk 2024, §§ 1-12, 23-25, 85-9
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: Ja zum Plan E05, beide Entscheidungen auch: Zu|cker, und die Fantasiewörter sind gekennzeichnet. Weiter mit der Musterseite silben-und-wortbausteine/boegen.
 
 ### Content method
 
