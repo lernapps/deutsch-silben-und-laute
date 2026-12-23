@@ -9,6 +9,20 @@
       "competencies": [
         "silben-und-wortbausteine"
       ]
+    },
+    {
+      "path": "silben-und-wortbausteine/bausteine/",
+      "title": "Wortbausteine finden",
+      "competencies": [
+        "silben-und-wortbausteine"
+      ]
+    },
+    {
+      "path": "silben-und-wortbausteine/silben-und-bausteine/",
+      "title": "Silben oder Bausteine?",
+      "competencies": [
+        "silben-und-wortbausteine"
+      ]
     }
   ]
 }
