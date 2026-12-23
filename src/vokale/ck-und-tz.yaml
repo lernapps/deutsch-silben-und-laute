@@ -1,0 +1,147 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: ck und tz
+description: Statt kk schreibt man ck, statt zz schreibt man tz.
+competencies:
+  - schaerfung
+scope: ck und tz nach kurzem Vokal; k und z nach langem Vokal, Zwielaut oder Konsonant.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: Bei **k** und **z** ist die Verdopplung anders. Schreib die fehlenden Buchstaben.
+      - type: vue-component
+        id: ck-start
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - l-ck
+            - l-tz
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: ck
+              seed: 1
+          rejected:
+            - answer: c
+              seed: 1
+  - type: section
+    id: regel
+    title: Zwei Sonderzeichen
+    blocks:
+      - type: text
+        text: >-
+          Nach einem **kurzen** Vokal:
+
+
+          - statt **kk** schreibst du **ck**: ba**ck**en, Brü**ck**e,
+
+          - statt **zz** schreibst du **tz**: Ka**tz**e, Pfü**tz**e.
+
+
+          Steht vor k oder z **kein kurzer Vokal**, sondern ein langer Vokal, ein Zwielaut (au, ei, eu) oder ein
+          Konsonant, bleibt es bei **k** und **z**: Ha-ken, Schau-kel, Kreu-ze, Ker-ze, Holz.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Nach **l, m, n, r** und nach **au, ei, eu** kommt nie tz oder ck.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: ck-tz
+        text: Was gehört in die Lücke?
+        pairs:
+          - left: Ja▯e
+            right: ck
+          - left: Mü▯e
+            right: tz
+          - left: Schau▯el
+            right: k
+          - left: Ker▯e
+            right: z
+        explanation: Vor ck und tz steht ein kurzer Vokal.
+      - type: vue-component
+        id: ck-ueben
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - l-ck
+            - l-tz
+          fantasiearten:
+            - ck
+            - tz
+          fantasiesaetze: &a1
+            - Ein Fantasietier heißt {w}.
+            - Auf dem Mond wohnt eine {w}.
+            - "Der Zauberer ruft: „{w}!“"
+            - Im Keller steht eine alte {w}.
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+          fantasie:
+            data: fantasie
+        examples:
+          accepted:
+            - answer: ck
+              seed: 1
+          rejected:
+            - answer: c
+              seed: 1
+      - type: single-choice
+        id: kreuz
+        text: Warum schreibst du „Kreuze“ ohne t?
+        options:
+          - text: Weil vor dem z ein Zwielaut steht.
+            correct: true
+            info: Nach au, ei, eu kommt kein tz.
+          - text: Weil das Wort mit K beginnt.
+            correct: false
+            info: Der Anfang ist nicht wichtig.
+          - text: Weil z nie mit t steht.
+            correct: false
+            info: „Katze“ hat tz.
+        explanation: Schau direkt vor das z.
+      - type: true-false
+        id: nach-n
+        text: Nach einem n kann tz stehen.
+        answer: false
+        explanation: "Nach l, m, n und r steht nur z oder k: „Tanz“, „Bank“."
+      - type: vue-component
+        id: ck-gemischt
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - l-ck
+            - l-tz
+            - l-k
+            - l-z
+            - l-doppelt
+          fantasiearten:
+            - ck
+            - tz
+            - doppelt
+          fantasiesaetze: *a1
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+          fantasie:
+            data: fantasie
+        examples:
+          accepted:
+            - answer: mm
+              seed: 1
+          rejected:
+            - answer: m
+              seed: 1

@@ -1,0 +1,7 @@
+# Baupläne für ausgedachte Wörter: nur dort, wo die Regel die Schreibung sicher festlegt (Issue #1480).
+- { art: doppelt, anfang: [M, F, Kr, Bl, Pl, Gr, Kn, Pr], vokale: [a, o, u, i], mitte: [l, m, n, p, t, f], ende: [e] }
+- { art: ck, anfang: [M, F, Kr, Bl, Pl, Kn, Sn], vokale: [a, o, u, i], mitte: [k], ende: [e] }
+- { art: tz, anfang: [M, F, Kr, Bl, Pl, Kn], vokale: [a, o, u, i], mitte: [z], ende: [e] }
+- { art: ie, anfang: [M, F, Kn, Bl, Pl, Gr, Kr], vokale: [e], mitte: [m, p, n, f, t], ende: [e] }
+- { art: ss, anfang: [M, F, Kn, Bl, Pl, Gr, Kr], vokale: [a, o, u, i], mitte: [s], ende: [e] }
+- { art: sz, anfang: [M, F, Kn, Bl, Pl, Gr, Kr], vokale: [o, a, u, au, ei], mitte: [s], ende: [e] }

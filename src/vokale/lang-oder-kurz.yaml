@@ -1,0 +1,177 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Lang oder kurz?
+description: "Die betonte Silbe prüfen: offen oder geschlossen, Vokal lang oder kurz."
+competencies:
+  - dehnung
+scope: Betonte Silbe offen oder geschlossen; Vokal lang oder kurz (Regel „meist“).
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: Sprich **Ofen** und **offen** laut. Das o klingt nicht gleich. Schau bei den Wörtern unten auf den dicken
+          Bogen und entscheide.
+      - type: vue-component
+        id: laenge-start
+        component: SilbenBogen
+        props:
+          modus: vokal
+          gruppen:
+            - v
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                silbe: offen
+                laenge: lang
+              seed: 1
+          rejected:
+            - answer:
+                silbe: geschlossen
+                laenge: lang
+              seed: 1
+  - type: section
+    id: regel
+    title: Offen oder geschlossen
+    blocks:
+      - type: text
+        text: >-
+          Die **betonte Silbe** ist die, die du lauter sprichst.
+
+
+          - Endet sie mit dem Vokal, ist sie **offen**. Der Vokal ist dann **lang**: **Ha**-se, **O**-fen,
+          **Re**-gen.
+
+          - Folgt nach dem Vokal noch ein Konsonant in dieser Silbe, ist sie **geschlossen**. Der Vokal ist dann
+          **meist kurz**: **Kan**-te, **Win**-ter, **Fens**-ter.
+      - type: vue-component
+        id: figur-laenge
+        component: SilbenBogenAnzeige
+        props:
+          woerter:
+            data: woerter
+          zeige:
+            - hase
+            - kante
+          laenge: true
+          silbentext: true
+        nojs: "Hase: Ha – se, betont Ha, offen, a lang (Strich). Kante: Kan – te, betont Kan, geschlossen, a kurz (Punkt)."
+      - type: note
+        title: "Merkkasten: Die Regel heißt „meist“"
+        blocks:
+          - type: text
+            text:
+              "Manchmal ist es anders: **Mond** und **Wüs**-te haben eine geschlossene Silbe und trotzdem einen langen
+              Vokal. Bei **ch** und **sch** kann die Silbe offen aussehen, und der Vokal ist kurz: **la**-chen,
+              **Ta**-sche. Solche Wörter prägst du dir ein."
+      - type: definition
+        term: offene Silbe
+        explanation: Eine offene Silbe endet mit einem Vokal, zum Beispiel Ha in Hase.
+      - type: definition
+        term: geschlossene Silbe
+        explanation: Eine geschlossene Silbe endet mit einem Konsonanten, zum Beispiel Kan in Kante.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: lang-finden
+        text: Bei welchen Wörtern ist der betonte Vokal **lang**?
+        options:
+          - text: Igel
+            correct: true
+            info: "I-gel: Die betonte Silbe ist offen."
+          - text: Insel
+            correct: false
+            info: "In-sel: Nach dem i steht noch ein n in der Silbe."
+          - text: Nase
+            correct: true
+            info: "Na-se: Die Silbe endet mit dem a."
+          - text: Winter
+            correct: false
+            info: "Win-ter: geschlossen, also kurz."
+        explanation: Achte darauf, wo die erste Silbe endet.
+      - type: vue-component
+        id: laenge-ueben
+        component: SilbenBogen
+        props:
+          modus: vokal
+          gruppen:
+            - v
+          ohne:
+            - hase
+            - kante
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                silbe: offen
+                laenge: lang
+              seed: 1
+          rejected:
+            - answer:
+                silbe: geschlossen
+                laenge: lang
+              seed: 1
+      - type: single-choice
+        id: stift
+        text: Welches Wort hat eine geschlossene betonte Silbe mit kurzem Vokal?
+        options:
+          - text: Rose
+            correct: false
+            info: Ro-se endet in der ersten Silbe mit o.
+          - text: Lampe
+            correct: true
+            info: "Lam-pe: Nach dem a folgt noch ein m."
+          - text: Ufer
+            correct: false
+            info: U-fer ist offen.
+        explanation: Sprich die Silben einzeln.
+      - type: single-choice
+        id: tueten
+        text: Warum ist das ü in „Tüte“ lang?
+        options:
+          - text: Weil die betonte Silbe „Tü“ offen ist.
+            correct: true
+            info: "Tü-te: Die erste Silbe endet mit dem Vokal."
+          - text: Weil das Wort zwei Silben hat.
+            correct: false
+            info: „Wolke“ hat auch zwei Silben, das o ist kurz.
+          - text: Weil ü immer lang ist.
+            correct: false
+            info: In „Hütte“ ist das ü kurz.
+        explanation: Es zählt, wie die betonte Silbe endet.
+      - type: true-false
+        id: mond
+        text: Jeder betonte Vokal in einer geschlossenen Silbe ist kurz.
+        answer: false
+        explanation: "Meist, aber nicht immer: Mond und Wüste haben einen langen Vokal."
+      - type: vue-component
+        id: laenge-gemischt
+        component: SilbenBogen
+        props:
+          modus: vokal
+          gruppen:
+            - v
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                silbe: offen
+                laenge: lang
+              seed: 1
+          rejected:
+            - answer:
+                silbe: geschlossen
+                laenge: lang
+              seed: 1
