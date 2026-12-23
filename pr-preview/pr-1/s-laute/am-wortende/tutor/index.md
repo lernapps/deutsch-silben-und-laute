@@ -89,27 +89,27 @@ Ein paar kurze Wörter enden nur auf **s**: **bis**, **was**, **Bus**, **das**. 
   - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
 - Link zu Nummer n: `../?ende-start=n&via=tutor#ende-start`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welche Buchstaben gehören in die Lücke? Der Turm ist gro▯. Hinweis: langes o, am Wortende zischt es. → Lösung: groß
-  - Nr. 2: Welche Buchstaben gehören in die Lücke? Mein Fu▯ ist kalt. Hinweis: langes u, am Wortende zischt es. → Lösung: Fuß
-  - Nr. 3: Welche Buchstaben gehören in die Lücke? Oma gibt mir einen Ku▯. Hinweis: kurzes u, am Wortende zischt es. → Lösung: Kuss
-  - Nr. 4: Welche Buchstaben gehören in die Lücke? Die Kuh frisst Gra▯. Hinweis: langes a, am Wortende zischt es. → Lösung: Gras
-  - Nr. 5: Welche Buchstaben gehören in die Lücke? Das Gla▯ ist leer. Hinweis: langes a, am Wortende zischt es. → Lösung: Glas
-  - Nr. 6: Welche Buchstaben gehören in die Lücke? Die Mau▯ isst Käse. Hinweis: Zwielaut au, am Wortende zischt es. → Lösung: Maus
-  - Nr. 7: Welche Buchstaben gehören in die Lücke? Ein Bi▯ in den Apfel! Hinweis: kurzes i, am Wortende zischt es. → Lösung: Biss
-  - Nr. 8: Welche Buchstaben gehören in die Lücke? Der Hund ist na▯. Hinweis: kurzes a, am Wortende zischt es. → Lösung: nass
-  - Nr. 9: Welche Buchstaben gehören in die Lücke? Der Flu▯ fließt durch die Stadt. Hinweis: kurzes u, am Wortende zischt es. → Lösung: Fluss
-  - Nr. 10: Welche Buchstaben gehören in die Lücke? Das Hau▯ hat ein rotes Dach. Hinweis: Zwielaut au, am Wortende zischt es. → Lösung: Haus
-  - Nr. 11: Welche Buchstaben gehören in die Lücke? Ein Gru▯ an Oma! Hinweis: langes u, am Wortende zischt es. → Lösung: Gruß
-  - Nr. 12: Welche Buchstaben gehören in die Lücke? Die Suppe ist hei▯. Hinweis: Zwielaut ei, am Wortende zischt es. → Lösung: heiß
+  - Nr. 1: Welche Buchstaben gehören in die Lücke? Der Turm ist gro▯. Hinweis: am Wortende zischt es. → Lösung: groß
+  - Nr. 2: Welche Buchstaben gehören in die Lücke? Mein Fu▯ ist kalt. Hinweis: am Wortende zischt es. → Lösung: Fuß
+  - Nr. 3: Welche Buchstaben gehören in die Lücke? Oma gibt mir einen Ku▯. Hinweis: am Wortende zischt es. → Lösung: Kuss
+  - Nr. 4: Welche Buchstaben gehören in die Lücke? Die Kuh frisst Gra▯. Hinweis: am Wortende zischt es. → Lösung: Gras
+  - Nr. 5: Welche Buchstaben gehören in die Lücke? Das Gla▯ ist leer. Hinweis: am Wortende zischt es. → Lösung: Glas
+  - Nr. 6: Welche Buchstaben gehören in die Lücke? Die Mau▯ isst Käse. Hinweis: am Wortende zischt es. → Lösung: Maus
+  - Nr. 7: Welche Buchstaben gehören in die Lücke? Ein Bi▯ in den Apfel! Hinweis: am Wortende zischt es. → Lösung: Biss
+  - Nr. 8: Welche Buchstaben gehören in die Lücke? Der Hund ist na▯. Hinweis: am Wortende zischt es. → Lösung: nass
+  - Nr. 9: Welche Buchstaben gehören in die Lücke? Der Flu▯ fließt durch die Stadt. Hinweis: am Wortende zischt es. → Lösung: Fluss
+  - Nr. 10: Welche Buchstaben gehören in die Lücke? Das Hau▯ hat ein rotes Dach. Hinweis: am Wortende zischt es. → Lösung: Haus
+  - Nr. 11: Welche Buchstaben gehören in die Lücke? Ein Gru▯ an Oma! Hinweis: am Wortende zischt es. → Lösung: Gruß
+  - Nr. 12: Welche Buchstaben gehören in die Lücke? Die Suppe ist hei▯. Hinweis: am Wortende zischt es. → Lösung: heiß
 
 ### Aufgabe glas
 
 - Aufgabe: Warum schreibst du „Glas“ mit s?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Weil das s in „Gläser“ summt. – Die lange Form zeigt es.
   - ✗ Weil der Vokal kurz ist. – Das a ist lang.
   - ✗ Weil man am Ende immer s schreibt. – „Fuß“ endet nicht auf s.
-  - ✓ Weil das s in „Gläser“ summt. – Die lange Form zeigt es.
 - Lösung: Weil das s in „Gläser“ summt.
 - Erklärung: Verlängern, dann hinhören.
 - Link: [../?via=tutor#glas](../?via=tutor#glas)
@@ -123,18 +123,18 @@ Ein paar kurze Wörter enden nur auf **s**: **bis**, **was**, **Bus**, **das**. 
   - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
 - Link zu Nummer n: `../?ende-ueben=n&via=tutor#ende-ueben`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welche Buchstaben gehören in die Lücke? Der Turm ist gro▯. Hinweis: langes o, am Wortende zischt es. → Lösung: groß
-  - Nr. 2: Welche Buchstaben gehören in die Lücke? Mein Fu▯ ist kalt. Hinweis: langes u, am Wortende zischt es. → Lösung: Fuß
-  - Nr. 3: Welche Buchstaben gehören in die Lücke? Oma gibt mir einen Ku▯. Hinweis: kurzes u, am Wortende zischt es. → Lösung: Kuss
-  - Nr. 4: Welche Buchstaben gehören in die Lücke? Die Kuh frisst Gra▯. Hinweis: langes a, am Wortende zischt es. → Lösung: Gras
-  - Nr. 5: Welche Buchstaben gehören in die Lücke? Das Gla▯ ist leer. Hinweis: langes a, am Wortende zischt es. → Lösung: Glas
-  - Nr. 6: Welche Buchstaben gehören in die Lücke? Die Mau▯ isst Käse. Hinweis: Zwielaut au, am Wortende zischt es. → Lösung: Maus
-  - Nr. 7: Welche Buchstaben gehören in die Lücke? Ein Bi▯ in den Apfel! Hinweis: kurzes i, am Wortende zischt es. → Lösung: Biss
-  - Nr. 8: Welche Buchstaben gehören in die Lücke? Der Hund ist na▯. Hinweis: kurzes a, am Wortende zischt es. → Lösung: nass
-  - Nr. 9: Welche Buchstaben gehören in die Lücke? Der Flu▯ fließt durch die Stadt. Hinweis: kurzes u, am Wortende zischt es. → Lösung: Fluss
-  - Nr. 10: Welche Buchstaben gehören in die Lücke? Das Hau▯ hat ein rotes Dach. Hinweis: Zwielaut au, am Wortende zischt es. → Lösung: Haus
-  - Nr. 11: Welche Buchstaben gehören in die Lücke? Ein Gru▯ an Oma! Hinweis: langes u, am Wortende zischt es. → Lösung: Gruß
-  - Nr. 12: Welche Buchstaben gehören in die Lücke? Die Suppe ist hei▯. Hinweis: Zwielaut ei, am Wortende zischt es. → Lösung: heiß
+  - Nr. 1: Welche Buchstaben gehören in die Lücke? Der Turm ist gro▯. Hinweis: am Wortende zischt es. → Lösung: groß
+  - Nr. 2: Welche Buchstaben gehören in die Lücke? Mein Fu▯ ist kalt. Hinweis: am Wortende zischt es. → Lösung: Fuß
+  - Nr. 3: Welche Buchstaben gehören in die Lücke? Oma gibt mir einen Ku▯. Hinweis: am Wortende zischt es. → Lösung: Kuss
+  - Nr. 4: Welche Buchstaben gehören in die Lücke? Die Kuh frisst Gra▯. Hinweis: am Wortende zischt es. → Lösung: Gras
+  - Nr. 5: Welche Buchstaben gehören in die Lücke? Das Gla▯ ist leer. Hinweis: am Wortende zischt es. → Lösung: Glas
+  - Nr. 6: Welche Buchstaben gehören in die Lücke? Die Mau▯ isst Käse. Hinweis: am Wortende zischt es. → Lösung: Maus
+  - Nr. 7: Welche Buchstaben gehören in die Lücke? Ein Bi▯ in den Apfel! Hinweis: am Wortende zischt es. → Lösung: Biss
+  - Nr. 8: Welche Buchstaben gehören in die Lücke? Der Hund ist na▯. Hinweis: am Wortende zischt es. → Lösung: nass
+  - Nr. 9: Welche Buchstaben gehören in die Lücke? Der Flu▯ fließt durch die Stadt. Hinweis: am Wortende zischt es. → Lösung: Fluss
+  - Nr. 10: Welche Buchstaben gehören in die Lücke? Das Hau▯ hat ein rotes Dach. Hinweis: am Wortende zischt es. → Lösung: Haus
+  - Nr. 11: Welche Buchstaben gehören in die Lücke? Ein Gru▯ an Oma! Hinweis: am Wortende zischt es. → Lösung: Gruß
+  - Nr. 12: Welche Buchstaben gehören in die Lücke? Die Suppe ist hei▯. Hinweis: am Wortende zischt es. → Lösung: heiß
 
 ### Aufgabe probe
 
@@ -166,41 +166,41 @@ Ein paar kurze Wörter enden nur auf **s**: **bis**, **was**, **Bus**, **das**. 
   - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
 - Link zu Nummer n: `../?ende-gemischt=n&via=tutor#ende-gemischt`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welche Buchstaben gehören in die Lücke? Viele Grü▯e aus Köln! Hinweis: langes ü, das s zischt. → Lösung: Grüße
-  - Nr. 2: Welche Buchstaben gehören in die Lücke? Unsere Kla▯e hat 24 Kinder. Hinweis: kurzes a, das s zischt. → Lösung: Klasse
-  - Nr. 3: Welche Buchstaben gehören in die Lücke? Das Gla▯ ist leer. Hinweis: langes a, am Wortende zischt es. → Lösung: Glas
+  - Nr. 1: Welche Buchstaben gehören in die Lücke? Viele Grü▯e aus Köln! Hinweis: das s zischt. → Lösung: Grüße
+  - Nr. 2: Welche Buchstaben gehören in die Lücke? Unsere Kla▯e hat 24 Kinder. Hinweis: das s zischt. → Lösung: Klasse
+  - Nr. 3: Welche Buchstaben gehören in die Lücke? Das Gla▯ ist leer. Hinweis: am Wortende zischt es. → Lösung: Glas
   - Nr. 4: Welche Buchstaben gehören in die Lücke? Die Ro▯e hat Dornen. Hinweis: das s summt. → Lösung: Rose
-  - Nr. 5: Welche Buchstaben gehören in die Lücke? Frösche wollen nicht kü▯en. Hinweis: kurzes ü, das s zischt. → Lösung: küssen
+  - Nr. 5: Welche Buchstaben gehören in die Lücke? Frösche wollen nicht kü▯en. Hinweis: das s zischt. → Lösung: küssen
   - Nr. 6: Welche Buchstaben gehören in die Lücke? Sie will ein Buch le▯en. Hinweis: das s summt. → Lösung: lesen
-  - Nr. 7: Welche Buchstaben gehören in die Lücke? Der Hund ist na▯. Hinweis: kurzes a, am Wortende zischt es. → Lösung: nass
+  - Nr. 7: Welche Buchstaben gehören in die Lücke? Der Hund ist na▯. Hinweis: am Wortende zischt es. → Lösung: nass
   - Nr. 8: Welche Buchstaben gehören in die Lücke? Auf der Wie▯e liegt ein Sofa. Hinweis: das s summt. → Lösung: Wiese
-  - Nr. 9: Welche Buchstaben gehören in die Lücke? Der Flu▯ fließt durch die Stadt. Hinweis: kurzes u, am Wortende zischt es. → Lösung: Fluss
-  - Nr. 10: Welche Buchstaben gehören in die Lücke? Mein Fu▯ ist kalt. Hinweis: langes u, am Wortende zischt es. → Lösung: Fuß
+  - Nr. 9: Welche Buchstaben gehören in die Lücke? Der Flu▯ fließt durch die Stadt. Hinweis: am Wortende zischt es. → Lösung: Fluss
+  - Nr. 10: Welche Buchstaben gehören in die Lücke? Mein Fu▯ ist kalt. Hinweis: am Wortende zischt es. → Lösung: Fuß
   - Nr. 11: Welche Buchstaben gehören in die Lücke? Mir läuft die Na▯e. Hinweis: das s summt. → Lösung: Nase
   - Nr. 12: Welche Buchstaben gehören in die Lücke? Das Tor ist aus Ei▯en. Hinweis: das s summt. → Lösung: Eisen
-  - Nr. 13: Welche Buchstaben gehören in die Lücke? Ein Gru▯ an Oma! Hinweis: langes u, am Wortende zischt es. → Lösung: Gruß
-  - Nr. 14: Welche Buchstaben gehören in die Lücke? Das Hau▯ hat ein rotes Dach. Hinweis: Zwielaut au, am Wortende zischt es. → Lösung: Haus
-  - Nr. 15: Welche Buchstaben gehören in die Lücke? Hunde können bei▯en. Hinweis: Zwielaut ei, das s zischt. → Lösung: beißen
-  - Nr. 16: Welche Buchstaben gehören in die Lücke? Die blaue Ta▯e steht im Schrank. Hinweis: kurzes a, das s zischt. → Lösung: Tasse
-  - Nr. 17: Welche Buchstaben gehören in die Lücke? Oma gibt mir einen Ku▯. Hinweis: kurzes u, am Wortende zischt es. → Lösung: Kuss
-  - Nr. 18: Welche Buchstaben gehören in die Lücke? Der Turm ist gro▯. Hinweis: langes o, am Wortende zischt es. → Lösung: groß
-  - Nr. 19: Welche Buchstaben gehören in die Lücke? Wir me▯en die Länge. Hinweis: kurzes e, das s zischt. → Lösung: messen
+  - Nr. 13: Welche Buchstaben gehören in die Lücke? Ein Gru▯ an Oma! Hinweis: am Wortende zischt es. → Lösung: Gruß
+  - Nr. 14: Welche Buchstaben gehören in die Lücke? Das Hau▯ hat ein rotes Dach. Hinweis: am Wortende zischt es. → Lösung: Haus
+  - Nr. 15: Welche Buchstaben gehören in die Lücke? Hunde können bei▯en. Hinweis: das s zischt. → Lösung: beißen
+  - Nr. 16: Welche Buchstaben gehören in die Lücke? Die blaue Ta▯e steht im Schrank. Hinweis: das s zischt. → Lösung: Tasse
+  - Nr. 17: Welche Buchstaben gehören in die Lücke? Oma gibt mir einen Ku▯. Hinweis: am Wortende zischt es. → Lösung: Kuss
+  - Nr. 18: Welche Buchstaben gehören in die Lücke? Der Turm ist gro▯. Hinweis: am Wortende zischt es. → Lösung: groß
+  - Nr. 19: Welche Buchstaben gehören in die Lücke? Wir me▯en die Länge. Hinweis: das s zischt. → Lösung: messen
   - Nr. 20: Welche Buchstaben gehören in die Lücke? Der Ha▯e frisst Salat. Hinweis: das s summt. → Lösung: Hase
-  - Nr. 21: Welche Buchstaben gehören in die Lücke? Der Turm ist grö▯er als das Haus. Hinweis: langes ö, das s zischt. → Lösung: größer
-  - Nr. 22: Welche Buchstaben gehören in die Lücke? Die Kuh frisst Gra▯. Hinweis: langes a, am Wortende zischt es. → Lösung: Gras
-  - Nr. 23: Welche Buchstaben gehören in die Lücke? Die Stra▯e ist nass. Hinweis: langes a, das s zischt. → Lösung: Straße
-  - Nr. 24: Welche Buchstaben gehören in die Lücke? Wir e▯en Nudeln. Hinweis: kurzes e, das s zischt. → Lösung: essen
-  - Nr. 25: Welche Buchstaben gehören in die Lücke? Im Glas ist Wa▯er. Hinweis: kurzes a, das s zischt. → Lösung: Wasser
-  - Nr. 26: Welche Buchstaben gehören in die Lücke? Das Ki▯en ist weich. Hinweis: kurzes i, das s zischt. → Lösung: Kissen
+  - Nr. 21: Welche Buchstaben gehören in die Lücke? Der Turm ist grö▯er als das Haus. Hinweis: das s zischt. → Lösung: größer
+  - Nr. 22: Welche Buchstaben gehören in die Lücke? Die Kuh frisst Gra▯. Hinweis: am Wortende zischt es. → Lösung: Gras
+  - Nr. 23: Welche Buchstaben gehören in die Lücke? Die Stra▯e ist nass. Hinweis: das s zischt. → Lösung: Straße
+  - Nr. 24: Welche Buchstaben gehören in die Lücke? Wir e▯en Nudeln. Hinweis: das s zischt. → Lösung: essen
+  - Nr. 25: Welche Buchstaben gehören in die Lücke? Im Glas ist Wa▯er. Hinweis: das s zischt. → Lösung: Wasser
+  - Nr. 26: Welche Buchstaben gehören in die Lücke? Das Ki▯en ist weich. Hinweis: das s zischt. → Lösung: Kissen
   - Nr. 27: Welche Buchstaben gehören in die Lücke? Der E▯el ruft laut. Hinweis: das s summt. → Lösung: Esel
-  - Nr. 28: Welche Buchstaben gehören in die Lücke? Die Flüsse flie▯en ins Meer. Hinweis: langes i, das s zischt. → Lösung: fließen
-  - Nr. 29: Welche Buchstaben gehören in die Lücke? Die Schuhe pa▯en nicht. Hinweis: kurzes a, das s zischt. → Lösung: passen
-  - Nr. 30: Welche Buchstaben gehören in die Lücke? Alle kommen, au▯er dem Kater. Hinweis: Zwielaut au, das s zischt. → Lösung: außer
+  - Nr. 28: Welche Buchstaben gehören in die Lücke? Die Flüsse flie▯en ins Meer. Hinweis: das s zischt. → Lösung: fließen
+  - Nr. 29: Welche Buchstaben gehören in die Lücke? Die Schuhe pa▯en nicht. Hinweis: das s zischt. → Lösung: passen
+  - Nr. 30: Welche Buchstaben gehören in die Lücke? Alle kommen, au▯er dem Kater. Hinweis: das s zischt. → Lösung: außer
   - Nr. 31: Welche Buchstaben gehören in die Lücke? Wir rei▯en ans Meer. Hinweis: das s summt. → Lösung: reisen
   - Nr. 32: Welche Buchstaben gehören in die Lücke? Der Be▯en lehnt an der Wand. Hinweis: das s summt. → Lösung: Besen
-  - Nr. 33: Welche Buchstaben gehören in die Lücke? Die Suppe ist hei▯. Hinweis: Zwielaut ei, am Wortende zischt es. → Lösung: heiß
+  - Nr. 33: Welche Buchstaben gehören in die Lücke? Die Suppe ist hei▯. Hinweis: am Wortende zischt es. → Lösung: heiß
   - Nr. 34: Welche Buchstaben gehören in die Lücke? Der Rie▯e trinkt Kakao. Hinweis: das s summt. → Lösung: Riese
-  - Nr. 35: Welche Buchstaben gehören in die Lücke? Wir hei▯en beide Ali. Hinweis: Zwielaut ei, das s zischt. → Lösung: heißen
-  - Nr. 36: Welche Buchstaben gehören in die Lücke? Die Mau▯ isst Käse. Hinweis: Zwielaut au, am Wortende zischt es. → Lösung: Maus
-  - Nr. 37: Welche Buchstaben gehören in die Lücke? Heute ist es drau▯en kalt. Hinweis: Zwielaut au, das s zischt. → Lösung: draußen
-  - Nr. 38: Welche Buchstaben gehören in die Lücke? Ein Bi▯ in den Apfel! Hinweis: kurzes i, am Wortende zischt es. → Lösung: Biss
+  - Nr. 35: Welche Buchstaben gehören in die Lücke? Wir hei▯en beide Ali. Hinweis: das s zischt. → Lösung: heißen
+  - Nr. 36: Welche Buchstaben gehören in die Lücke? Die Mau▯ isst Käse. Hinweis: am Wortende zischt es. → Lösung: Maus
+  - Nr. 37: Welche Buchstaben gehören in die Lücke? Heute ist es drau▯en kalt. Hinweis: das s zischt. → Lösung: draußen
+  - Nr. 38: Welche Buchstaben gehören in die Lücke? Ein Bi▯ in den Apfel! Hinweis: am Wortende zischt es. → Lösung: Biss

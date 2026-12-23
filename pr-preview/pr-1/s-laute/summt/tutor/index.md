@@ -136,8 +136,15 @@ Ein summendes s wird nie verdoppelt und nie als ß geschrieben. Ein **zischendes
 
 ### Aufgabe klang
 
-- Aufgabe: Ordne zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Rose – summt; Straße – zischt
-- Erklärung: Bei Rose summt das s, bei Straße zischt es.
+- Aufgabe: In welchen Wörtern summt das s?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Rose – Ro-se: Das s summt.
+  - ✗ Straße – ß steht immer für ein zischendes s.
+  - ✓ Besen – Be-sen: Das s summt.
+  - ✗ Tasse – ss zischt.
+  - ✓ Wiese – Wie-se: Das s summt.
+  - ✗ reißen – ß zischt.
+- Lösung: Rose; Besen; Wiese
+- Erklärung: ss und ß zischen immer. Ein summendes s ist ein einfaches s.
 - Link: [../?via=tutor#klang](../?via=tutor#klang)

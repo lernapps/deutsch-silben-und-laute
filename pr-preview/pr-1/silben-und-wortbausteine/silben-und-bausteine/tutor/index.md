@@ -50,7 +50,7 @@ Silben und Bausteine vergleichen und beim Schreiben nutzen.
 
 ### Probier es aus
 
-Zerlege zuerst in **Silben**. Vergleiche danach mit den Bausteinen derselben Art von Wörtern. Stimmen die Grenzen überein?
+Zerlege das Wort in **Silben** und merk dir, wo die Grenzen liegen. Darunter erfährst du, ob die Bausteine an denselben Stellen getrennt sind.
 
 - Aufgabe `silben-vergleich` (unten)
 
@@ -68,6 +68,8 @@ Interaktiv: Kinder: Silben Kin – der, Bausteine Kind (Stamm) und er (Endung). 
 ### Übung
 
 - Aufgabe `kinder-grenze` (unten)
+
+- Aufgabe `grenzen-vergleich` (unten)
 
 - Aufgabe `art-zuordnen` (unten)
 
@@ -120,12 +122,25 @@ Interaktiv: Kinder: Silben Kin – der, Bausteine Kind (Stamm) und er (Endung). 
 - Aufgabe: Ina zerlegt „Häuser“ in die Bausteine „Häu – ser“. Was hat sie verwechselt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie hat in Silben zerlegt, nicht in Bausteine. – Häu – ser sind die Silben. Die Bausteine heißen Häus – er, weil „Häus“ der Stamm ist.
   - ✗ „Häuser“ hat gar keine Bausteine. – Das Wort hat den Stamm „Häus“ (wie in „Haus“) und die Endung „er“.
+  - ✓ Sie hat in Silben zerlegt, nicht in Bausteine. – Häu – ser sind die Silben. Die Bausteine heißen Häus – er, weil „Häus“ der Stamm ist.
   - ✗ Der Stamm heißt „Häu“. – „Häu“ kommt in „Haus“ nicht vor. Zum Stamm gehört das s.
 - Lösung: Sie hat in Silben zerlegt, nicht in Bausteine.
 - Erklärung: Der Stamm steckt in verwandten Wörtern. Darum liegt die Grenze hinter dem s.
 - Link: [../?via=tutor#kinder-grenze](../?via=tutor#kinder-grenze)
+
+### Aufgabe grenzen-vergleich
+
+- Aufgabe: Bei welchen Wörtern liegen Silbengrenzen und Bausteingrenzen verschieden?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Kinder – Silben Kin-der, Bausteine Kind-er.
+  - ✗ Haustür – Beide Male Haus-tür.
+  - ✓ Spieler – Silben Spie-ler, Bausteine Spiel-er.
+  - ✗ unklar – Beide Male un-klar.
+- Lösung: Kinder; Spieler
+- Erklärung: Sprich die Silben und vergleiche mit den Bausteinen.
+- Link: [../?via=tutor#grenzen-vergleich](../?via=tutor#grenzen-vergleich)
 
 ### Aufgabe art-zuordnen
 
@@ -182,8 +197,8 @@ Interaktiv: Kinder: Silben Kin – der, Bausteine Kind (Stamm) und er (Endung). 
 - Aufgabe: Warum schreibst du „Hund“ mit d, obwohl du am Ende ein t hörst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil es ein Merkwort ist, das man auswendig lernt. – Du kannst es prüfen: Verlängere das Wort zu „Hunde“, dann hörst du d.
   - ✓ Weil der Stamm seine Schreibung behält: „Hunde“ hat ein hörbares d. – Der Stamm „Hund“ bleibt gleich. In „Hunde“ hörst du das d.
+  - ✗ Weil es ein Merkwort ist, das man auswendig lernt. – Du kannst es prüfen: Verlängere das Wort zu „Hunde“, dann hörst du d.
   - ✗ Weil nach n immer d steht. – Das stimmt nicht: „bunt“ und „Ente“ haben nach n ein t.
 - Lösung: Weil der Stamm seine Schreibung behält: „Hunde“ hat ein hörbares d.
 - Erklärung: Der Stamm behält seine Schreibung. Ein verwandtes, längeres Wort macht sie hörbar.

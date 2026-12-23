@@ -110,8 +110,8 @@ Trennen heißt nicht neu schreiben: Kein Buchstabe fällt weg und keiner kommt d
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ka-sten – Nur der letzte Konsonant kommt auf die neue Zeile. Das s bleibt oben.
-  - ✗ Kast-en – Bei mehreren Konsonanten beginnt die neue Zeile mit dem letzten von ihnen.
   - ✓ Kas-ten – s und t stehen zwischen den Vokalen. Nur t kommt auf die neue Zeile.
+  - ✗ Kast-en – Bei mehreren Konsonanten beginnt die neue Zeile mit dem letzten von ihnen.
 - Lösung: Kas-ten
 - Erklärung: Bei mehreren Konsonanten kommt nur der letzte auf die neue Zeile.
 - Link: [../?via=tutor#wespe](../?via=tutor#wespe)

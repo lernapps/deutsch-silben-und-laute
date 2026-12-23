@@ -50,7 +50,7 @@ Die betonte Silbe prüfen: offen oder geschlossen, Vokal lang oder kurz.
 
 ### Probier es aus
 
-Sprich **Ofen** und **offen** laut. Das o klingt nicht gleich. Schau bei den Wörtern unten auf den dicken Bogen und entscheide.
+Sprich **Ofen** und **offen** laut. Das o klingt nicht gleich. Schau bei den Wörtern unten auf den dicken Bogen und entscheide. „Offen“ heißt: Die Silbe endet mit dem Vokal. „Geschlossen“ heißt: Danach kommt noch ein Konsonant.
 
 - Aufgabe `laenge-start` (unten)
 
@@ -152,7 +152,8 @@ Manchmal ist es anders: **Mond** und **Wüs**-te haben eine geschlossene Silbe u
   - ✗ Insel – In-sel: Nach dem i steht noch ein n in der Silbe.
   - ✓ Nase – Na-se: Die Silbe endet mit dem a.
   - ✗ Winter – Win-ter: geschlossen, also kurz.
-- Lösung: Igel; Nase
+  - ✓ Ofen – O-fen: offen, also lang.
+- Lösung: Igel; Nase; Ofen
 - Erklärung: Achte darauf, wo die erste Silbe endet.
 - Link: [../?via=tutor#lang-finden](../?via=tutor#lang-finden)
 
@@ -215,8 +216,8 @@ Manchmal ist es anders: **Mond** und **Wüs**-te haben eine geschlossene Silbe u
 - Aufgabe: Welches Wort hat eine geschlossene betonte Silbe mit kurzem Vokal?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Rose – Ro-se endet in der ersten Silbe mit o.
   - ✓ Lampe – Lam-pe: Nach dem a folgt noch ein m.
+  - ✗ Rose – Ro-se endet in der ersten Silbe mit o.
   - ✗ Ufer – U-fer ist offen.
 - Lösung: Lampe
 - Erklärung: Sprich die Silben einzeln.
@@ -227,9 +228,9 @@ Manchmal ist es anders: **Mond** und **Wüs**-te haben eine geschlossene Silbe u
 - Aufgabe: Warum ist das ü in „Tüte“ lang?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Weil das Wort aus genau zwei Silben besteht. – „Wolke“ hat auch zwei Silben, das o ist kurz.
+  - ✗ Weil ein ü in jedem Wort lang gesprochen wird. – In „Hütte“ ist das ü kurz.
   - ✓ Weil die betonte Silbe „Tü“ offen ist. – Tü-te: Die erste Silbe endet mit dem Vokal.
-  - ✗ Weil das Wort zwei Silben hat. – „Wolke“ hat auch zwei Silben, das o ist kurz.
-  - ✗ Weil ü immer lang ist. – In „Hütte“ ist das ü kurz.
 - Lösung: Weil die betonte Silbe „Tü“ offen ist.
 - Erklärung: Es zählt, wie die betonte Silbe endet.
 - Link: [../?via=tutor#tueten](../?via=tutor#tueten)

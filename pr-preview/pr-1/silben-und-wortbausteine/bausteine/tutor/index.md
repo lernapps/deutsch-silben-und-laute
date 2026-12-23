@@ -59,7 +59,9 @@ Wörter sind aus **Bausteinen** gebaut. „Spielen“ hat zwei Teile: Ein Teil s
 - Der **Stamm** trägt die Bedeutung. Er steckt in verwandten Wörtern: **Kauf**, **kauf**en, ver**käuf**lich. Manchmal ändert sich dabei a zu ä.
 - Eine **Vorsilbe** steht vor dem Stamm: **ver**-, **be**-, **ent**-, **un**-.
 - Eine **Nachsilbe** steht hinter dem Stamm und macht oft ein neues Wort: -**ung**, -**heit**, -**keit**, -**lich**, -**ig**, -**bar**, -**er**, -**in**, -**chen**.
-- „er“ kann beides sein: Entsteht ein neues Wort (lehren → Lehr-**er**), ist es eine Nachsilbe. Zeigt es nur die Mehrzahl (Kind → Kind-**er**), ist es eine Endung. - Eine **Endung** steht ganz am Schluss und passt das Wort in den Satz: du lauf-**st**, die Kind-**er**.
+- Eine **Endung** steht ganz am Schluss und passt das Wort in den Satz: du lauf-**st**, die Kind-**er**.
+
+„er“ kann beides sein: Entsteht ein neues Wort (lehren → Lehr-**er**), ist es eine Nachsilbe. Zeigt es nur die Mehrzahl (Kind → Kind-**er**), ist es eine Endung.
 
 Interaktiv: Zwei Wörter mit Bausteinen: Lehr (Stamm), er (Nachsilbe), in (Nachsilbe). Be (Vorsilbe), zahl (Stamm), ung (Nachsilbe).
 
@@ -122,8 +124,8 @@ Interaktiv: Zwei Wörter mit Bausteinen: Lehr (Stamm), er (Nachsilbe), in (Nachs
 
 - Aufgabe: Welches Wort hat denselben Stamm?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: fahren – Fahrt; wohnen – bewohnbar; lesen – Leser; sitzen – besitzen
-- Erklärung: Suche den Teil, der die Bedeutung trägt: fahr, wohn, les, sitz.
+- Lösung: backen – Bäcker; fahren – Fähre; wohnen – bewohnbar; kaufen – Verkäufer
+- Erklärung: Der Stamm trägt die Bedeutung. Dabei kann a zu ä werden.
 - Link: [../?via=tutor#stamm-finden](../?via=tutor#stamm-finden)
 
 ### Aufgabe vorsilbe
@@ -182,6 +184,7 @@ Interaktiv: Zwei Wörter mit Bausteinen: Lehr (Stamm), er (Nachsilbe), in (Nachs
   - ✗ König – „König“ ist heute nicht mehr in Stamm und Nachsilbe zu teilen.
   - ✓ witzig – witz + ig: Zum Witz gehört die Eigenschaft „witzig“.
   - ✗ Igel – „Ig“ steht am Anfang und gehört zum Stamm.
-- Lösung: sonnig; witzig
+  - ✓ ruhig – ruh + ig: Zur Ruhe gehört „ruhig“.
+- Lösung: sonnig; witzig; ruhig
 - Erklärung: Eine Nachsilbe steht hinter einem Stamm, den du aus anderen Wörtern kennst.
 - Link: [../?via=tutor#nachsilben](../?via=tutor#nachsilben)

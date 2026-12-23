@@ -63,8 +63,9 @@ Folgt auf einen einfachen langen Vokal gleich eine Silbe, die mit einem Vokal be
 ### Dann die Merkwörter
 
 Steht das h **vor l, m, n oder r**, kannst du es nicht hören und nicht berechnen. Dieses h heißt **Dehnungs-h**. Du lernst das Wort: **Zahl**, **Sohn**, **Uhr**, **fahren**. Viele Wörter mit langem Vokal vor l, m, n, r haben aber **kein** h: Tal, Name, Ton, Tür.
+**Diese Merkwörter übst du hier:** Kahn, Zahl, Sohn, Uhr, fahren, Stuhl, Höhle, Bühne, wählen, bohren. Lies sie dir gut durch.
 
-Nur wenige Wörter verdoppeln den Vokal: **aa**, **ee**, **oo**: Haar, Meer, Boot.
+Nur wenige Wörter verdoppeln den Vokal: **aa**, **ee**, **oo**: Haar, Meer, Boot, Schnee, Saal, Zoo, Tee, Moos.
 
 ### Übung
 
@@ -91,14 +92,14 @@ Nur wenige Wörter verdoppeln den Vokal: **aa**, **ee**, **oo**: Haar, Meer, Boo
   - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
 - Link zu Nummer n: `../?h-start=n&via=tutor#h-start`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welche Buchstaben gehören in die Lücke? Die Schu▯e drücken. Hinweis: ein langes u. → Lösung: Schuhe
-  - Nr. 2: Welche Buchstaben gehören in die Lücke? Wir dre▯en uns im Kreis. Hinweis: ein langes e. → Lösung: drehen
-  - Nr. 3: Welche Buchstaben gehören in die Lücke? Die Kü▯e fressen Gras. Hinweis: ein langes ü. → Lösung: Kühe
-  - Nr. 4: Welche Buchstaben gehören in die Lücke? Wir ge▯en zur Schule. Hinweis: ein langes e. → Lösung: gehen
-  - Nr. 5: Welche Buchstaben gehören in die Lücke? Die Kühe ste▯en auf der Wiese. Hinweis: ein langes e. → Lösung: stehen
-  - Nr. 6: Welche Buchstaben gehören in die Lücke? Ich kann dich se▯en. Hinweis: ein langes e. → Lösung: sehen
-  - Nr. 7: Welche Buchstaben gehören in die Lücke? Damals, also frü▯er, war alles grün. Hinweis: ein langes ü. → Lösung: früher
-  - Nr. 8: Welche Buchstaben gehören in die Lücke? Bitte Ru▯e! Hinweis: ein langes u. → Lösung: Ruhe
+  - Nr. 1: Welche Buchstaben gehören in die Lücke? Die Schu▯e drücken. Hinweis: du hörst ein u. → Lösung: Schuhe
+  - Nr. 2: Welche Buchstaben gehören in die Lücke? Wir dre▯en uns im Kreis. Hinweis: du hörst ein e. → Lösung: drehen
+  - Nr. 3: Welche Buchstaben gehören in die Lücke? Die Kü▯e fressen Gras. Hinweis: du hörst ein ü. → Lösung: Kühe
+  - Nr. 4: Welche Buchstaben gehören in die Lücke? Wir ge▯en zur Schule. Hinweis: du hörst ein e. → Lösung: gehen
+  - Nr. 5: Welche Buchstaben gehören in die Lücke? Die Kühe ste▯en auf der Wiese. Hinweis: du hörst ein e. → Lösung: stehen
+  - Nr. 6: Welche Buchstaben gehören in die Lücke? Ich kann dich se▯en. Hinweis: du hörst ein e. → Lösung: sehen
+  - Nr. 7: Welche Buchstaben gehören in die Lücke? Damals, also frü▯er, war alles grün. Hinweis: du hörst ein ü. → Lösung: früher
+  - Nr. 8: Welche Buchstaben gehören in die Lücke? Bitte Ru▯e! Hinweis: du hörst ein u. → Lösung: Ruhe
 
 ### Aufgabe ruhe
 
@@ -121,24 +122,24 @@ Nur wenige Wörter verdoppeln den Vokal: **aa**, **ee**, **oo**: Haar, Meer, Boo
   - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
 - Link zu Nummer n: `../?h-ueben=n&via=tutor#h-ueben`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welche Buchstaben gehören in die Lücke? Sein S▯n heißt Ben. Hinweis: ein langes o, Merkwort mit h. → Lösung: Sohn
-  - Nr. 2: Welche Buchstaben gehören in die Lücke? Die Kü▯e fressen Gras. Hinweis: ein langes ü. → Lösung: Kühe
-  - Nr. 3: Welche Buchstaben gehören in die Lücke? In der H▯le ist es dunkel. Hinweis: ein langes ö, Merkwort mit h. → Lösung: Höhle
-  - Nr. 4: Welche Buchstaben gehören in die Lücke? Wir ge▯en zur Schule. Hinweis: ein langes e. → Lösung: gehen
-  - Nr. 5: Welche Buchstaben gehören in die Lücke? Bitte Ru▯e! Hinweis: ein langes u. → Lösung: Ruhe
-  - Nr. 6: Welche Buchstaben gehören in die Lücke? Wir dre▯en uns im Kreis. Hinweis: ein langes e. → Lösung: drehen
-  - Nr. 7: Welche Buchstaben gehören in die Lücke? Sie b▯ren ein Loch. Hinweis: ein langes o, Merkwort mit h. → Lösung: bohren
-  - Nr. 8: Welche Buchstaben gehören in die Lücke? Ich kann dich se▯en. Hinweis: ein langes e. → Lösung: sehen
-  - Nr. 9: Welche Buchstaben gehören in die Lücke? Du darfst w▯len. Hinweis: ein langes ä, Merkwort mit h. → Lösung: wählen
-  - Nr. 10: Welche Buchstaben gehören in die Lücke? Der Stu▯l wackelt. Hinweis: ein langes u, Merkwort mit h. → Lösung: Stuhl
-  - Nr. 11: Welche Buchstaben gehören in die Lücke? Die B▯ne ist hell. Hinweis: ein langes ü, Merkwort mit h. → Lösung: Bühne
-  - Nr. 12: Welche Buchstaben gehören in die Lücke? Der K▯n liegt am Ufer. Hinweis: ein langes a, Merkwort mit h. → Lösung: Kahn
-  - Nr. 13: Welche Buchstaben gehören in die Lücke? Die U▯r tickt laut. Hinweis: ein langes u, Merkwort mit h. → Lösung: Uhr
-  - Nr. 14: Welche Buchstaben gehören in die Lücke? Wir f▯ren mit dem Rad. Hinweis: ein langes a, Merkwort mit h. → Lösung: fahren
-  - Nr. 15: Welche Buchstaben gehören in die Lücke? Die Z▯l ist sieben. Hinweis: ein langes a, Merkwort mit h. → Lösung: Zahl
-  - Nr. 16: Welche Buchstaben gehören in die Lücke? Damals, also frü▯er, war alles grün. Hinweis: ein langes ü. → Lösung: früher
-  - Nr. 17: Welche Buchstaben gehören in die Lücke? Die Kühe ste▯en auf der Wiese. Hinweis: ein langes e. → Lösung: stehen
-  - Nr. 18: Welche Buchstaben gehören in die Lücke? Die Schu▯e drücken. Hinweis: ein langes u. → Lösung: Schuhe
+  - Nr. 1: Welche Buchstaben gehören in die Lücke? Sein S▯n heißt Ben. Hinweis: du hörst ein o, ein Merkwort. → Lösung: Sohn
+  - Nr. 2: Welche Buchstaben gehören in die Lücke? Die Kü▯e fressen Gras. Hinweis: du hörst ein ü. → Lösung: Kühe
+  - Nr. 3: Welche Buchstaben gehören in die Lücke? In der H▯le ist es dunkel. Hinweis: du hörst ein ö, ein Merkwort. → Lösung: Höhle
+  - Nr. 4: Welche Buchstaben gehören in die Lücke? Wir ge▯en zur Schule. Hinweis: du hörst ein e. → Lösung: gehen
+  - Nr. 5: Welche Buchstaben gehören in die Lücke? Bitte Ru▯e! Hinweis: du hörst ein u. → Lösung: Ruhe
+  - Nr. 6: Welche Buchstaben gehören in die Lücke? Wir dre▯en uns im Kreis. Hinweis: du hörst ein e. → Lösung: drehen
+  - Nr. 7: Welche Buchstaben gehören in die Lücke? Sie b▯ren ein Loch. Hinweis: du hörst ein o, ein Merkwort. → Lösung: bohren
+  - Nr. 8: Welche Buchstaben gehören in die Lücke? Ich kann dich se▯en. Hinweis: du hörst ein e. → Lösung: sehen
+  - Nr. 9: Welche Buchstaben gehören in die Lücke? Du darfst w▯len. Hinweis: du hörst ein ä, ein Merkwort. → Lösung: wählen
+  - Nr. 10: Welche Buchstaben gehören in die Lücke? Der Stu▯l wackelt. Hinweis: du hörst ein u, ein Merkwort. → Lösung: Stuhl
+  - Nr. 11: Welche Buchstaben gehören in die Lücke? Die B▯ne ist hell. Hinweis: du hörst ein ü, ein Merkwort. → Lösung: Bühne
+  - Nr. 12: Welche Buchstaben gehören in die Lücke? Der K▯n liegt am Ufer. Hinweis: du hörst ein a, ein Merkwort. → Lösung: Kahn
+  - Nr. 13: Welche Buchstaben gehören in die Lücke? Die U▯r tickt laut. Hinweis: du hörst ein u, ein Merkwort. → Lösung: Uhr
+  - Nr. 14: Welche Buchstaben gehören in die Lücke? Wir f▯ren mit dem Rad. Hinweis: du hörst ein a, ein Merkwort. → Lösung: fahren
+  - Nr. 15: Welche Buchstaben gehören in die Lücke? Die Z▯l ist sieben. Hinweis: du hörst ein a, ein Merkwort. → Lösung: Zahl
+  - Nr. 16: Welche Buchstaben gehören in die Lücke? Damals, also frü▯er, war alles grün. Hinweis: du hörst ein ü. → Lösung: früher
+  - Nr. 17: Welche Buchstaben gehören in die Lücke? Die Kühe ste▯en auf der Wiese. Hinweis: du hörst ein e. → Lösung: stehen
+  - Nr. 18: Welche Buchstaben gehören in die Lücke? Die Schu▯e drücken. Hinweis: du hörst ein u. → Lösung: Schuhe
 
 ### Aufgabe art
 
@@ -170,62 +171,73 @@ Nur wenige Wörter verdoppeln den Vokal: **aa**, **ee**, **oo**: Haar, Meer, Boo
   - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
 - Link zu Nummer n: `../?h-gemischt=n&via=tutor#h-gemischt`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welche Buchstaben gehören in die Lücke? Ich kann dich se▯en. Hinweis: ein langes e. → Lösung: sehen
-  - Nr. 2: Welche Buchstaben gehören in die Lücke? Im Hafen liegen zwei Schi▯e. Hinweis: kurzes i, dann hörst du f. → Lösung: Schiffe
-  - Nr. 3: Welche Buchstaben gehören in die Lücke? Der Stu▯l wackelt. Hinweis: ein langes u, Merkwort mit h. → Lösung: Stuhl
-  - Nr. 4: Welche Buchstaben gehören in die Lücke? Auf dem Hügel steht eine Ta▯e. Hinweis: kurzes a, dann hörst du n. → Lösung: Tanne
-  - Nr. 5: Welche Buchstaben gehören in die Lücke? Er beißt sich auf die Li▯e. Hinweis: kurzes i, dann hörst du p. → Lösung: Lippe
-  - Nr. 6: Welche Buchstaben gehören in die Lücke? Die We▯e nimmt die Sandburg mit. Hinweis: kurzes e, dann hörst du l. → Lösung: Welle
-  - Nr. 7: Welche Buchstaben gehören in die Lücke? Die Kinder sp▯len Fangen. Hinweis: ein langes i. → Lösung: spielen
-  - Nr. 8: Welche Buchstaben gehören in die Lücke? Im Z▯ gähnt ein Löwe. Hinweis: ein langes o, Merkwort mit doppeltem Vokal. → Lösung: Zoo
-  - Nr. 9: Welche Buchstaben gehören in die Lücke? Im Tee ist viel Zu▯er. Hinweis: kurzes u, dann hörst du k. → Lösung: Zucker
-  - Nr. 10: Welche Buchstaben gehören in die Lücke? Ein H▯r liegt in der Suppe. Hinweis: ein langes a, Merkwort mit doppeltem Vokal. → Lösung: Haar
-  - Nr. 11: Welche Buchstaben gehören in die Lücke? Die B▯ne ist hell. Hinweis: ein langes ü, Merkwort mit h. → Lösung: Bühne
-  - Nr. 12: Welche Buchstaben gehören in die Lücke? Kühe stehen auf der W▯se. Hinweis: ein langes i. → Lösung: Wiese
-  - Nr. 13: Welche Buchstaben gehören in die Lücke? Der Ha▯er liegt in der Kiste. Hinweis: kurzes a, dann hörst du m. → Lösung: Hammer
-  - Nr. 14: Welche Buchstaben gehören in die Lücke? Sein S▯n heißt Ben. Hinweis: ein langes o, Merkwort mit h. → Lösung: Sohn
-  - Nr. 15: Welche Buchstaben gehören in die Lücke? Heute will ich ba▯en. Hinweis: kurzes a, dann hörst du k. → Lösung: backen
-  - Nr. 16: Welche Buchstaben gehören in die Lücke? Die Ente will schwi▯en. Hinweis: kurzes i, dann hörst du m. → Lösung: schwimmen
-  - Nr. 17: Welche Buchstaben gehören in die Lücke? Die U▯r tickt laut. Hinweis: ein langes u, Merkwort mit h. → Lösung: Uhr
-  - Nr. 18: Welche Buchstaben gehören in die Lücke? Im S▯l steht ein Klavier. Hinweis: ein langes a, Merkwort mit doppeltem Vokal. → Lösung: Saal
-  - Nr. 19: Welche Buchstaben gehören in die Lücke? Du darfst gern ko▯en. Hinweis: kurzes o, dann hörst du m. → Lösung: kommen
-  - Nr. 20: Welche Buchstaben gehören in die Lücke? Wir baden im M▯r. Hinweis: ein langes e, Merkwort mit doppeltem Vokal. → Lösung: Meer
-  - Nr. 21: Welche Buchstaben gehören in die Lücke? Die L▯be zum Käse ist groß. Hinweis: ein langes i. → Lösung: Liebe
-  - Nr. 22: Welche Buchstaben gehören in die Lücke? Der Bä▯er backt Brot. Hinweis: kurzes ä, dann hörst du k. → Lösung: Bäcker
-  - Nr. 23: Welche Buchstaben gehören in die Lücke? Damals, also frü▯er, war alles grün. Hinweis: ein langes ü. → Lösung: früher
-  - Nr. 24: Welche Buchstaben gehören in die Lücke? Die Z▯l ist sieben. Hinweis: ein langes a, Merkwort mit h. → Lösung: Zahl
-  - Nr. 25: Welche Buchstaben gehören in die Lücke? Wir singen L▯der. Hinweis: ein langes i. → Lösung: Lieder
-  - Nr. 26: Welche Buchstaben gehören in die Lücke? Der Schn▯ ist weiß. Hinweis: ein langes e, Merkwort mit doppeltem Vokal. → Lösung: Schnee
-  - Nr. 27: Welche Buchstaben gehören in die Lücke? Die Schne▯e trägt ein Haus. Hinweis: kurzes e, dann hörst du k. → Lösung: Schnecke
-  - Nr. 28: Welche Buchstaben gehören in die Lücke? Zieh deine Ja▯e an. Hinweis: kurzes a, dann hörst du k. → Lösung: Jacke
-  - Nr. 29: Welche Buchstaben gehören in die Lücke? Der Ze▯el klebt am Kühlschrank. Hinweis: kurzes e, dann hörst du t. → Lösung: Zettel
-  - Nr. 30: Welche Buchstaben gehören in die Lücke? Die B▯ne sammelt Honig. Hinweis: ein langes i. → Lösung: Biene
-  - Nr. 31: Welche Buchstaben gehören in die Lücke? Du musst fest drü▯en. Hinweis: kurzes ü, dann hörst du k. → Lösung: drücken
-  - Nr. 32: Welche Buchstaben gehören in die Lücke? Die Kühe ste▯en auf der Wiese. Hinweis: ein langes e. → Lösung: stehen
-  - Nr. 33: Welche Buchstaben gehören in die Lücke? Die St▯fel sind nass. Hinweis: ein langes i. → Lösung: Stiefel
-  - Nr. 34: Welche Buchstaben gehören in die Lücke? Bitte Ru▯e! Hinweis: ein langes u. → Lösung: Ruhe
-  - Nr. 35: Welche Buchstaben gehören in die Lücke? Wir gehen über die Brü▯e. Hinweis: kurzes ü, dann hörst du k. → Lösung: Brücke
-  - Nr. 36: Welche Buchstaben gehören in die Lücke? Du darfst w▯len. Hinweis: ein langes ä, Merkwort mit h. → Lösung: wählen
-  - Nr. 37: Welche Buchstaben gehören in die Lücke? Der K▯n liegt am Ufer. Hinweis: ein langes a, Merkwort mit h. → Lösung: Kahn
-  - Nr. 38: Welche Buchstaben gehören in die Lücke? Die Schnecke will heute re▯en. Hinweis: kurzes e, dann hörst du n. → Lösung: rennen
-  - Nr. 39: Welche Buchstaben gehören in die Lücke? Die So▯e lacht vom Himmel. Hinweis: kurzes o, dann hörst du n. → Lösung: Sonne
-  - Nr. 40: Welche Buchstaben gehören in die Lücke? Meine Mu▯er liest ein Buch. Hinweis: kurzes u, dann hörst du t. → Lösung: Mutter
-  - Nr. 41: Welche Buchstaben gehören in die Lücke? Das B▯t schaukelt. Hinweis: ein langes o, Merkwort mit doppeltem Vokal. → Lösung: Boot
-  - Nr. 42: Welche Buchstaben gehören in die Lücke? In der H▯le ist es dunkel. Hinweis: ein langes ö, Merkwort mit h. → Lösung: Höhle
-  - Nr. 43: Welche Buchstaben gehören in die Lücke? Die Kü▯e fressen Gras. Hinweis: ein langes ü. → Lösung: Kühe
-  - Nr. 44: Welche Buchstaben gehören in die Lücke? Am Hi▯el fliegt eine Gurke. Hinweis: kurzes i, dann hörst du m. → Lösung: Himmel
-  - Nr. 45: Welche Buchstaben gehören in die Lücke? Wir dre▯en uns im Kreis. Hinweis: ein langes e. → Lösung: drehen
-  - Nr. 46: Welche Buchstaben gehören in die Lücke? Wir f▯ren mit dem Rad. Hinweis: ein langes a, Merkwort mit h. → Lösung: fahren
-  - Nr. 47: Welche Buchstaben gehören in die Lücke? Die Su▯e ist heiß. Hinweis: kurzes u, dann hörst du p. → Lösung: Suppe
-  - Nr. 48: Welche Buchstaben gehören in die Lücke? Mein Zi▯er ist aufgeräumt. Hinweis: kurzes i, dann hörst du m. → Lösung: Zimmer
-  - Nr. 49: Welche Buchstaben gehören in die Lücke? Wir ge▯en zur Schule. Hinweis: ein langes e. → Lösung: gehen
-  - Nr. 50: Welche Buchstaben gehören in die Lücke? Sie b▯ren ein Loch. Hinweis: ein langes o, Merkwort mit h. → Lösung: bohren
-  - Nr. 51: Welche Buchstaben gehören in die Lücke? Der Postbote bringt Br▯fe. Hinweis: ein langes i. → Lösung: Briefe
-  - Nr. 52: Welche Buchstaben gehören in die Lücke? Der T▯ ist heiß. Hinweis: ein langes e, Merkwort mit doppeltem Vokal. → Lösung: Tee
-  - Nr. 53: Welche Buchstaben gehören in die Lücke? Die Z▯ge meckert. Hinweis: ein langes i. → Lösung: Ziege
-  - Nr. 54: Welche Buchstaben gehören in die Lücke? Bei gutem We▯er gehen wir raus. Hinweis: kurzes e, dann hörst du t. → Lösung: Wetter
-  - Nr. 55: Welche Buchstaben gehören in die Lücke? Die Schu▯e drücken. Hinweis: ein langes u. → Lösung: Schuhe
-  - Nr. 56: Welche Buchstaben gehören in die Lücke? Auf dem Stein wächst M▯s. Hinweis: ein langes o, Merkwort mit doppeltem Vokal. → Lösung: Moos
+  - Nr. 1: Welche Buchstaben gehören in die Lücke? Der Bleistift hat eine Spi▯e. Hinweis: du hörst hier z. → Lösung: Spitze
+  - Nr. 2: Welche Buchstaben gehören in die Lücke? Meine Mu▯er liest ein Buch. Hinweis: du hörst hier t. → Lösung: Mutter
+  - Nr. 3: Welche Buchstaben gehören in die Lücke? Die Z▯l ist sieben. Hinweis: du hörst ein a, ein Merkwort. → Lösung: Zahl
+  - Nr. 4: Welche Buchstaben gehören in die Lücke? Der Hund hat eine kalte N▯se. Hinweis: du hörst ein a. → Lösung: Nase
+  - Nr. 5: Welche Buchstaben gehören in die Lücke? Eine F▯der schwebt herab. Hinweis: du hörst ein e. → Lösung: Feder
+  - Nr. 6: Welche Buchstaben gehören in die Lücke? Alle si▯en im Kreis. Hinweis: du hörst hier z. → Lösung: sitzen
+  - Nr. 7: Welche Buchstaben gehören in die Lücke? Im S▯l steht ein Klavier. Hinweis: du hörst ein a, ein Merkwort. → Lösung: Saal
+  - Nr. 8: Welche Buchstaben gehören in die Lücke? Die Bl▯me ist blau. Hinweis: du hörst ein u. → Lösung: Blume
+  - Nr. 9: Welche Buchstaben gehören in die Lücke? Das B▯t schaukelt. Hinweis: du hörst ein o, ein Merkwort. → Lösung: Boot
+  - Nr. 10: Welche Buchstaben gehören in die Lücke? Die U▯r tickt laut. Hinweis: du hörst ein u, ein Merkwort. → Lösung: Uhr
+  - Nr. 11: Welche Buchstaben gehören in die Lücke? Die H▯se ist zu kurz. Hinweis: du hörst ein o. → Lösung: Hose
+  - Nr. 12: Welche Buchstaben gehören in die Lücke? Du musst fest drü▯en. Hinweis: du hörst hier k. → Lösung: drücken
+  - Nr. 13: Welche Buchstaben gehören in die Lücke? Wir f▯ren mit dem Rad. Hinweis: du hörst ein a, ein Merkwort. → Lösung: fahren
+  - Nr. 14: Welche Buchstaben gehören in die Lücke? Die R▯se duftet. Hinweis: du hörst ein o. → Lösung: Rose
+  - Nr. 15: Welche Buchstaben gehören in die Lücke? Die Schu▯e drücken. Hinweis: du hörst ein u. → Lösung: Schuhe
+  - Nr. 16: Welche Buchstaben gehören in die Lücke? Die Schu▯e beginnt um acht. Hinweis: du hörst hier l. → Lösung: Schule
+  - Nr. 17: Welche Buchstaben gehören in die Lücke? Die T▯te ist leer. Hinweis: du hörst ein ü. → Lösung: Tüte
+  - Nr. 18: Welche Buchstaben gehören in die Lücke? Bitte Ru▯e! Hinweis: du hörst ein u. → Lösung: Ruhe
+  - Nr. 19: Welche Buchstaben gehören in die Lücke? Der Schn▯ ist weiß. Hinweis: du hörst ein e, ein Merkwort. → Lösung: Schnee
+  - Nr. 20: Welche Buchstaben gehören in die Lücke? Bei gutem We▯er gehen wir raus. Hinweis: du hörst hier t. → Lösung: Wetter
+  - Nr. 21: Welche Buchstaben gehören in die Lücke? Die B▯ne ist hell. Hinweis: du hörst ein ü, ein Merkwort. → Lösung: Bühne
+  - Nr. 22: Welche Buchstaben gehören in die Lücke? Die Su▯e ist heiß. Hinweis: du hörst hier p. → Lösung: Suppe
+  - Nr. 23: Welche Buchstaben gehören in die Lücke? Der Ei▯er ist voll. Hinweis: du hörst hier m. → Lösung: Eimer
+  - Nr. 24: Welche Buchstaben gehören in die Lücke? Wir ge▯en zur Schule. Hinweis: du hörst ein e. → Lösung: gehen
+  - Nr. 25: Welche Buchstaben gehören in die Lücke? Die Kühe ste▯en auf der Wiese. Hinweis: du hörst ein e. → Lösung: stehen
+  - Nr. 26: Welche Buchstaben gehören in die Lücke? Zieh deine Ja▯e an. Hinweis: du hörst hier k. → Lösung: Jacke
+  - Nr. 27: Welche Buchstaben gehören in die Lücke? Wir baden im M▯r. Hinweis: du hörst ein e, ein Merkwort. → Lösung: Meer
+  - Nr. 28: Welche Buchstaben gehören in die Lücke? Mein Zi▯er ist aufgeräumt. Hinweis: du hörst hier m. → Lösung: Zimmer
+  - Nr. 29: Welche Buchstaben gehören in die Lücke? Die Kinder sp▯len Fangen. Hinweis: du hörst ein i. → Lösung: spielen
+  - Nr. 30: Welche Buchstaben gehören in die Lücke? Wir dre▯en uns im Kreis. Hinweis: du hörst ein e. → Lösung: drehen
+  - Nr. 31: Welche Buchstaben gehören in die Lücke? Er beißt sich auf die Li▯e. Hinweis: du hörst hier p. → Lösung: Lippe
+  - Nr. 32: Welche Buchstaben gehören in die Lücke? Der Vogel hat zwei Flü▯el. Hinweis: du hörst hier g. → Lösung: Flügel
+  - Nr. 33: Welche Buchstaben gehören in die Lücke? Der Ha▯er liegt in der Kiste. Hinweis: du hörst hier m. → Lösung: Hammer
+  - Nr. 34: Welche Buchstaben gehören in die Lücke? Die Na▯el ist spitz. Hinweis: du hörst hier d. → Lösung: Nadel
+  - Nr. 35: Welche Buchstaben gehören in die Lücke? Wir pu▯en die Fenster. Hinweis: du hörst hier z. → Lösung: putzen
+  - Nr. 36: Welche Buchstaben gehören in die Lücke? Der Ze▯el klebt am Kühlschrank. Hinweis: du hörst hier t. → Lösung: Zettel
+  - Nr. 37: Welche Buchstaben gehören in die Lücke? Du darfst gern ko▯en. Hinweis: du hörst hier m. → Lösung: kommen
+  - Nr. 38: Welche Buchstaben gehören in die Lücke? Der Postbote bringt Br▯fe. Hinweis: du hörst ein i. → Lösung: Briefe
+  - Nr. 39: Welche Buchstaben gehören in die Lücke? Der Lö▯e gähnt. Hinweis: du hörst hier w. → Lösung: Löwe
+  - Nr. 40: Welche Buchstaben gehören in die Lücke? Kühe stehen auf der W▯se. Hinweis: du hörst ein i. → Lösung: Wiese
+  - Nr. 41: Welche Buchstaben gehören in die Lücke? In der Sch▯le liegt Obst. Hinweis: du hörst ein a. → Lösung: Schale
+  - Nr. 42: Welche Buchstaben gehören in die Lücke? Auf dem Hügel steht eine Ta▯e. Hinweis: du hörst hier n. → Lösung: Tanne
+  - Nr. 43: Welche Buchstaben gehören in die Lücke? Im Tee ist viel Zu▯er. Hinweis: du hörst hier k. → Lösung: Zucker
+  - Nr. 44: Welche Buchstaben gehören in die Lücke? Du darfst w▯len. Hinweis: du hörst ein ä, ein Merkwort. → Lösung: wählen
+  - Nr. 45: Welche Buchstaben gehören in die Lücke? Der K▯n liegt am Ufer. Hinweis: du hörst ein a, ein Merkwort. → Lösung: Kahn
+  - Nr. 46: Welche Buchstaben gehören in die Lücke? Sein S▯n heißt Ben. Hinweis: du hörst ein o, ein Merkwort. → Lösung: Sohn
+  - Nr. 47: Welche Buchstaben gehören in die Lücke? Er springt in die Pfü▯e. Hinweis: du hörst hier z. → Lösung: Pfütze
+  - Nr. 48: Welche Buchstaben gehören in die Lücke? Sie b▯ren ein Loch. Hinweis: du hörst ein o, ein Merkwort. → Lösung: bohren
+  - Nr. 49: Welche Buchstaben gehören in die Lücke? Ein H▯se liest Zeitung. Hinweis: du hörst ein a. → Lösung: Hase
+  - Nr. 50: Welche Buchstaben gehören in die Lücke? Die B▯ne sammelt Honig. Hinweis: du hörst ein i. → Lösung: Biene
+  - Nr. 51: Welche Buchstaben gehören in die Lücke? Heute will ich ba▯en. Hinweis: du hörst hier k. → Lösung: backen
+  - Nr. 52: Welche Buchstaben gehören in die Lücke? Wir singen L▯der. Hinweis: du hörst ein i. → Lösung: Lieder
+  - Nr. 53: Welche Buchstaben gehören in die Lücke? Im Z▯ gähnt ein Löwe. Hinweis: du hörst ein o, ein Merkwort. → Lösung: Zoo
+  - Nr. 54: Welche Buchstaben gehören in die Lücke? Die Z▯ge meckert. Hinweis: du hörst ein i. → Lösung: Ziege
+  - Nr. 55: Welche Buchstaben gehören in die Lücke? Am Hi▯el fliegt eine Gurke. Hinweis: du hörst hier m. → Lösung: Himmel
+  - Nr. 56: Welche Buchstaben gehören in die Lücke? Ich kann dich se▯en. Hinweis: du hörst ein e. → Lösung: sehen
+  - Nr. 57: Welche Buchstaben gehören in die Lücke? Damals, also frü▯er, war alles grün. Hinweis: du hörst ein ü. → Lösung: früher
+  - Nr. 58: Welche Buchstaben gehören in die Lücke? Der Vo▯el singt. Hinweis: du hörst hier g. → Lösung: Vogel
+  - Nr. 59: Welche Buchstaben gehören in die Lücke? Wir gehen über die Brü▯e. Hinweis: du hörst hier k. → Lösung: Brücke
+  - Nr. 60: Welche Buchstaben gehören in die Lücke? Die Blu▯e braucht Wasser. Hinweis: du hörst hier m. → Lösung: Blume
+  - Nr. 61: Welche Buchstaben gehören in die Lücke? Die Mü▯e ist rot. Hinweis: du hörst hier z. → Lösung: Mütze
+  - Nr. 62: Welche Buchstaben gehören in die Lücke? Der Re▯en klopft ans Fenster. Hinweis: du hörst hier g. → Lösung: Regen
+  - Nr. 63: Welche Buchstaben gehören in die Lücke? In der H▯le ist es dunkel. Hinweis: du hörst ein ö, ein Merkwort. → Lösung: Höhle
+  - Nr. 64: Welche Buchstaben gehören in die Lücke? Im Hafen liegen zwei Schi▯e. Hinweis: du hörst hier f. → Lösung: Schiffe
+  - Nr. 65: Welche Buchstaben gehören in die Lücke? Ein H▯r liegt in der Suppe. Hinweis: du hörst ein a, ein Merkwort. → Lösung: Haar
+  - Nr. 66: Welche Buchstaben gehören in die Lücke? Die Schne▯e trägt ein Haus. Hinweis: du hörst hier k. → Lösung: Schnecke
+  - Nr. 67: Welche Buchstaben gehören in die Lücke? Die Ente will schwi▯en. Hinweis: du hörst hier m. → Lösung: schwimmen
 
 ### Aufgabe vokal-liste
 

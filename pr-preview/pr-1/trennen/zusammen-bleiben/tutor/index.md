@@ -60,7 +60,7 @@ Trenne die Wörter unten. Manche Wörter kannst du gar nicht trennen. Dann wähl
 
 Du trennst **keinen einzelnen Buchstaben** ab. „Ofen“ bleibt ganz, nicht „O-fen“. „Abend“ bleibt ebenfalls ganz: Die Silben heißen A – bend, aber das A darf nicht allein stehen.
 
-Nur beim Trennen auf dem Blatt steht so „Zu-cker“. Beim Sprechen hörst du das k auch in der ersten Silbe.
+So, „Zu-cker“, schreibst du nur beim Trennen. Beim Sprechen hörst du das k auch in der ersten Silbe.
 
 ### Übung
 
@@ -114,8 +114,9 @@ Nur beim Trennen auf dem Blatt steht so „Zu-cker“. Beim Sprechen hörst du d
   - ✗ Eimer – „Ei“ sind zwei Buchstaben. Darum darfst du Ei-mer trennen.
   - ✓ Ufer – Die erste Silbe wäre nur ein U.
   - ✗ Auge – „Au“ sind zwei Buchstaben: Au-ge.
-- Lösung: Igel; Ufer
-- Erklärung: Ei und Au sind zwei Buchstaben, I und U nur einer.
+  - ✓ Ofen – Die erste Silbe wäre nur ein O.
+- Lösung: Igel; Ufer; Ofen
+- Erklärung: Ei und Au sind zwei Buchstaben, I, U und O nur einer.
 - Link: [../?via=tutor#ganz-bleibt](../?via=tutor#ganz-bleibt)
 
 ### Aufgabe zucker
@@ -124,8 +125,8 @@ Nur beim Trennen auf dem Blatt steht so „Zu-cker“. Beim Sprechen hörst du d
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sok-ke – Beim Trennen kommt kein neuer Buchstabe dazu.
-  - ✓ So-cke – ck bleibt zusammen und kommt auf die neue Zeile.
   - ✗ Soc-ke – c und k gehören zusammen.
+  - ✓ So-cke – ck bleibt zusammen und kommt auf die neue Zeile.
 - Lösung: So-cke
 - Erklärung: ck bleibt zusammen.
 - Link: [../?via=tutor#zucker](../?via=tutor#zucker)
@@ -139,27 +140,42 @@ Nur beim Trennen auf dem Blatt steht so „Zu-cker“. Beim Sprechen hörst du d
   - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
 - Link zu Nummer n: `../?bleibt-ueben=n&via=tutor#bleibt-ueben`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Brücke → Lösung: Brü-cke
-  - Nr. 2: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Zucker → Lösung: Zu-cker
-  - Nr. 3: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Igel → Lösung: Igel bleibt ganz
-  - Nr. 4: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. lachen → Lösung: la-chen
-  - Nr. 5: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Bücher → Lösung: Bü-cher
-  - Nr. 6: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. waschen → Lösung: wa-schen
-  - Nr. 7: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Ader → Lösung: Ader bleibt ganz
-  - Nr. 8: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. machen → Lösung: ma-chen
-  - Nr. 9: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. üben → Lösung: üben bleibt ganz
-  - Nr. 10: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Esel → Lösung: Esel bleibt ganz
-  - Nr. 11: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. suchen → Lösung: su-chen
-  - Nr. 12: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Ufer → Lösung: Ufer bleibt ganz
-  - Nr. 13: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Tasche → Lösung: Ta-sche
-  - Nr. 14: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Kuchen → Lösung: Ku-chen
-  - Nr. 15: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. oben → Lösung: oben bleibt ganz
-  - Nr. 16: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. backen → Lösung: ba-cken
-  - Nr. 17: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Abend → Lösung: Abend bleibt ganz
-  - Nr. 18: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Ofen → Lösung: Ofen bleibt ganz
-  - Nr. 19: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Bäcker → Lösung: Bä-cker
-  - Nr. 20: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. drücken → Lösung: drü-cken
-  - Nr. 21: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Flasche → Lösung: Fla-sche
+  - Nr. 1: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. suchen → Lösung: su-chen
+  - Nr. 2: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Flügel → Lösung: Flü-gel
+  - Nr. 3: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Abend → Lösung: Abend bleibt ganz
+  - Nr. 4: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Regen → Lösung: Re-gen
+  - Nr. 5: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Hase → Lösung: Ha-se
+  - Nr. 6: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Auge → Lösung: Au-ge
+  - Nr. 7: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. üben → Lösung: üben bleibt ganz
+  - Nr. 8: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Nase → Lösung: Na-se
+  - Nr. 9: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Esel → Lösung: Esel bleibt ganz
+  - Nr. 10: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Ofen → Lösung: Ofen bleibt ganz
+  - Nr. 11: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Hose → Lösung: Ho-se
+  - Nr. 12: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Eimer → Lösung: Ei-mer
+  - Nr. 13: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Brücke → Lösung: Brü-cke
+  - Nr. 14: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Rose → Lösung: Ro-se
+  - Nr. 15: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Löwe → Lösung: Lö-we
+  - Nr. 16: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. oben → Lösung: oben bleibt ganz
+  - Nr. 17: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Igel → Lösung: Igel bleibt ganz
+  - Nr. 18: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. machen → Lösung: ma-chen
+  - Nr. 19: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Zucker → Lösung: Zu-cker
+  - Nr. 20: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Bäcker → Lösung: Bä-cker
+  - Nr. 21: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. waschen → Lösung: wa-schen
+  - Nr. 22: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Zeitung → Lösung: Zei-tung
+  - Nr. 23: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. lachen → Lösung: la-chen
+  - Nr. 24: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Blume → Lösung: Blu-me
+  - Nr. 25: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Tasche → Lösung: Ta-sche
+  - Nr. 26: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Wiese → Lösung: Wie-se
+  - Nr. 27: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. backen → Lösung: ba-cken
+  - Nr. 28: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Nadel → Lösung: Na-del
+  - Nr. 29: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Bücher → Lösung: Bü-cher
+  - Nr. 30: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. drücken → Lösung: drü-cken
+  - Nr. 31: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Schule → Lösung: Schu-le
+  - Nr. 32: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Flasche → Lösung: Fla-sche
+  - Nr. 33: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Ufer → Lösung: Ufer bleibt ganz
+  - Nr. 34: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. beißen → Lösung: bei-ßen
+  - Nr. 35: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Kuchen → Lösung: Ku-chen
+  - Nr. 36: Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“. Ader → Lösung: Ader bleibt ganz
 
 ### Aufgabe flasche
 
@@ -167,8 +183,8 @@ Nur beim Trennen auf dem Blatt steht so „Zu-cker“. Beim Sprechen hörst du d
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Kü-che – ch bleibt zusammen: Das ist richtig.
-  - ✗ Fla-sche – sch bleibt zusammen: Das ist richtig.
   - ✓ Büc-her – Hier wird ch zerrissen. Richtig ist Bü-cher.
+  - ✗ Fla-sche – sch bleibt zusammen: Das ist richtig.
 - Lösung: Büc-her
 - Erklärung: ch, sch und ck zerreißt du nicht.
 - Link: [../?via=tutor#flasche](../?via=tutor#flasche)
