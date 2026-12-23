@@ -53,7 +53,8 @@ Amtliches Regelwerk 2024 samt Wörterverzeichnis, Kopie beim MK Niedersachsen: h
 1. Wörter in `src/data/woerter.yaml` mit Gruppe ergänzen (Silben, betonte Silbe, Länge, Art, Bausteine, Lücke, Hinweis); jedes Wort am Wörterverzeichnis prüfen.
 2. Test in `SilbenBogen.test.ts` läuft über alle Wörter.
 3. Seite nach dem Muster von `src/silben-und-wortbausteine/boegen.yaml`; `examples` je Komponente mit `seed` aus `solution`/`wrong`.
-4. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit.
+4. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (je Seite 2, im ganzen rund 18).
+5. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 

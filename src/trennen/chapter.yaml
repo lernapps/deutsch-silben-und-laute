@@ -6,3 +6,11 @@ pages:
   - zusammen-bleiben
   - zusammengesetzt
 scope: Wörter am Zeilenende richtig trennen.
+selfAssessment:
+  pages:
+    - exercises:
+        - /trennen/zusammen-bleiben/#ganz-bleibt
+        - /trennen/zusammen-bleiben/#bleibt-gemischt
+    - exercises:
+        - /trennen/zusammengesetzt/#naht-ueben
+        - /trennen/zusammengesetzt/#stellen-zahl
