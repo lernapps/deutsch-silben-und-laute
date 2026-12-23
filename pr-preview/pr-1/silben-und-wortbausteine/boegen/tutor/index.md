@@ -50,28 +50,33 @@ Ein Wort in Sprechsilben zerlegen und für jede Silbe einen Bogen setzen.
 
 ### Probier es aus
 
-Sprich das Wort unten und klatsche dabei. Bei jedem Klatschen entsteht eine **Silbe**. Setz die Grenzen dort,
-wo eine neue Silbe beginnt.
+Sprich das Wort unten und klatsche dabei: Jeder Klatscher ist eine **Silbe**. Unter dem Wort liegt erst ein
+einziger Bogen. Teile ihn, bis unter jeder Silbe ein eigener Bogen liegt.
 
 - Aufgabe `boegen-start` (unten)
 
 ### Ein Bogen für jede Silbe
 
-Unter jede Silbe malst du einen **Bogen**. Jede Silbe hat genau einen **Kern**: einen Vokal (a, e, i, o, u),
+Unter jede Silbe kommt ein **Bogen**. Jede Silbe hat genau einen **Kern**: einen Vokal (a, e, i, o, u),
 einen Umlaut (ä, ö, ü) oder einen Zwielaut (au, äu, ei, ai, eu). Auch „ie“ (wie in „Wie-se“) ist ein Kern.
 Ohne Kern gibt es keine Silbe.
+Alle anderen Buchstaben heißen **Konsonanten**.
 
 Beim Klatschen hörst du nicht immer genau, wo die Grenze liegt. Dann hilft die Schreibung:
 
 - Steht zwischen zwei Kernen nur ein Konsonant, beginnt er die nächste Silbe: Ho – se.
 - Stehen mehrere, geht nur der letzte in die nächste Silbe: Wes – pe, Tan – ne.
 - ch, sch und ck zählen wie ein Konsonant und bleiben zusammen: Ku – chen, Zu – cker.
+- Zusammengesetzte Wörter und Wörter mit Vorsilbe teilst du zuerst an der Naht: But – ter – brot, ver – ei – sen.
 
-Eine Silbe sprichst du lauter als die anderen. Das ist die **betonte Silbe**. Ihr Bogen ist dicker.
+Das A in „A – bend“ ist beim Sprechen eine Silbe. Am Zeilenende trennt man einen einzelnen Buchstaben aber nicht
+ab. Das lernst du im Kapitel über die Trennung.
+
+Eine Silbe sprichst du lauter: die **betonte Silbe**. Ihr Bogen ist dicker.
 
 Interaktiv: Drei Wörter mit Bögen: Ho – se (Ho betont), Wes – pe (Wes betont), Re – gen – wurm (Re betont).
 
-- **Silbe**: Eine Silbe ist ein Sprechstück eines Wortes. Du sprichst sie in einem Klatscher.
+- **Silbe**: Eine Silbe ist ein Teil eines Wortes, den du in einem Klatscher sprichst.
 
 - **Kern**: Der Kern einer Silbe ist ihr Vokal, Umlaut oder Zwielaut.
 
@@ -96,39 +101,34 @@ Interaktiv: Drei Wörter mit Bögen: Ho – se (Ho betont), Wes – pe (Wes beto
   - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
 - Link zu Nummer n: `../?boegen-start=n&via=tutor#boegen-start`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Lampe → Lösung: Lam-pe
-  - Nr. 2: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Löwe → Lösung: Lö-we
-  - Nr. 3: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Katze → Lösung: Kat-ze
-  - Nr. 4: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Hose → Lösung: Ho-se
-  - Nr. 5: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Eimer → Lösung: Ei-mer
-  - Nr. 6: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Regen → Lösung: Re-gen
-  - Nr. 7: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Blume → Lösung: Blu-me
-  - Nr. 8: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Karpfen → Lösung: Karp-fen
-  - Nr. 9: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Nase → Lösung: Na-se
-  - Nr. 10: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: rennen → Lösung: ren-nen
-  - Nr. 11: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: sitzen → Lösung: sit-zen
-  - Nr. 12: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Schule → Lösung: Schu-le
-  - Nr. 13: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Städte → Lösung: Städ-te
-  - Nr. 14: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: singen → Lösung: sin-gen
-  - Nr. 15: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Rose → Lösung: Ro-se
-  - Nr. 16: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Hase → Lösung: Ha-se
-  - Nr. 17: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: sinken → Lösung: sin-ken
-  - Nr. 18: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Tanne → Lösung: Tan-ne
-  - Nr. 19: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Wespe → Lösung: Wes-pe
-  - Nr. 20: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Winter → Lösung: Win-ter
-  - Nr. 21: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Fenster → Lösung: Fens-ter
-  - Nr. 22: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Welle → Lösung: Wel-le
-  - Nr. 23: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Flügel → Lösung: Flü-gel
-  - Nr. 24: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Zeitung → Lösung: Zei-tung
-  - Nr. 25: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Wiese → Lösung: Wie-se
-  - Nr. 26: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Tulpe → Lösung: Tul-pe
-  - Nr. 27: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Kiste → Lösung: Kis-te
-  - Nr. 28: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Eltern → Lösung: El-tern
-  - Nr. 29: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Auge → Lösung: Au-ge
-  - Nr. 30: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: beißen → Lösung: bei-ßen
-  - Nr. 31: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Nadel → Lösung: Na-del
-  - Nr. 32: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Helden → Lösung: Hel-den
-  - Nr. 33: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Wolke → Lösung: Wol-ke
+  - Nr. 1: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Tulpe → Lösung: Tul – pe
+  - Nr. 2: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Löwe → Lösung: Lö – we
+  - Nr. 3: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Katze → Lösung: Kat – ze
+  - Nr. 4: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Regen → Lösung: Re – gen
+  - Nr. 5: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Eimer → Lösung: Ei – mer
+  - Nr. 6: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Nase → Lösung: Na – se
+  - Nr. 7: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Auge → Lösung: Au – ge
+  - Nr. 8: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Karpfen → Lösung: Karp – fen
+  - Nr. 9: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Rose → Lösung: Ro – se
+  - Nr. 10: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: rennen → Lösung: ren – nen
+  - Nr. 11: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: sitzen → Lösung: sit – zen
+  - Nr. 12: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Schule → Lösung: Schu – le
+  - Nr. 13: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: sinken → Lösung: sin – ken
+  - Nr. 14: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Hase → Lösung: Ha – se
+  - Nr. 15: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Welle → Lösung: Wel – le
+  - Nr. 16: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Kiste → Lösung: Kis – te
+  - Nr. 17: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Blume → Lösung: Blu – me
+  - Nr. 18: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Eltern → Lösung: El – tern
+  - Nr. 19: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: singen → Lösung: sin – gen
+  - Nr. 20: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Lampe → Lösung: Lam – pe
+  - Nr. 21: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Flügel → Lösung: Flü – gel
+  - Nr. 22: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Zeitung → Lösung: Zei – tung
+  - Nr. 23: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Wolke → Lösung: Wol – ke
+  - Nr. 24: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Winter → Lösung: Win – ter
+  - Nr. 25: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Städte → Lösung: Städ – te
+  - Nr. 26: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: beißen → Lösung: bei – ßen
+  - Nr. 27: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Nadel → Lösung: Na – del
+  - Nr. 28: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Helden → Lösung: Hel – den
 
 ### Aufgabe boegen-zwei
 
@@ -139,73 +139,64 @@ Interaktiv: Drei Wörter mit Bögen: Ho – se (Ho betont), Wes – pe (Wes beto
   - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
 - Link zu Nummer n: `../?boegen-zwei=n&via=tutor#boegen-zwei`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: vereisen → Lösung: ver-ei-sen
-  - Nr. 2: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: backen → Lösung: ba-cken
-  - Nr. 3: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Gemüse → Lösung: Ge-mü-se
-  - Nr. 4: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Fenster → Lösung: Fens-ter
-  - Nr. 5: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Flasche → Lösung: Fla-sche
-  - Nr. 6: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Städte → Lösung: Städ-te
-  - Nr. 7: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Sauberkeit → Lösung: Sau-ber-keit
-  - Nr. 8: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Wolke → Lösung: Wol-ke
-  - Nr. 9: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: unglücklich → Lösung: un-glück-lich
-  - Nr. 10: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: verkaufen → Lösung: ver-kau-fen
-  - Nr. 11: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Wespe → Lösung: Wes-pe
-  - Nr. 12: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: machen → Lösung: ma-chen
-  - Nr. 13: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: verpacken → Lösung: ver-pa-cken
-  - Nr. 14: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Lampe → Lösung: Lam-pe
-  - Nr. 15: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Gartenzaun → Lösung: Gar-ten-zaun
-  - Nr. 16: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Winter → Lösung: Win-ter
-  - Nr. 17: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Bücher → Lösung: Bü-cher
-  - Nr. 18: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Freundlichkeit → Lösung: Freund-lich-keit
-  - Nr. 19: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Zucker → Lösung: Zu-cker
-  - Nr. 20: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: bezahlen → Lösung: be-zah-len
-  - Nr. 21: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Ufer → Lösung: U-fer
-  - Nr. 22: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Eltern → Lösung: El-tern
-  - Nr. 23: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Butterbrot → Lösung: But-ter-brot
-  - Nr. 24: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Regenwurm → Lösung: Re-gen-wurm
-  - Nr. 25: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Verkäuferin → Lösung: Ver-käu-fe-rin
-  - Nr. 26: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: üben → Lösung: ü-ben
-  - Nr. 27: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Bäcker → Lösung: Bä-cker
-  - Nr. 28: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Brücke → Lösung: Brü-cke
-  - Nr. 29: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Tasche → Lösung: Ta-sche
-  - Nr. 30: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Schultasche → Lösung: Schul-ta-sche
-  - Nr. 31: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Bezahlung → Lösung: Be-zah-lung
-  - Nr. 32: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Abend → Lösung: A-bend
-  - Nr. 33: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Katze → Lösung: Kat-ze
-  - Nr. 34: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Regenbogen → Lösung: Re-gen-bo-gen
-  - Nr. 35: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: drücken → Lösung: drü-cken
-  - Nr. 36: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Igel → Lösung: I-gel
-  - Nr. 37: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Tintenfisch → Lösung: Tin-ten-fisch
-  - Nr. 38: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: sinken → Lösung: sin-ken
-  - Nr. 39: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Wintermantel → Lösung: Win-ter-man-tel
-  - Nr. 40: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: waschen → Lösung: wa-schen
-  - Nr. 41: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Tanne → Lösung: Tan-ne
-  - Nr. 42: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: rennen → Lösung: ren-nen
-  - Nr. 43: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: verstecken → Lösung: ver-ste-cken
-  - Nr. 44: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Leberwurst → Lösung: Le-ber-wurst
-  - Nr. 45: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Hausmeister → Lösung: Haus-meis-ter
-  - Nr. 46: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Lesezeichen → Lösung: Le-se-zei-chen
-  - Nr. 47: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: entdecken → Lösung: ent-de-cken
-  - Nr. 48: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: singen → Lösung: sin-gen
-  - Nr. 49: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Helden → Lösung: Hel-den
-  - Nr. 50: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Sonnenblume → Lösung: Son-nen-blu-me
-  - Nr. 51: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Kuchen → Lösung: Ku-chen
-  - Nr. 52: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Karotte → Lösung: Ka-rot-te
-  - Nr. 53: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: suchen → Lösung: su-chen
-  - Nr. 54: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: lachen → Lösung: la-chen
-  - Nr. 55: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Tulpe → Lösung: Tul-pe
-  - Nr. 56: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Ader → Lösung: A-der
-  - Nr. 57: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Ameise → Lösung: A-mei-se
-  - Nr. 58: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Kiste → Lösung: Kis-te
-  - Nr. 59: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: entkommen → Lösung: ent-kom-men
-  - Nr. 60: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Esel → Lösung: E-sel
-  - Nr. 61: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: oben → Lösung: o-ben
-  - Nr. 62: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Ofen → Lösung: O-fen
-  - Nr. 63: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Hubschrauber → Lösung: Hub-schrau-ber
-  - Nr. 64: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Welle → Lösung: Wel-le
-  - Nr. 65: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: besuchen → Lösung: be-su-chen
-  - Nr. 66: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Apfelbaum → Lösung: Ap-fel-baum
-  - Nr. 67: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Karpfen → Lösung: Karp-fen
+  - Nr. 1: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Hausmeister → Lösung: Haus – meis – ter
+  - Nr. 2: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: backen → Lösung: ba – cken
+  - Nr. 3: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: verkaufen → Lösung: ver – kau – fen
+  - Nr. 4: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Lampe → Lösung: Lam – pe
+  - Nr. 5: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: waschen → Lösung: wa – schen
+  - Nr. 6: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Tulpe → Lösung: Tul – pe
+  - Nr. 7: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Städte → Lösung: Städ – te
+  - Nr. 8: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Bezahlung → Lösung: Be – zah – lung
+  - Nr. 9: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Winter → Lösung: Win – ter
+  - Nr. 10: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: unglücklich → Lösung: un – glück – lich
+  - Nr. 11: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: verpacken → Lösung: ver – pa – cken
+  - Nr. 12: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Kiste → Lösung: Kis – te
+  - Nr. 13: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: machen → Lösung: ma – chen
+  - Nr. 14: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: besuchen → Lösung: be – su – chen
+  - Nr. 15: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Karotte → Lösung: Ka – rot – te
+  - Nr. 16: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Eltern → Lösung: El – tern
+  - Nr. 17: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: suchen → Lösung: su – chen
+  - Nr. 18: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Sauberkeit → Lösung: Sau – ber – keit
+  - Nr. 19: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Bücher → Lösung: Bü – cher
+  - Nr. 20: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: verstecken → Lösung: ver – ste – cken
+  - Nr. 21: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Ufer → Lösung: U – fer
+  - Nr. 22: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: singen → Lösung: sin – gen
+  - Nr. 23: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Lesezeichen → Lösung: Le – se – zei – chen
+  - Nr. 24: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Gartenzaun → Lösung: Gar – ten – zaun
+  - Nr. 25: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Verkäuferin → Lösung: Ver – käu – fe – rin
+  - Nr. 26: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: oben → Lösung: o – ben
+  - Nr. 27: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Bäcker → Lösung: Bä – cker
+  - Nr. 28: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Ameise → Lösung: A – mei – se
+  - Nr. 29: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: drücken → Lösung: drü – cken
+  - Nr. 30: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Katze → Lösung: Kat – ze
+  - Nr. 31: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Brücke → Lösung: Brü – cke
+  - Nr. 32: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Igel → Lösung: I – gel
+  - Nr. 33: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Tintenfisch → Lösung: Tin – ten – fisch
+  - Nr. 34: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: sinken → Lösung: sin – ken
+  - Nr. 35: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Schultasche → Lösung: Schul – ta – sche
+  - Nr. 36: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Wolke → Lösung: Wol – ke
+  - Nr. 37: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Tasche → Lösung: Ta – sche
+  - Nr. 38: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Welle → Lösung: Wel – le
+  - Nr. 39: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Karpfen → Lösung: Karp – fen
+  - Nr. 40: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: rennen → Lösung: ren – nen
+  - Nr. 41: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Ader → Lösung: A – der
+  - Nr. 42: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: entdecken → Lösung: ent – de – cken
+  - Nr. 43: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Helden → Lösung: Hel – den
+  - Nr. 44: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Sonnenblume → Lösung: Son – nen – blu – me
+  - Nr. 45: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Leberwurst → Lösung: Le – ber – wurst
+  - Nr. 46: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Regenbogen → Lösung: Re – gen – bo – gen
+  - Nr. 47: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Flasche → Lösung: Fla – sche
+  - Nr. 48: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: lachen → Lösung: la – chen
+  - Nr. 49: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: üben → Lösung: ü – ben
+  - Nr. 50: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: bezahlen → Lösung: be – zah – len
+  - Nr. 51: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Esel → Lösung: E – sel
+  - Nr. 52: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Entdeckung → Lösung: Ent – de – ckung
+  - Nr. 53: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: sitzen → Lösung: sit – zen
+  - Nr. 54: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Ofen → Lösung: O – fen
+  - Nr. 55: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: entkommen → Lösung: ent – kom – men
+  - Nr. 56: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Apfelbaum → Lösung: Ap – fel – baum
+  - Nr. 57: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Gemüse → Lösung: Ge – mü – se
+  - Nr. 58: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Lehrerin → Lösung: Leh – re – rin
 
 ### Aufgabe kern-fehlt
 
@@ -221,7 +212,7 @@ Interaktiv: Drei Wörter mit Bögen: Ho – se (Ho betont), Wes – pe (Wes beto
 
 ### Aufgabe freibad
 
-- Aufgabe: Mira setzt unter „Freibad“ drei Bögen, weil sie drei Vokale zählt: e, i und a. Was hat sie übersehen?
+- Aufgabe: Mira setzt unter „Freibad“ drei Bögen, weil sie die Buchstaben e, i und a zählt. Was hat sie übersehen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „ei“ ist zusammen ein Kern, ein Zwielaut. – Zwei Vokalbuchstaben können zusammen ein Kern sein: „Frei – bad“ hat zwei Silben.
@@ -240,35 +231,28 @@ Interaktiv: Drei Wörter mit Bögen: Ho – se (Ho betont), Wes – pe (Wes beto
   - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
 - Link zu Nummer n: `../?boegen-drei=n&via=tutor#boegen-drei`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: verkaufen → Lösung: ver-kau-fen
-  - Nr. 2: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Gartenzaun → Lösung: Gar-ten-zaun
-  - Nr. 3: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: unglücklich → Lösung: un-glück-lich
-  - Nr. 4: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Hausmeister → Lösung: Haus-meis-ter
-  - Nr. 5: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Regenwurm → Lösung: Re-gen-wurm
-  - Nr. 6: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: vereisen → Lösung: ver-ei-sen
-  - Nr. 7: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Apfelbaum → Lösung: Ap-fel-baum
-  - Nr. 8: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Entdeckung → Lösung: Ent-de-ckung
-  - Nr. 9: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Regenbogen → Lösung: Re-gen-bo-gen
-  - Nr. 10: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Bezahlung → Lösung: Be-zah-lung
-  - Nr. 11: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Butterbrot → Lösung: But-ter-brot
-  - Nr. 12: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Verkäuferin → Lösung: Ver-käu-fe-rin
-  - Nr. 13: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: verstecken → Lösung: ver-ste-cken
-  - Nr. 14: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Sonnenblume → Lösung: Son-nen-blu-me
-  - Nr. 15: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Schultasche → Lösung: Schul-ta-sche
-  - Nr. 16: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Freundlichkeit → Lösung: Freund-lich-keit
-  - Nr. 17: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Hubschrauber → Lösung: Hub-schrau-ber
-  - Nr. 18: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: entkommen → Lösung: ent-kom-men
-  - Nr. 19: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: bezahlen → Lösung: be-zah-len
-  - Nr. 20: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Gemüse → Lösung: Ge-mü-se
-  - Nr. 21: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Ameise → Lösung: A-mei-se
-  - Nr. 22: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Wintermantel → Lösung: Win-ter-man-tel
-  - Nr. 23: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Kinderzimmer → Lösung: Kin-der-zim-mer
-  - Nr. 24: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Karotte → Lösung: Ka-rot-te
-  - Nr. 25: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: besuchen → Lösung: be-su-chen
-  - Nr. 26: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Tintenfisch → Lösung: Tin-ten-fisch
-  - Nr. 27: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Lesezeichen → Lösung: Le-se-zei-chen
-  - Nr. 28: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Sauberkeit → Lösung: Sau-ber-keit
-  - Nr. 29: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: entdecken → Lösung: ent-de-cken
-  - Nr. 30: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Leberwurst → Lösung: Le-ber-wurst
-  - Nr. 31: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: verpacken → Lösung: ver-pa-cken
-  - Nr. 32: Setz die Silbenbögen: Tippe den letzten Buchstaben jeder Silbe an, außer bei der letzten Silbe. Wort: Lehrerin → Lösung: Leh-re-rin
+  - Nr. 1: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: besuchen → Lösung: be – su – chen
+  - Nr. 2: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Karotte → Lösung: Ka – rot – te
+  - Nr. 3: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: unglücklich → Lösung: un – glück – lich
+  - Nr. 4: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Hausmeister → Lösung: Haus – meis – ter
+  - Nr. 5: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Gartenzaun → Lösung: Gar – ten – zaun
+  - Nr. 6: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Tintenfisch → Lösung: Tin – ten – fisch
+  - Nr. 7: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Entdeckung → Lösung: Ent – de – ckung
+  - Nr. 8: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Regenbogen → Lösung: Re – gen – bo – gen
+  - Nr. 9: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Bezahlung → Lösung: Be – zah – lung
+  - Nr. 10: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Verkäuferin → Lösung: Ver – käu – fe – rin
+  - Nr. 11: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Schultasche → Lösung: Schul – ta – sche
+  - Nr. 12: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: entdecken → Lösung: ent – de – cken
+  - Nr. 13: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Sonnenblume → Lösung: Son – nen – blu – me
+  - Nr. 14: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Ameise → Lösung: A – mei – se
+  - Nr. 15: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Sauberkeit → Lösung: Sau – ber – keit
+  - Nr. 16: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Leberwurst → Lösung: Le – ber – wurst
+  - Nr. 17: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: bezahlen → Lösung: be – zah – len
+  - Nr. 18: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: verstecken → Lösung: ver – ste – cken
+  - Nr. 19: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: verpacken → Lösung: ver – pa – cken
+  - Nr. 20: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Gemüse → Lösung: Ge – mü – se
+  - Nr. 21: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Apfelbaum → Lösung: Ap – fel – baum
+  - Nr. 22: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: verkaufen → Lösung: ver – kau – fen
+  - Nr. 23: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Lesezeichen → Lösung: Le – se – zei – chen
+  - Nr. 24: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Lehrerin → Lösung: Leh – re – rin
+  - Nr. 25: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: entkommen → Lösung: ent – kom – men
