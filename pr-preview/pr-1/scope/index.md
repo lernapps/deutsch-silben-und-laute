@@ -2,6 +2,7 @@
 
 Wörter in Sprechsilben und Wortbausteine (Vorsilbe, Stamm, Nachsilbe, Endung) zerlegen. Jede Silbe hat einen
 Vokal, Umlaut oder Zwielaut als Kern.
+Wörter am Zeilenende trennen.
 
 ## Silben und Wortbausteine
 
@@ -18,6 +19,22 @@ Wortbausteine Vorsilbe, Stamm, Nachsilbe, Endung; der Stamm steckt in verwandten
 ### Silben oder Bausteine?
 
 Silben (sprechen) und Bausteine (schreiben) sind verschieden. ver- immer mit v, der Stamm behält seine Schreibung.
+
+## Silben trennen
+
+Wörter am Zeilenende richtig trennen.
+
+### Zwischen den Bögen trennen
+
+Trennung zwischen Sprechsilben; bei mehreren Konsonanten kommt nur der letzte auf die neue Zeile.
+
+### Was zusammenbleibt
+
+ch, sch und ck nicht trennen; keinen einzelnen Buchstaben abtrennen.
+
+### Zusammensetzungen trennen
+
+Zusammensetzungen und Wörter mit Vorsilbe an der Naht trennen, sonst nach Sprechsilben.
 
 ## Gehört nicht dazu
 

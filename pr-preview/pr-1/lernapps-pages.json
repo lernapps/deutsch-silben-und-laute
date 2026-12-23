@@ -23,6 +23,27 @@
       "competencies": [
         "silben-und-wortbausteine"
       ]
+    },
+    {
+      "path": "trennen/zwischen-den-boegen/",
+      "title": "Zwischen den Bögen trennen",
+      "competencies": [
+        "silbentrennung"
+      ]
+    },
+    {
+      "path": "trennen/zusammen-bleiben/",
+      "title": "Was zusammenbleibt",
+      "competencies": [
+        "silbentrennung"
+      ]
+    },
+    {
+      "path": "trennen/zusammengesetzt/",
+      "title": "Zusammensetzungen trennen",
+      "competencies": [
+        "silbentrennung"
+      ]
     }
   ]
 }
