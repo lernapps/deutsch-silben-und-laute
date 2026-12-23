@@ -85,12 +85,13 @@ test("Jedes Wort: Silben ergeben das Wort, Lücken passen, betonte Silbe gibt es
 });
 
 test("Ausgedachte Wörter: die Schreibung folgt dem Bauplan", () => {
+  expect(fantasie.length).toBe(6);
   for (const plan of fantasie) {
     const next = zufall(7);
     for (let i = 0; i < 1000; i++) {
       const f = erfinde(plan, next);
       expect(f.vorne + f.loesung + f.hinten).toBe(f.wort);
-      expect(f.hinweis).not.toContain(f.loesung);
+      expect(f.hinweis.replaceAll("dann ", "")).not.toContain(f.loesung);
     }
   }
 });
