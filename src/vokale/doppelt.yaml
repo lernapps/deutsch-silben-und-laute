@@ -1,0 +1,146 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Doppelte Konsonanten
+description: Nach kurzem Vokal und nur einem hörbaren Konsonanten verdoppeln.
+competencies:
+  - schaerfung
+scope: Doppelkonsonant nach kurzem betontem Vokal, wenn nur ein Konsonant folgt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text:
+          In **Sonne** hörst du ein kurzes o und dann ein n. Wie viele n schreibst du? Schreib die fehlenden Buchstaben
+          in die Lücke.
+      - type: vue-component
+        id: doppelt-start
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - l-doppelt
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: mm
+              seed: 1
+          rejected:
+            - answer: m
+              seed: 1
+  - type: section
+    id: regel
+    title: Zwei Buchstaben, ein Laut
+    blocks:
+      - type: text
+        text: >-
+          Ist der betonte Vokal **kurz** und folgt **nur ein** Konsonant, schreibst du ihn meist **doppelt**:
+          So**nn**e, We**tt**er, ko**mm**en.
+
+
+          **ch**, **sch** und **ng** verdoppelst du nie (lachen, Tasche, singen). Auch manche kurze Wörter bleiben
+          einfach: mit, bis, was, Bus.
+
+
+          Folgen schon **zwei verschiedene** Konsonanten, verdoppelst du nicht: Win-ter, Lam-pe.
+
+
+          Nach einem **langen** Vokal verdoppelst du nicht: Ro-se, Blu-me.
+
+
+          **Beim Sprechen** gehört der Konsonant zu beiden Silben, als Gelenk: Son-ne klingt mit einem n in der
+          Mitte. **Beim Trennen** steht ein n oben und eines unten.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: welle
+        text: "Warum schreibst du „Welle“ mit zwei l?"
+        options:
+          - text: "Weil das Wort aus zwei Silben besteht."
+            correct: false
+            info: "„Held“ und „Wolke“ zeigen: Die Silbenzahl spielt keine Rolle."
+          - text: "Weil nach einem e immer zwei l stehen."
+            correct: false
+            info: "„Held“ hat nach e ein l und dann ein d."
+          - text: "Weil nach dem kurzen e nur ein l zu hören ist."
+            correct: true
+            info: "Kurzer Vokal und ein Konsonant: Du verdoppelst ihn."
+        explanation: "Kurzer Vokal und ein Konsonant danach."
+      - type: vue-component
+        id: doppelt-ueben
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - l-doppelt
+            - l-zwei
+          fantasiearten:
+            - doppelt
+          fantasiesaetze: &a1
+            - Ein Fantasietier heißt {w}.
+            - Auf dem Mond wohnt eine {w}.
+            - "Der Zauberer ruft: „{w}!“"
+            - Im Keller steht eine alte {w}.
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+          fantasie:
+            data: fantasie
+        examples:
+          accepted:
+            - answer: mm
+              seed: 1
+          rejected:
+            - answer: m
+              seed: 1
+      - type: multiple-choice
+        id: nicht-doppelt
+        text: "In welche Lücke kommt nur ein Buchstabe?"
+        options:
+          - text: "Wo▯ke"
+            correct: true
+            info: "Wolke: Nach o stehen l und k, also wird nicht verdoppelt."
+          - text: "Ha▯er"
+            correct: false
+            info: "Hammer: kurzes a, ein m zu hören."
+          - text: "Ho▯e"
+            correct: true
+            info: "Hose: Das o ist lang."
+          - text: "Ze▯el"
+            correct: false
+            info: "Zettel: kurzes e, ein t zu hören."
+          - text: "Pi▯sel"
+            correct: true
+            info: "Pinsel: n und s sind schon zwei Konsonanten."
+        explanation: "Verdoppelt wird nur bei kurzem Vokal und einem Konsonanten."
+      - type: vue-component
+        id: doppelt-gemischt
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - l-doppelt
+            - l-zwei
+            - l-einfach
+          fantasiearten:
+            - doppelt
+          fantasiesaetze: *a1
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+          fantasie:
+            data: fantasie
+        examples:
+          accepted:
+            - answer: nn
+              seed: 1
+          rejected:
+            - answer: n
+              seed: 1

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: s, ss oder ß?
+summary: Ob das s summt oder zischt und wie lang der Vokal ist, entscheidet über s, ss oder ß.
+pages:
+  - summt
+  - ss-oder-sz
+  - am-wortende
+  - s-vor-konsonant
+scope: s, ss und ß richtig schreiben.
+selfAssessment:
+  pages:
+    - exercises:
+        - /s-laute/ss-oder-sz/#ss-gemischt
+        - /s-laute/ss-oder-sz/#sz-waehlen
+    - exercises:
+        - /s-laute/am-wortende/#ende-gemischt
+        - /s-laute/am-wortende/#probe

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Silben trennen
+summary: Am Zeilenende trennst du Wörter so, wie du sie in Silben sprichst.
+pages:
+  - zwischen-den-boegen
+  - zusammen-bleiben
+  - zusammengesetzt
+scope: Wörter am Zeilenende richtig trennen.
+selfAssessment:
+  pages:
+    - exercises:
+        - /trennen/zusammen-bleiben/#ganz-bleibt
+        - /trennen/zusammen-bleiben/#bleibt-gemischt
+    - exercises:
+        - /trennen/zusammengesetzt/#naht-ueben
+        - /trennen/zusammengesetzt/#stellen-zahl

@@ -1,0 +1,197 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Silben oder Bausteine?
+description: Silben und Bausteine vergleichen und beim Schreiben nutzen.
+competencies:
+  - silben-und-wortbausteine
+scope: Silben (sprechen) und Bausteine (schreiben) sind verschieden. ver- immer mit v, der Stamm behält seine Schreibung.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text:
+          Zerlege das Wort in **Silben** und merk dir, wo die Grenzen liegen. Darunter erfährst du, ob die Bausteine an
+          denselben Stellen getrennt sind.
+      - type: vue-component
+        id: silben-vergleich
+        component: SilbenBogen
+        props:
+          modus: silben
+          gruppen:
+            - bau
+          ohne:
+            - kinder
+            - verkaufen
+            - freundlich
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 2
+                - 5
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1
+  - type: section
+    id: regel
+    title: Oben sprechen, unten schreiben
+    blocks:
+      - type: text
+        text: >-
+          Silben hörst du beim Sprechen. Bausteine zeigen dir, wie ein Wort gebaut ist. Oft liegen die Grenzen an
+          verschiedenen Stellen: Silben **Kin – der**, Bausteine **Kind – er**.
+
+
+          Bausteine helfen beim Schreiben:
+
+
+          - **ver-** und **vor-** schreibt man immer mit **v**.
+
+          - Der **Stamm** behält seine Schreibung: Kind – Kinder – kindlich. Darum schreibst du „Kind“ mit d, auch
+          wenn du am Ende ein t hörst.
+      - type: vue-component
+        id: figur-vergleich
+        component: SilbenBogenAnzeige
+        props:
+          woerter:
+            data: woerter
+          zeige:
+            - kinder
+            - verkaufen
+          bausteine: true
+          silbentext: true
+        nojs: "Kinder: Silben Kin – der, Bausteine Kind (Stamm) und er (Endung). verkaufen: Silben ver – kau – fen,
+          Bausteine ver (Vorsilbe), kauf (Stamm), en (Endung)."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: kinder-grenze
+        text: Ina zerlegt „Häuser“ in die Bausteine „Häu – ser“. Was hat sie verwechselt?
+        options:
+          - text: „Häuser“ hat gar keine Bausteine.
+            correct: false
+            info: Das Wort hat den Stamm „Häus“ (wie in „Haus“) und die Endung „er“.
+          - text: Sie hat in Silben zerlegt, nicht in Bausteine.
+            correct: true
+            info: Häu – ser sind die Silben. Die Bausteine heißen Häus – er, weil „Häus“ der Stamm ist.
+          - text: Der Stamm heißt „Häu“.
+            correct: false
+            info: „Häu“ kommt in „Haus“ nicht vor. Zum Stamm gehört das s.
+        explanation: Der Stamm steckt in verwandten Wörtern. Darum liegt die Grenze hinter dem s.
+      - type: multiple-choice
+        id: grenzen-vergleich
+        text: "Bei welchen Wörtern liegen Silbengrenzen und Bausteingrenzen verschieden?"
+        options:
+          - text: "Träume"
+            correct: true
+            info: "Silben Träu-me, Bausteine Träum-e."
+          - text: "Haustür"
+            correct: false
+            info: "Beide Male Haus-tür."
+          - text: "Spieler"
+            correct: true
+            info: "Silben Spie-ler, Bausteine Spiel-er."
+          - text: "unklar"
+            correct: false
+            info: "Beide Male un-klar."
+        explanation: "Sprich die Silben und vergleiche mit den Bausteinen."
+      - type: matching
+        id: art-zuordnen
+        text: Ordne jedem Teil seine Art zu.
+        pairs:
+          - left: ver in verstehen
+            right: Vorsilbe
+          - left: Freund in Freundschaft
+            right: Stamm
+          - left: heit in Freiheit
+            right: Nachsilbe
+          - left: st in du lachst
+            right: Endung
+        explanation: Vorsilbe davor, Stamm mit der Bedeutung, Nachsilbe und Endung dahinter.
+      - type: true-false
+        id: ver-v
+        text: In „Verkehr“, „verlieren“ und „vergessen“ schreibst du den Anfang immer mit v.
+        answer: true
+        explanation: „ver“ ist eine Vorsilbe und wird immer mit v geschrieben, auch wenn es wie f klingt.
+      - type: vue-component
+        id: bausteine-gemischt
+        component: SilbenBogen
+        props:
+          modus: bausteine
+          gruppen:
+            - bau
+          ohne:
+            - kinder
+            - verkaufen
+            - haeuser
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                grenzen:
+                  - 2
+                  - 6
+                arten:
+                  - vorsilbe
+                  - stamm
+                  - endung
+              seed: 1
+          rejected:
+            - answer:
+                grenzen:
+                  - 2
+                  - 6
+                arten:
+                  - endung
+                  - stamm
+                  - stamm
+              seed: 1
+      - type: single-choice
+        id: kind-d
+        text: Warum schreibst du „Hund“ mit d, obwohl du am Ende ein t hörst?
+        options:
+          - text: "Weil der Stamm seine Schreibung behält: „Hunde“ hat ein hörbares d."
+            correct: true
+            info: Der Stamm „Hund“ bleibt gleich. In „Hunde“ hörst du das d.
+          - text: Weil es ein Merkwort ist, das man auswendig lernt.
+            correct: false
+            info: "Du kannst es prüfen: Verlängere das Wort zu „Hunde“, dann hörst du d."
+          - text: Weil nach n immer d steht.
+            correct: false
+            info: "Das stimmt nicht: „bunt“ und „Ente“ haben nach n ein t."
+        explanation: Der Stamm behält seine Schreibung. Ein verwandtes, längeres Wort macht sie hörbar.
+  - type: section
+    id: schreiben
+    title: Dein eigenes Wort
+    blocks:
+      - type: open-task
+        id: eigene-woerter
+        task:
+          "Wähl einen Stamm, zum Beispiel **spiel** oder **fahr**. Schreib drei Wörter mit diesem Stamm, eines davon mit
+          Vorsilbe oder Nachsilbe. Zerlege jedes Wort zweimal: oben in Silben, unten in Bausteine."
+        points:
+          - text: In jedem Wort steckt derselbe Stamm.
+            source: /silben-und-wortbausteine/bausteine/#regel
+          - text: Jede Silbe hat genau einen Kern.
+            source: /silben-und-wortbausteine/boegen/#regel
+          - text: Bei mindestens einem Wort liegen Silben- und Bausteingrenzen verschieden.
+            source: /silben-und-wortbausteine/silben-und-bausteine/#regel
+          - text: Du hast die Wörter richtig abgeschrieben, Nomen groß.
+            kind: form
+        solution: |-
+          So kann es aussehen:
+
+          - spielen: Silben spie – len, Bausteine spiel – en
+          - Spieler: Silben Spie – ler, Bausteine Spiel – er
+          - verspielt: Silben ver – spielt, Bausteine ver – spiel – t

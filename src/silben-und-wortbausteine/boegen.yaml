@@ -1,0 +1,225 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Silbenbögen setzen
+description: "Ein Wort in Sprechsilben zerlegen und für jede Silbe einen Bogen setzen."
+competencies: [silben-und-wortbausteine]
+scope: Ein Bogen pro Sprechsilbe; jede Silbe hat einen Vokal, Umlaut oder Zwielaut als Kern; die betonte Silbe.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Sprich das Wort unten und klatsche dabei: Jeder Klatscher ist eine **Silbe**. Unter dem Wort liegt erst ein
+          einziger Bogen. Teile ihn, bis unter jeder Silbe ein eigener Bogen liegt.
+      - type: vue-component
+        id: boegen-start
+        component: SilbenBogen
+        props:
+          modus: silben
+          gruppen: [t-eins, t-mehr]
+          ohne:
+            [
+              hose,
+              wespe,
+              tanne,
+              kuchen,
+              zucker,
+              wiese,
+              regenwurm,
+              butterbrot,
+              vereisen,
+              abend,
+              freibad,
+              fenster,
+              verkaufen,
+              verpacken,
+              besuchen,
+              entkommen,
+              bezahlen,
+              verstecken,
+              entdecken,
+              ungluecklich,
+              verkaeuferin,
+              freundlichkeit,
+              sauberkeit,
+              bezahlung,
+              entdeckung,
+              lehrerin,
+            ]
+          woerter: { data: woerter }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer:
+                - 3
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1
+  - type: section
+    id: regel
+    title: Ein Bogen für jede Silbe
+    blocks:
+      - type: text
+        text: |
+          Unter jede Silbe kommt ein **Bogen**. Jede Silbe hat genau einen **Kern**: einen Vokal (a, e, i, o, u),
+          einen Umlaut (ä, ö, ü) oder einen Zwielaut (au, äu, ei, ai, eu). Auch „ie“ (wie in „Wie-se“) ist ein Kern.
+          Ohne Kern gibt es keine Silbe.
+          Alle anderen Buchstaben heißen **Konsonanten**.
+
+          Beim Klatschen hörst du nicht immer genau, wo die Grenze liegt. Dann hilft die Schreibung:
+
+          - Steht zwischen zwei Kernen nur ein Konsonant, beginnt er die nächste Silbe: Ho – se.
+          - Stehen mehrere, geht nur der letzte in die nächste Silbe: Wes – pe, Tan – ne.
+          - ch, sch und ck zählen wie ein Konsonant und bleiben zusammen: Ku – chen, Zu – cker.
+          - Zusammengesetzte Wörter und Wörter mit Vorsilbe teilst du zuerst an der Naht: But – ter – brot, ver – ei – sen.
+
+          Das A in „A – bend“ ist beim Sprechen eine Silbe. Am Zeilenende trennt man einen einzelnen Buchstaben aber nicht
+          ab. Das lernst du im Kapitel über die Trennung.
+
+          Eine Silbe sprichst du lauter: die **betonte Silbe**. Ihr Bogen ist dicker.
+      - type: vue-component
+        id: figur-boegen
+        component: SilbenBogenAnzeige
+        props:
+          woerter: { data: woerter }
+          zeige: [hose, wespe, regenwurm]
+          silbentext: true
+        nojs: |
+          Drei Wörter mit Bögen: Ho – se (Ho betont), Wes – pe (Wes betont), Re – gen – wurm (Re betont).
+      - type: definition
+        term: Silbe
+        explanation: Eine Silbe ist ein Teil eines Wortes, den du in einem Klatscher sprichst.
+      - type: definition
+        term: Kern
+        explanation: Der Kern einer Silbe ist ihr Vokal, Umlaut oder Zwielaut.
+      - type: definition
+        term: betonte Silbe
+        explanation: Die betonte Silbe sprichst du lauter als die anderen Silben des Wortes.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: boegen-zwei
+        component: SilbenBogen
+        props:
+          modus: silben
+          gruppen: [t-mehr, t-ch, t-einzel, silben3]
+          ohne:
+            [
+              hose,
+              wespe,
+              tanne,
+              kuchen,
+              zucker,
+              wiese,
+              regenwurm,
+              butterbrot,
+              vereisen,
+              abend,
+              freibad,
+              fenster,
+              verkaufen,
+              verpacken,
+              besuchen,
+              entkommen,
+              bezahlen,
+              verstecken,
+              entdecken,
+              ungluecklich,
+              verkaeuferin,
+              freundlichkeit,
+              sauberkeit,
+              bezahlung,
+              entdeckung,
+              lehrerin,
+            ]
+          woerter: { data: woerter }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer:
+                - 1
+              seed: 1
+          rejected:
+            - answer:
+                - 2
+              seed: 1
+      - type: single-choice
+        id: kern-fehlt
+        text: "Ein Kind zerlegt das Wort „Fenster“ so: Fen – st – er. Was ist an dieser Zerlegung falsch?"
+        options:
+          - text: Im Teil „st“ fehlt ein Kern.
+            correct: true
+            info: Eine Silbe braucht einen Vokal, Umlaut oder Zwielaut. „st“ hat keinen.
+          - text: Das Wort hat vier Silben.
+            correct: false
+            info: Klatsche „Fenster“ mit. Du klatschst zweimal, nicht viermal.
+          - text: Jede Silbe muss mit einem Konsonanten beginnen.
+            correct: false
+            info: Silben dürfen mit einem Vokal beginnen, zum Beispiel „A-bend“.
+        explanation: Jede Silbe hat genau einen Kern. „st“ allein kann keine Silbe sein.
+      - type: single-choice
+        id: freibad
+        text: "Mira setzt unter „Freibad“ drei Bögen, weil sie die Buchstaben e, i und a zählt. Was hat sie übersehen?"
+        options:
+          - text: "„a“ ist kein Kern."
+            correct: false
+            info: "„a“ ist ein Vokal und damit ein Kern. Klatsche „Freibad“ mit."
+          - text: "Jeder Vokalbuchstabe braucht einen eigenen Bogen, sie hat recht."
+            correct: false
+            info: "Klatsche „Freibad“ mit: Du klatschst nur zweimal."
+          - text: "„ei“ ist zusammen ein Kern, ein Zwielaut."
+            correct: true
+            info: "Zwei Vokalbuchstaben können zusammen ein Kern sein: „Frei – bad“ hat zwei Silben."
+        explanation: Ein Kern ist ein Vokal, ein Umlaut oder ein Zwielaut wie „ei“. Zähle Kerne, nicht Buchstaben.
+      - type: vue-component
+        id: boegen-drei
+        component: SilbenBogen
+        props:
+          modus: silben
+          gruppen: [silben3]
+          ohne:
+            [
+              hose,
+              wespe,
+              tanne,
+              kuchen,
+              zucker,
+              wiese,
+              regenwurm,
+              butterbrot,
+              vereisen,
+              abend,
+              freibad,
+              fenster,
+              verkaufen,
+              verpacken,
+              besuchen,
+              entkommen,
+              bezahlen,
+              verstecken,
+              entdecken,
+              ungluecklich,
+              verkaeuferin,
+              freundlichkeit,
+              sauberkeit,
+              bezahlung,
+              entdeckung,
+              lehrerin,
+            ]
+          woerter: { data: woerter }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer:
+                - 2
+                - 5
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1

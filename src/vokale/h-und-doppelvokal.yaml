@@ -1,0 +1,164 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: h und doppelte Vokale
+description: Das h zwischen zwei Silben folgt einer Regel, das Dehnungs-h und Doppelvokale sind Merkwörter.
+competencies:
+  - dehnung
+scope: h zwischen Silben (Regel); Dehnungs-h vor l, m, n, r und aa, ee, oo (Merkwörter).
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: In **gehen** steht zwischen den zwei Silben ein Buchstabe, den du kaum hörst. Ergänze.
+      - type: vue-component
+        id: h-start
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - l-h-silbe
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: h
+              seed: 1
+          rejected:
+            - answer: hh
+              seed: 1
+  - type: section
+    id: regel
+    title: "Zuerst die Regel: h zwischen den Silben"
+    blocks:
+      - type: text
+        text: >-
+          Folgt auf einen einfachen langen Vokal gleich eine Silbe, die mit einem Vokal beginnt, schreibst du
+          dazwischen ein **h**: ge-**h**en, se-**h**en, Ru-**h**e.
+
+
+          **Probe:** Sprich das Wort in zwei Silben oder verlängere es: Schuh – Schu-**h**e.
+  - type: section
+    id: merkwoerter
+    title: Dann die Merkwörter
+    blocks:
+      - type: text
+        text: >-
+          Steht das h **vor l, m, n oder r**, kannst du es nicht hören und nicht berechnen. Dieses h heißt
+          **Dehnungs-h**. Du lernst das Wort: **Zahl**, **Sohn**, **Uhr**, **fahren**. Viele Wörter mit langem Vokal
+          vor l, m, n, r haben aber **kein** h: Tal, Name, Ton, Tür.
+
+          **Diese Merkwörter übst du hier:** Kahn, Zahl, Sohn, Uhr, fahren, Stuhl, Höhle, Bühne, wählen, bohren.
+          Lies sie dir gut durch.
+
+
+          Nur wenige Wörter verdoppeln den Vokal: **aa**, **ee**, **oo**: Haar, Meer, Boot, Schnee, Saal, Zoo, Tee,
+          Moos.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: ruhe
+        text: Welches Wort kannst du mit der Verlängerungsprobe erklären?
+        options:
+          - text: Zahl
+            correct: false
+            info: Das h steht vor l. Das lernst du als Merkwort.
+          - text: Kuh
+            correct: true
+            info: "Kü-he: Verlängert hörst du zwei Silben, und zwischen den Vokalen steht h."
+          - text: Boot
+            correct: false
+            info: Das doppelte o ist ein Merkwort.
+        explanation: Verlängern hilft beim h zwischen den Silben.
+      - type: vue-component
+        id: h-ueben
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - l-h-silbe
+            - l-h-dehnung
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: oh
+              seed: 1
+          rejected:
+            - answer: o
+              seed: 1
+      - type: multiple-choice
+        id: art
+        text: Welche Wörter sind Merkwörter, bei denen die Verlängerung nicht hilft?
+        options:
+          - text: Bahn
+            correct: true
+            info: Das h steht vor n.
+          - text: Rehe
+            correct: false
+            info: "Re-he: h zwischen zwei Silben, das erklärt die Regel."
+          - text: Beet
+            correct: true
+            info: Doppelte Vokale merkst du dir.
+          - text: Zehen
+            correct: false
+            info: "Ze-hen: Du hörst zwei Silben mit Vokalen um das h."
+        explanation: "h vor l, m, n, r und doppelte Vokale sind Merkwörter."
+      - type: true-false
+        id: vor-m
+        text: Vor m steht nach langem Vokal immer ein h.
+        answer: false
+        explanation: "Nein: „Name“ hat keins. Ein Dehnungs-h lernst du für jedes Wort."
+      - type: vue-component
+        id: h-gemischt
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - l-h-silbe
+            - l-h-dehnung
+            - l-doppelvokal
+            - l-ie
+            - l-doppelt
+            - l-ck
+            - l-tz
+            - l-ohne
+            - l-einfach
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: tz
+              seed: 1
+          rejected:
+            - answer: t
+              seed: 1
+  - type: section
+    id: schreiben
+    title: Deine Wörterliste
+    blocks:
+      - type: open-task
+        id: vokal-liste
+        task:
+          "Sammle fünf Wörter: zwei mit doppeltem Konsonanten, ck oder tz, eins mit ie, eins mit h zwischen den Silben
+          und ein Merkwort. Schreib zu jedem dazu: Vokal lang oder kurz."
+        points:
+          - text: Vor doppeltem Konsonanten, ck und tz steht ein kurzer Vokal.
+            source: /vokale/doppelt/#regel
+          - text: Das Wort mit ie hat ein langes i.
+            source: /vokale/lang-ohne-zeichen/#regel
+          - text: Beim h-Wort hörst du verlängert zwei Silben mit Vokalen.
+            source: /vokale/h-und-doppelvokal/#regel
+          - text: Das Merkwort ist ein Wort, das du nicht aus der Regel ableiten kannst.
+            kind: form
+          - text: Alle Wörter sind richtig abgeschrieben, Nomen groß.
+            kind: form
+        solution: "So kann es aussehen: Sonne (kurz), Katze (kurz), Biene (lang), sehen (lang), Meer (lang, Merkwort)."

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Lange und kurze Vokale
+summary: Die betonte Silbe zeigt, ob der Vokal lang oder kurz ist. Daraus folgt, wie du schreibst.
+pages:
+  - lang-oder-kurz
+  - doppelt
+  - ck-und-tz
+  - lang-ohne-zeichen
+  - h-und-doppelvokal
+scope: Vokallänge erkennen; Doppelkonsonant, ck, tz; ie, h und Doppelvokal.
+selfAssessment:
+  pages:
+    - exercises:
+        - /vokale/lang-oder-kurz/#lang-finden
+        - /vokale/lang-oder-kurz/#laenge-ueben
+    - exercises:
+        - /vokale/doppelt/#doppelt-gemischt
+        - /vokale/doppelt/#nicht-doppelt
+    - exercises:
+        - /vokale/h-und-doppelvokal/#h-gemischt
+        - /vokale/h-und-doppelvokal/#art

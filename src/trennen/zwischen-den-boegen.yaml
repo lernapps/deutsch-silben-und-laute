@@ -1,0 +1,143 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zwischen den Bögen trennen
+description: Am Zeilenende zwischen zwei Silben trennen.
+competencies:
+  - silbentrennung
+scope: Trennung zwischen Sprechsilben; bei mehreren Konsonanten kommt nur der letzte auf die neue Zeile.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text:
+          "Du weißt schon: Jede Silbe hat einen Bogen. Wenn die Zeile zu Ende ist, darfst du zwischen zwei Bögen einen
+          Trennstrich setzen. Probier es: Tippe den Buchstaben an, **hinter** dem du trennst."
+      - type: vue-component
+        id: trennen-start
+        component: SilbenBogen
+        props:
+          modus: trennen
+          gruppen:
+            - t-eins
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 2
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1
+  - type: section
+    id: regel
+    title: Die Regel
+    blocks:
+      - type: text
+        text: >-
+          Du trennst, wie du in Silben sprichst.
+
+
+          - Steht **ein** Konsonant zwischen zwei Vokalen, kommt er auf die neue Zeile: **Ho-se**, **Re-gen**.
+
+          - Stehen **mehrere** Konsonanten dazwischen, kommt nur der **letzte** auf die neue Zeile: **Wes-pe**,
+          **Kat-ze**, **Was-ser**.
+
+
+          Bei „Katze“ und „Wasser“ klingt in der Silbe nur ein Konsonant. Beim Trennen stehen die beiden Buchstaben
+          trotzdem auf zwei Zeilen.
+      - type: note
+        title: Kurz gemerkt
+        blocks:
+          - type: text
+            text: "Trennen heißt nicht neu schreiben: Kein Buchstabe fällt weg und keiner kommt dazu."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: wespe
+        text: Welche Trennung von „Kasten“ ist richtig?
+        options:
+          - text: Ka-sten
+            correct: false
+            info: Nur der letzte Konsonant kommt auf die neue Zeile. Das s bleibt oben.
+          - text: Kas-ten
+            correct: true
+            info: s und t stehen zwischen den Vokalen. Nur t kommt auf die neue Zeile.
+          - text: Kast-en
+            correct: false
+            info: Bei mehreren Konsonanten beginnt die neue Zeile mit dem letzten von ihnen.
+        explanation: Bei mehreren Konsonanten kommt nur der letzte auf die neue Zeile.
+      - type: vue-component
+        id: trennen-ueben
+        component: SilbenBogen
+        props:
+          modus: trennen
+          gruppen:
+            - t-eins
+            - t-mehr
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 3
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1
+      - type: true-false
+        id: doppelt
+        text: In „Sonne“ darfst du zwischen den beiden n trennen.
+        answer: true
+        explanation: "n und n stehen zwischen den Vokalen. Eines bleibt oben, eines geht auf die neue Zeile: Son-ne."
+      - type: vue-component
+        id: trennen-zeile
+        component: SilbenBogen
+        props:
+          modus: trennen
+          gruppen:
+            - t-mehr
+          aufgabe: zeile
+          rahmen:
+            - Auf dem Zettel steht das Wort {w}.
+            - Am Ende der Zeile steht {w}.
+            - Heute übt die Klasse das Wort {w}.
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 3
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1
+      - type: multiple-choice
+        id: paare
+        text: Welche Trennungen sind richtig?
+        options:
+          - text: Gar-ten
+            correct: true
+            info: Zwei Konsonanten, nur der letzte geht mit.
+          - text: Ta-nte
+            correct: false
+            info: "n und t: Nur t kommt auf die neue Zeile."
+          - text: Na-gel
+            correct: true
+            info: Ein Konsonant zwischen zwei Vokalen kommt auf die neue Zeile.
+          - text: Mitt-ag
+            correct: false
+            info: Von zwei gleichen Konsonanten bleibt nur einer oben.
+        explanation: "Zähle die Konsonanten zwischen den Vokalen: Einer geht mit, sind es mehrere, nur der letzte."

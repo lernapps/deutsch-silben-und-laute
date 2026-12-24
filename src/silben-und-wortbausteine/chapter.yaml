@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Silben und Wortbausteine
+summary: Oben sprichst du Silben, unten schreibst du Bausteine. Beides hilft dir beim Schreiben.
+pages: [boegen, bausteine, silben-und-bausteine]
+scope: Wörter in Silben und Bausteine zerlegen.
+selfAssessment:
+  pages:
+    - exercises:
+        - /silben-und-wortbausteine/boegen/#boegen-zwei
+        - /silben-und-wortbausteine/boegen/#freibad
+    - exercises:
+        - /silben-und-wortbausteine/bausteine/#bausteine-ueben
+        - /silben-und-wortbausteine/bausteine/#vorsilbe

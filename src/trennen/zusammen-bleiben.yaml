@@ -1,0 +1,146 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was zusammenbleibt
+description: ch, sch und ck bleiben beim Trennen zusammen, ein einzelner Buchstabe bleibt nicht allein.
+competencies:
+  - silbentrennung
+scope: ch, sch und ck nicht trennen; keinen einzelnen Buchstaben abtrennen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: Trenne die Wörter unten. Manche Wörter kannst du gar nicht trennen. Dann wählst du „Das Wort bleibt ganz“.
+      - type: vue-component
+        id: bleibt-start
+        component: SilbenBogen
+        props:
+          modus: trennen
+          gruppen:
+            - t-ch
+            - t-einzel
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 3
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1
+  - type: section
+    id: regel
+    title: Zwei Ausnahmen
+    blocks:
+      - type: text
+        text: >-
+          **ch**, **sch** und **ck** stehen zusammen für einen Laut. Sie bleiben zusammen. Stehen sie zwischen zwei
+          Vokalen, kommen sie auf die neue Zeile: **la-chen**, **wa-schen**, **Zu-cker**.
+
+
+          Du trennst **keinen einzelnen Buchstaben** ab. „Ofen“ bleibt ganz, nicht „O-fen“. „Abend“ bleibt ebenfalls
+          ganz: Die Silben heißen A – bend, aber das A darf nicht allein stehen.
+
+
+          So, „Zu-cker“, schreibst du nur beim Trennen. Beim Sprechen hörst du das k auch in der ersten Silbe.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: ganz-bleibt
+        text: "Welche Wörter darfst du nicht trennen?"
+        options:
+          - text: "Igel"
+            correct: true
+            info: "Die erste Silbe wäre nur ein I. Ein einzelner Buchstabe bleibt nicht allein."
+          - text: "Eimer"
+            correct: false
+            info: "„Ei“ sind zwei Buchstaben. Darum darfst du Ei-mer trennen."
+          - text: "Ufer"
+            correct: true
+            info: "Die erste Silbe wäre nur ein U."
+          - text: "Auge"
+            correct: false
+            info: "„Au“ sind zwei Buchstaben: Au-ge."
+          - text: "oben"
+            correct: true
+            info: "Die erste Silbe wäre nur ein o."
+        explanation: "Ei und Au sind zwei Buchstaben, I, U und o nur einer."
+      - type: single-choice
+        id: zucker
+        text: Wie trennst du „Socke“?
+        options:
+          - text: Sok-ke
+            correct: false
+            info: Beim Trennen kommt kein neuer Buchstabe dazu.
+          - text: Soc-ke
+            correct: false
+            info: c und k gehören zusammen.
+          - text: So-cke
+            correct: true
+            info: ck bleibt zusammen und kommt auf die neue Zeile.
+        explanation: ck bleibt zusammen.
+      - type: vue-component
+        id: bleibt-ueben
+        component: SilbenBogen
+        props:
+          modus: trennen
+          gruppen:
+            - t-ch
+            - t-einzel
+            - t-eins
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 2
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1
+      - type: single-choice
+        id: flasche
+        text: Welche Trennung ist falsch?
+        options:
+          - text: Kü-che
+            correct: false
+            info: "ch bleibt zusammen: Das ist richtig."
+          - text: Büc-her
+            correct: true
+            info: Hier wird ch zerrissen. Richtig ist Bü-cher.
+          - text: Fla-sche
+            correct: false
+            info: "sch bleibt zusammen: Das ist richtig."
+        explanation: ch, sch und ck zerreißt du nicht.
+      - type: vue-component
+        id: bleibt-gemischt
+        component: SilbenBogen
+        props:
+          modus: trennen
+          gruppen:
+            - t-ch
+            - t-einzel
+            - t-eins
+            - t-mehr
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - 3
+              seed: 1
+          rejected:
+            - answer:
+                - 1
+              seed: 1

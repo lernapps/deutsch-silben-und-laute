@@ -1,0 +1,148 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Langer Vokal ohne Zeichen
+description: Die meisten langen Vokale haben kein Zeichen; langes i schreibt man meist ie.
+competencies:
+  - dehnung
+scope: Langer Vokal ohne Kennzeichnung; langes i meist ie.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: Viele lange Vokale bekommen **kein** Zeichen. Eine Ausnahme ist das lange **i**. Ergänze.
+      - type: vue-component
+        id: lang-start
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - l-ohne
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: a
+              seed: 1
+          rejected:
+            - answer: aa
+              seed: 1
+  - type: section
+    id: regel
+    title: Meist ohne Zeichen
+    blocks:
+      - type: text
+        text: >-
+          Ist der Vokal lang, schreibst du ihn meist einfach: H**o**-se, T**ü**-te, R**e**-gen.
+
+
+          Beim langen **i** ist das anders: In deutschen Wörtern schreibst du meist **ie**: W**ie**-se, B**ie**-ne,
+          sp**ie**-len.
+
+
+          Den **kurzen** Vokal i schreibst du ohne e: Kiste, Winter.
+      - type: note
+        title: Merkwörter
+        blocks:
+          - type: text
+            text:
+              "Wenige Wörter haben ein langes i ohne e, zum Beispiel **Tiger**, **Igel** und **mir**, **dir**, **wir**.
+              Manche haben **ih** oder **ieh**: **ihm**, **Vieh**. Diese prägst du dir ein."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: i-schreiben
+        text: "Welches Wort ist richtig geschrieben?"
+        options:
+          - text: "Bine"
+            correct: false
+            info: "Das i ist lang und steht in einem deutschen Wort: Biene."
+          - text: "Stiefel"
+            correct: true
+            info: "Langes i als ie."
+          - text: "Stiffel"
+            correct: false
+            info: "Das i ist lang, dann wird f nicht verdoppelt."
+        explanation: "Langes i schreibt man meist ie."
+      - type: vue-component
+        id: lang-ueben
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - l-ohne
+            - l-ie
+          fantasiearten:
+            - ie
+          fantasiesaetze: &a1
+            - Ein Fantasietier heißt {w}.
+            - Auf dem Mond wohnt eine {w}.
+            - "Der Zauberer ruft: „{w}!“"
+            - Im Keller steht eine alte {w}.
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+          fantasie:
+            data: fantasie
+        examples:
+          accepted:
+            - answer: e
+              seed: 1
+          rejected:
+            - answer: ee
+              seed: 1
+      - type: multiple-choice
+        id: ie-nicht
+        text: "In welche Lücke gehört ie?"
+        options:
+          - text: "T▯ger"
+            correct: false
+            info: "Tiger ist ein Merkwort mit i."
+          - text: "Z▯ge"
+            correct: true
+            info: "Ziege hat ie."
+          - text: "w▯r"
+            correct: false
+            info: "„wir“ ist ein Merkwort mit i."
+          - text: "Br▯f"
+            correct: true
+            info: "Brief hat ie."
+        explanation: "Meist ie, aber Merkwörter prägst du dir ein."
+      - type: true-false
+        id: o-zeichen
+        text: Jeder lange Vokal braucht ein zweites Zeichen.
+        answer: false
+        explanation: "Die meisten haben keines: Hose, Tüte, Nase."
+      - type: vue-component
+        id: lang-gemischt
+        component: SilbenBogen
+        props:
+          modus: luecke
+          gruppen:
+            - l-ohne
+            - l-ie
+            - l-doppelt
+            - l-ck
+          fantasiearten:
+            - ie
+            - doppelt
+            - ck
+          fantasiesaetze: *a1
+          woerter:
+            data: woerter
+          texte:
+            data: meldungen
+          fantasie:
+            data: fantasie
+        examples:
+          accepted:
+            - answer: mm
+              seed: 1
+          rejected:
+            - answer: m
+              seed: 1
