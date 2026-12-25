@@ -66,7 +66,7 @@ In „Kiste“ stehen nach dem kurzen i schon zwei verschiedene Konsonanten, s u
 
 „küsst“ ist anders gebaut. Der Stamm kommt von „küssen“, das t ist die Endung. Und der Stamm behält seine Schreibung: küssen – du küsst, passen – es passt, fressen – du frisst.
 
-**Merke: Vor einem Konsonanten steht ein s, außer der Stamm hat ss.**
+**Merke: Nach kurzem Vokal steht vor einem Konsonanten ein s, außer der Stamm hat ss.**
 
 ### Übung
 
@@ -251,13 +251,13 @@ In „Kiste“ stehen nach dem kurzen i schon zwei verschiedene Konsonanten, s u
 
 ### Aufgabe s-brief
 
-- Aufgabe: Jule (ausgedacht) will diesen Brief an Mira schicken: „Hallo Mira, gestern war ich mit meinem Hunt am Fluß. Meine Oma lass auf der Wiese ein Buch. Du musst unbedingt einmal mitkommen! Liebe Grüsse, Jule“ Finde alle Fehler, schreib die Wörter richtig und erklär jeden. Schreib Jule auch, bei welchem Wort mit s-Laut man zweifeln könnte, obwohl es richtig ist.
+- Aufgabe: Jule (ausgedacht) will diesen Brief an Mira schicken: „Hallo Mira, gestern war ich am Fluß. Meine Oma lass auf der Wiese ein Buch und aß ein Stück Kuc-/hen (dort war die Zeile zu Ende). Du musst unbedingt einmal mitkommen! Liebe Grüsse, Jule“ Finde alle Fehler, schreib die Wörter richtig und erklär jeden. Schreib Jule auch, bei welchem Wort mit s-Laut man zweifeln könnte, obwohl es richtig ist.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) „Hund“ mit d: In „Hunde“ hört man das d. Quelle: [/silben-und-wortbausteine/silben-und-bausteine/#regel](../../../silben-und-wortbausteine/silben-und-bausteine/#regel)
+  - P1 (Inhalt) „Kuc-/hen“ ist falsch getrennt: ch bleibt zusammen, also Ku-/chen. Quelle: [/trennen/zusammen-bleiben/#regel](../../../trennen/zusammen-bleiben/#regel)
   - P2 (Inhalt) „Fluss“ mit ss (Flüsse, kurzes ü). „musst“ ist schon richtig, denn „müssen“ hat ss im Stamm. Quelle: [/s-laute/s-vor-konsonant/#regel](../../../s-laute/s-vor-konsonant/#regel)
   - P3 (Inhalt) „las“ mit einem s: Es kommt von „lesen“, und dort summt das s. Quelle: [/s-laute/am-wortende/#regel](../../../s-laute/am-wortende/#regel)
   - P4 (Inhalt) „Grüße“ mit ß: Das ü ist lang, und das s zischt. Quelle: [/s-laute/ss-oder-sz/#regel](../../../s-laute/ss-oder-sz/#regel)
-- Musterantwort: „Liebe Jule, es heißt **Hund**, denn in ‚Hunde‘ hörst du das d. **Fluss** hat ss: Das ü ist kurz, wie in ‚Flüsse‘. Deine Oma **las**, von ‚lesen‘ mit summendem s. Und es heißt **Grüße** mit ß, weil du das ü lang sprichst. Bei **musst** könnte man zweifeln, aber es ist richtig: Es kommt von ‚müssen‘.“
+- Musterantwort: „Liebe Jule, bei **Kuchen** bleibt ch zusammen, du trennst Ku-chen. **Fluss** hat ss: Das ü ist kurz, wie in ‚Flüsse‘. Deine Oma **las**, von ‚lesen‘ mit summendem s. Und es heißt **Grüße** mit ß, weil du das ü lang sprichst. Bei **musst** könnte man zweifeln, aber es ist richtig: Es kommt von ‚müssen‘.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#s-brief](../?via=tutor#s-brief)

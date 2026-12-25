@@ -64,7 +64,7 @@ Jetzt du: Unter dem Wort liegt erst ein einziger Bogen. Teile ihn, bis unter jed
 
 In „O – fen“ kann ein einzelnes O eine Silbe sein, weil es ein **Kern** ist: ein Vokal (a, e, i, o, u), ein Umlaut (ä, ö, ü) oder ein Zwielaut (au, äu, ei, ai, eu). Auch „ie“ wie in „Wie-se“ ist ein Kern. Jede Silbe hat genau einen. Alle anderen Buchstaben heißen **Konsonanten**, und allein bilden sie keine Silbe.
 
-Die Zahl der Silben hörst du beim Klatschen, die genaue Grenze aber nicht immer. Dann hilft die Schreibung. Steht zwischen zwei Kernen nur ein Konsonant, beginnt er die nächste Silbe: Ho – se. Stehen dort mehrere, geht nur der letzte mit: Wes – pe, Tan – ne. Dabei zählen ch, sch und ck wie ein einziger: Ku – chen, Zu – cker. Besteht ein Wort aus zwei Wörtern oder hat es eine Vorsilbe, teilst du zuerst an dieser Naht: But – ter – brot, ver – ei – sen.
+Die Zahl der Silben hörst du beim Klatschen, die genaue Grenze aber nicht immer. Dann hilft die Schreibung. Steht zwischen zwei Kernen nur ein Konsonant, beginnt er die nächste Silbe: Ho – se. Stehen dort mehrere, geht nur der letzte mit: Wes – pe, Tan – ne. Dabei zählen ch, sch und ck wie ein einziger: Ku – chen, Zu – cker. Besteht ein Wort aus zwei Wörtern oder beginnt es mit einem Zusatz wie ver-, teilst du zuerst zwischen diesen Teilen: But – ter – brot, ver – ei – sen.
 
 Eine Silbe sprichst du lauter als die anderen, die **betonte Silbe**. Ihr Bogen ist dicker.
 

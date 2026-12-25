@@ -62,7 +62,7 @@ Schau bei den Wörtern unten auf den dicken Bogen. „Offen“ heißt: Die Silbe
 
 ### Offen oder geschlossen
 
-In „Ra – te“ endet die betonte Silbe mit dem Vokal. Sie ist **offen**, und das a ist lang. Bei „Rat – te“ steht nach dem a noch ein Konsonant in derselben Silbe. Sie ist **geschlossen**, und das a ist kurz, wie in Kan-te oder Win-ter. Das t in „Ratte“ gehört zu beiden Silben, deshalb überlappen sich dort die Bögen.
+In „Ra – te“ endet die betonte Silbe mit dem Vokal. Sie ist **offen**, und das a ist lang. Bei „Rat – te“ steht nach dem a noch ein Konsonant in derselben Silbe. Sie ist **geschlossen**, und das a ist kurz, wie in Kan-te oder Win-ter. Das t in „Ratte“ gehört zu beiden Silben. Darum greifen die Bögen in solchen Wörtern ineinander.
 
 Die Regel gilt meist, nicht immer: „Mond“ und „Wüs-te“ haben trotz geschlossener Silbe einen langen Vokal, „la-chen“ und „Ta-sche“ trotz offener Silbe einen kurzen. Solche Wörter prägst du dir ein. Im Bild zeigt ein Strich den langen und ein Punkt den kurzen Vokal.
 

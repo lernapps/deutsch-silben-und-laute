@@ -62,7 +62,7 @@ Wie viele n schreibst du also in „Sonne“? Ergänze die Lücke.
 
 ### Nur ein Konsonant? Dann zwei Buchstaben
 
-Nach einem kurzen Vokal stehen in der Schreibung meist zwei Konsonanten. In „Wolke“ sind sie schon da, l und k. In „Sonne“ hörst du nur ein n, darum schreibst du es doppelt: So**nn**e, We**tt**er, ko**mm**en. Beim Sprechen gehört dieses n zu beiden Silben, beim Trennen steht eines oben und eines unten.
+Nach einem kurzen Vokal stehen in der Schreibung meist zwei Konsonanten. In „Wolke“ sind sie schon da, l und k. In „Sonne“ hörst du nur ein n, darum schreibst du es doppelt: So**nn**e, We**tt**er, ko**mm**en. Beim Sprechen gehört dieses n zu beiden Silben, beim Trennen steht eines oben und eines unten. Die doppelten Buchstaben bleiben im Stamm auch dann, wenn noch etwas folgt: kommen, du kommst.
 
 Nach einem langen Vokal wie in „Rose“ bleibt der Konsonant einfach. **ch**, **sch** und **ng** verdoppelst du nie (lachen, Tasche, singen), und manche kurzen Wörter bleiben einfach: mit, bis, was, Bus.
 

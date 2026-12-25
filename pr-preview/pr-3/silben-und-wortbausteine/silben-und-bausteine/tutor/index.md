@@ -56,7 +56,7 @@ Sam schreibt einer Freundin (ausgedacht): „Mein **Hunt** bellt.“ Sam sagt: �
 
 - Aufgabe `sam-hunt` (unten)
 
-Verlängern verschiebt also eine Silbengrenze. Zerlege das Wort unten in Silben und merk dir die Grenzen. Liegen die Bausteine an denselben Stellen?
+In „Hun – de“ liegt die Silbengrenze vor dem d, obwohl der Stamm „Hund“ heißt. Zerlege das Wort unten in Silben. Überleg dabei, ob die Grenzen der Bausteine an denselben Stellen lägen.
 
 - Aufgabe `silben-vergleich` (unten)
 

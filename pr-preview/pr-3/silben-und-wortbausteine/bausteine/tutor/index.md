@@ -27,11 +27,11 @@ und die Probe zu machen, statt die Lösung zu nennen. Es gibt keinen Ton; entsch
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?bausteine-start=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?bausteine-ueben=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/silben-und-wortbausteine/bausteine/?bausteine-start=12&via=tutor#bausteine-start`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/silben-und-wortbausteine/bausteine/?bausteine-ueben=12&via=tutor#bausteine-ueben`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -56,10 +56,6 @@ Im Museum steht neben einer alten Vase ein Schild (ausgedacht): „Diese Vase is
 
 - Aufgabe `schild` (unten)
 
-Probier es an einem anderen Wort: Setz die Grenzen und wähle für jeden Teil seine Art. Was die Arten bedeuten, steht darunter.
-
-- Aufgabe `bausteine-start` (unten)
-
 ### Wie so ein Wort gebaut ist
 
 „käuf“ ist der **Stamm** von „unverkäuflich“. Er trägt die Bedeutung und kehrt in verwandten Wörtern wieder, manchmal mit au statt äu oder mit a statt ä. Vor ihm stehen zwei **Vorsilben**: „ver“ macht aus Kaufen das Verkaufen, „un“ sagt, dass es nicht geht. Dahinter steht die **Nachsilbe** „lich“, die eine Eigenschaft daraus macht. Steht auf dem Schild „unverkäufliche Vasen“, kommt noch die **Endung** „e“ dazu. Sie passt das Wort in den Satz ein.
@@ -67,6 +63,7 @@ Probier es an einem anderen Wort: Setz die Grenzen und wähle für jeden Teil se
 Nachsilbe und Endung stehen beide hinten. Eine Nachsilbe macht ein neues Wort, eine Endung passt dasselbe Wort an. Deshalb kann „er“ beides sein: In „Lehr-er“ entsteht aus „lehren“ ein neues Wort, in „Kind-er“ sind es nur mehrere.
 
 **Merke: Such zuerst den Stamm. Dann siehst du, was davor und dahinter steht.**
+Im Bild darunter siehst du Bausteine. Die Silben trennen dieselben Wörter manchmal anders, darum geht es auf der nächsten Seite.
 
 Interaktiv: Zwei Wörter mit Bausteinen: Lehr (Stamm), er (Nachsilbe), in (Nachsilbe). Be (Vorsilbe), zahl (Stamm), ung (Nachsilbe).
 
@@ -100,43 +97,6 @@ Interaktiv: Zwei Wörter mit Bausteinen: Lehr (Stamm), er (Nachsilbe), in (Nachs
 - Lösung: käuf
 - Erklärung: Ein Teil trägt die Bedeutung. Die anderen Teile ändern sie.
 - Link: [../?via=tutor#schild](../?via=tutor#schild)
-
-### Aufgabe bausteine-start
-
-- Was zu tun ist: Das Kind zerlegt, trennt oder ergänzt ein Wort mit Silbenbögen.
-- Antwortformat: Es tippt Stellen im Wort an, wählt Arten oder schreibt die fehlenden Buchstaben und drückt „Prüfen“.
-- Was als richtig zählt: Richtig ist, was die Regel für dieses Wort verlangt.
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
-- Link zu Nummer n: `../?bausteine-start=n&via=tutor#bausteine-start`
-- Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: unklar → Lösung: un (Vorsilbe), klar (Stamm)
-  - Nr. 2: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: Freiheit → Lösung: Frei (Stamm), heit (Nachsilbe)
-  - Nr. 3: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: Sauberkeit → Lösung: Sauber (Stamm), keit (Nachsilbe)
-  - Nr. 4: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: Zeitung → Lösung: Zeit (Stamm), ung (Nachsilbe)
-  - Nr. 5: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: dankbar → Lösung: dank (Stamm), bar (Nachsilbe)
-  - Nr. 6: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: spielen → Lösung: spiel (Stamm), en (Endung)
-  - Nr. 7: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: Wohnung → Lösung: Wohn (Stamm), ung (Nachsilbe)
-  - Nr. 8: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: Häuser → Lösung: Häus (Stamm), er (Endung)
-  - Nr. 9: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: Versuch → Lösung: Ver (Vorsilbe), such (Stamm)
-  - Nr. 10: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: freundlich → Lösung: freund (Stamm), lich (Nachsilbe)
-  - Nr. 11: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: Bezahlung → Lösung: Be (Vorsilbe), zahl (Stamm), ung (Nachsilbe)
-  - Nr. 12: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: Kinder → Lösung: Kind (Stamm), er (Endung)
-  - Nr. 13: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: unglücklich → Lösung: un (Vorsilbe), glück (Stamm), lich (Nachsilbe)
-  - Nr. 14: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: sonnig → Lösung: sonn (Stamm), ig (Nachsilbe)
-  - Nr. 15: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: Entdeckung → Lösung: Ent (Vorsilbe), deck (Stamm), ung (Nachsilbe)
-  - Nr. 16: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: verpacken → Lösung: ver (Vorsilbe), pack (Stamm), en (Endung)
-  - Nr. 17: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: verstecken → Lösung: ver (Vorsilbe), steck (Stamm), en (Endung)
-  - Nr. 18: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: entdecken → Lösung: ent (Vorsilbe), deck (Stamm), en (Endung)
-  - Nr. 19: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: entkommen → Lösung: ent (Vorsilbe), komm (Stamm), en (Endung)
-  - Nr. 20: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: verkaufen → Lösung: ver (Vorsilbe), kauf (Stamm), en (Endung)
-  - Nr. 21: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: laufen → Lösung: lauf (Stamm), en (Endung)
-  - Nr. 22: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: besuchen → Lösung: be (Vorsilbe), such (Stamm), en (Endung)
-  - Nr. 23: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: Tischchen → Lösung: Tisch (Stamm), chen (Nachsilbe)
-  - Nr. 24: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: kleinlich → Lösung: klein (Stamm), lich (Nachsilbe)
-  - Nr. 25: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: Lehrerin → Lösung: Lehr (Stamm), er (Nachsilbe), in (Nachsilbe)
-  - Nr. 26: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: bezahlen → Lösung: be (Vorsilbe), zahl (Stamm), en (Endung)
-  - Nr. 27: Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art. Wort: Verkäuferin → Lösung: Ver (Vorsilbe), käuf (Stamm), er (Nachsilbe), in (Nachsilbe)
 
 ### Aufgabe stamm-finden
 

@@ -52,7 +52,7 @@ ch, sch und ck bleiben beim Trennen zusammen, ein einzelner Buchstabe bleibt nic
 
 ### Kuc-hen?
 
-In „Kuchen“ stehen zwischen u und e zwei Konsonanten, c und h. Nach der Regel der letzten Seite käme heraus: **Kuc-hen**. So trennt aber niemand.
+Bei den Bögen hast du schon gesehen: Es heißt Ku-chen. Dabei stehen zwischen u und e zwei Konsonanten, c und h. Nach der Regel der letzten Seite käme also **Kuc-hen** heraus.
 
 - Aufgabe `kuchen` (unten)
 
@@ -62,7 +62,7 @@ Trenne die Wörter unten. Manche kannst du gar nicht trennen. Dann wählst du �
 
 ### Was zusammenbleibt
 
-Die Regel zählt eigentlich Laute, nicht Buchstaben. **ch**, **sch** und **ck** stehen zusammen für einen Laut. Darum bleiben sie beieinander und kommen gemeinsam auf die neue Zeile: Ku-chen, wa-schen, Zu-cker. Beim Sprechen von „Zucker“ hörst du das k auch in der ersten Silbe, beim Trennen wandert ck trotzdem ganz nach unten.
+**ch**, **sch** und **ck** stehen jeweils zusammen für einen Laut. Darum bleiben sie beieinander und kommen gemeinsam auf die neue Zeile: Ku-chen, wa-schen, Zu-cker. Beim Sprechen von „Zucker“ hörst du das k auch in der ersten Silbe, beim Trennen wandert ck trotzdem ganz nach unten. Bei **tz** und **ng** ist das nicht so, sie werden getrennt: Kat-ze, sin-gen.
 
 Eine zweite Grenze hat mit dem Lesen zu tun: Ein einzelner Buchstabe sähe auf einer Zeile verloren aus und wird nicht abgetrennt. „Ofen“ und „Abend“ bleiben deshalb ganz, auch wenn du A – bend klatschst.
 

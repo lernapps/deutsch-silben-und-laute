@@ -250,10 +250,10 @@ Hat ein Teil selbst mehrere Silben, darfst du ihn nach den bekannten Regeln weit
 
 ### Aufgabe stellen-zahl
 
-- Aufgabe: Wie viele Trennstellen hat „Schultasche“?
+- Aufgabe: Wie viele Trennstellen hat „Schulranzen“?
 - Antwortformat: eine Zahl eintippen
 - Lösung: 2
-- Erklärung: Schul-ta-sche: eine an der Naht, eine in „Tasche“.
+- Erklärung: Schul-ran-zen: eine an der Naht, eine in „Ranzen“.
 - Typische Fehler und was die App sagt:
   - 1: Sieh dir auch den zweiten Teil an: Er hat zwei Silben.
 - Link: [../?via=tutor#stellen-zahl](../?via=tutor#stellen-zahl)
@@ -337,13 +337,13 @@ Hat ein Teil selbst mehrere Silben, darfst du ihn nach den bekannten Regeln weit
 
 ### Aufgabe aushang
 
-- Aufgabe: Jonas (ausgedacht) hat einen Aushang für den Kuchenbasar getippt und viermal am Zeilenende getrennt. Der Schrägstrich / zeigt, wo die neue Zeile beginnt: 1. Am Freitag gibt es Zuc-/kerkuchen. 2. Unser Stand ist auf dem Schulh-/of. 3. Bitte nichts in den O-/fen stellen, er ist kaputt. 4. Dazu gibt es eine Apfelsaftfla-/sche für jeden Tisch. Prüfe alle vier Stellen. Schreib Jonas zu jeder, ob sie richtig ist. Wenn nicht: Wie geht es richtig, und warum?
+- Aufgabe: Jonas (ausgedacht) hat einen Aushang für den Kuchenbasar getippt und viermal am Zeilenende getrennt. Der Schrägstrich / zeigt, wo die neue Zeile beginnt: 1. Am Freitag gibt es Zuc-/kerkuchen. 2. Unser Stand ist auf dem Schulh-/of. 3. Bitte nichts in den O-/fen stellen, er ist kaputt. 4. Dazu gibt es eine Apfelsaftfla-/sche für jeden Tisch. Prüfe alle vier Stellen. Schreib Jonas zu jeder, ob man so trennen darf. Wenn nicht: Wie geht es richtig, und warum?
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) 1 ist falsch: ck bleibt zusammen, also Zu-ckerkuchen. Quelle: [/trennen/zusammen-bleiben/#regel](../../../trennen/zusammen-bleiben/#regel)
+  - P1 (Inhalt) 1 ist falsch, weil ck zusammenbleibt. Richtig ist Zucker-kuchen (an der Naht) oder Zu-ckerkuchen. Quelle: [/trennen/zusammen-bleiben/#regel](../../../trennen/zusammen-bleiben/#regel)
   - P2 (Inhalt) 2 ist falsch: Die Naht liegt zwischen „Schul“ und „hof“, also Schul-hof. Quelle: [/trennen/zusammengesetzt/#regel](../../../trennen/zusammengesetzt/#regel)
   - P3 (Inhalt) 3 ist falsch: Ein einzelner Buchstabe bleibt nicht allein, „Ofen“ bleibt ganz. Quelle: [/trennen/zusammen-bleiben/#regel](../../../trennen/zusammen-bleiben/#regel)
-  - P4 (Inhalt) 4 ist richtig: Getrennt ist zwischen zwei Silben, und sch bleibt zusammen. Quelle: [/trennen/zusammen-bleiben/#regel](../../../trennen/zusammen-bleiben/#regel)
-- Musterantwort: „Lieber Jonas, bei 1 gehört ck zusammen auf die neue Zeile: **Zu-ckerkuchen**. Bei 2 trennst du an der Naht zwischen den beiden Wörtern: **Schul-hof**. Bei 3 darf das O nicht allein stehen, schreib **Ofen** ganz in die neue Zeile. 4 ist richtig: **Apfelsaftfla-sche** ist zwischen zwei Silben getrennt, und sch bleibt beisammen.“
+  - P4 (Inhalt) 4 ist erlaubt: Getrennt ist zwischen zwei Silben, und sch bleibt zusammen. Quelle: [/trennen/zusammen-bleiben/#regel](../../../trennen/zusammen-bleiben/#regel)
+- Musterantwort: „Lieber Jonas, bei 1 darfst du ck nicht zerreißen. Am besten trennst du an der Naht: **Zucker-kuchen** (auch Zu-ckerkuchen geht). Bei 2 trennst du an der Naht zwischen den beiden Wörtern: **Schul-hof**. Bei 3 darf das O nicht allein stehen, schreib **Ofen** ganz in die neue Zeile. 4 ist erlaubt: **Apfelsaftfla-sche** ist zwischen zwei Silben getrennt, und sch bleibt beisammen. Noch leichter liest sich Apfelsaft-flasche.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#aushang](../?via=tutor#aushang)
