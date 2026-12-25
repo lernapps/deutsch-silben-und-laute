@@ -5,14 +5,38 @@ competencies:
   - silben-und-wortbausteine
 scope: Wortbausteine Vorsilbe, Stamm, Nachsilbe, Endung; der Stamm steckt in verwandten Wörtern.
 blocks:
+  - type: text
+    text: "Silben hört man beim Sprechen. Aber „Kin“ oder „fen“ bedeuten nichts. Wenn du beim Lesen auf ein langes,
+      unbekanntes Wort stößt, hilft dir eine zweite Zerlegung: in Teile, die etwas sagen."
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Ein Schild im Museum
     blocks:
       - type: text
-        text: "Wörter sind aus **Bausteinen** gebaut. „Spielen“ hat zwei Teile: Ein Teil steckt auch in „Spiel“ und
-          „Spieler“. Finde die Bausteine des Wortes unten. Setz die Grenzen und wähle für jeden Teil seine Art. Was
-          die vier Arten bedeuten, steht darunter."
+        text:
+          "Im Museum steht neben einer alten Vase ein Schild (ausgedacht): „Diese Vase ist **unverkäuflich**.“ Vielleicht
+          hast du das Wort noch nie gelesen. Du kennst aber **kaufen** und **Käufer**."
+      - type: single-choice
+        id: schild
+        text: Welches Stück von „unverkäuflich“ verrät dir, dass es ums Kaufen geht?
+        options:
+          - text: un
+            correct: false
+            info: „un“ steht auch in „unklar“, wo niemand etwas kauft.
+          - text: ver
+            correct: false
+            info: „ver“ steht auch in „verlieren“, wo niemand etwas kauft.
+          - text: käuf
+            correct: true
+            info: Es steckt auch in „Käufer“ und, mit au, in „kaufen“.
+          - text: lich
+            correct: false
+            info: „lich“ steht auch in „freundlich“, wo niemand etwas kauft.
+        explanation: Ein Teil trägt die Bedeutung. Die anderen Teile ändern sie.
+      - type: text
+        text:
+          "Probier es an einem anderen Wort: Setz die Grenzen und wähle für jeden Teil seine Art. Was die Arten bedeuten,
+          steht darunter."
       - type: vue-component
         id: bausteine-start
         component: SilbenBogen
@@ -43,16 +67,23 @@ blocks:
               seed: 1
   - type: section
     id: regel
-    title: Vier Arten von Bausteinen
+    title: Wie so ein Wort gebaut ist
     blocks:
       - type: text
-        text: |-
-          - Der **Stamm** trägt die Bedeutung. Er steckt in verwandten Wörtern: **Kauf**, **kauf**en, ver**käuf**lich. Manchmal ändert sich dabei a zu ä oder au zu äu.
-          - Eine **Vorsilbe** steht vor dem Stamm: **ver**-, **be**-, **ent**-, **er**-, **auf**-, **un**-.
-          - Eine **Nachsilbe** steht hinter dem Stamm und macht oft ein neues Wort: -**ung**, -**heit**, -**keit**, -**lich**, -**ig**, -**bar**, -**er**, -**in**, -**chen**.
-          - Eine **Endung** steht ganz am Schluss und passt das Wort in den Satz: du lauf-**st**, die Kind-**er**.
+        text: >-
+          „käuf“ ist der **Stamm** von „unverkäuflich“. Er trägt die Bedeutung und kehrt in verwandten Wörtern wieder,
+          manchmal mit au statt äu oder mit a statt ä. Vor ihm stehen zwei **Vorsilben**: „ver“ macht aus Kaufen das
+          Verkaufen, „un“ sagt, dass es nicht geht. Dahinter steht die **Nachsilbe** „lich“, die eine Eigenschaft daraus
+          macht. Steht auf dem Schild „unverkäufliche Vasen“, kommt noch die **Endung** „e“ dazu. Sie passt das Wort in
+          den Satz ein.
 
-          „er“ kann beides sein: Entsteht ein neues Wort (lehren → Lehr-**er**), ist es eine Nachsilbe. Zeigt es nur die Mehrzahl (Kind → Kind-**er**), ist es eine Endung.
+
+          Nachsilbe und Endung stehen beide hinten. Eine Nachsilbe macht ein neues Wort, eine Endung passt dasselbe Wort
+          an. Deshalb kann „er“ beides sein: In „Lehr-er“ entsteht aus „lehren“ ein neues Wort, in „Kind-er“ sind es nur
+          mehrere.
+
+
+          **Merke: Such zuerst den Stamm. Dann siehst du, was davor und dahinter steht.**
       - type: vue-component
         id: figur-bausteine
         component: SilbenBogenAnzeige
@@ -82,19 +113,20 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: matching
+      - type: single-choice
         id: stamm-finden
-        text: Welches Wort hat denselben Stamm?
-        pairs:
-          - left: backen
-            right: Bäcker
-          - left: fahren
-            right: Fähre
-          - left: wohnen
-            right: bewohnbar
-          - left: kaufen
-            right: Verkäufer
-        explanation: Der Stamm trägt die Bedeutung. Dabei kann a zu ä werden und au zu äu.
+        text: "Lea sagt: „‚Farbe‘ gehört zur selben Familie wie ‚fahren‘, denn beide beginnen mit ‚Fa‘.“ Was stimmt?"
+        options:
+          - text: Sie hat recht, denn ein gleicher Anfang bedeutet einen gleichen Stamm.
+            correct: false
+            info: Dann gehörten auch „Kanne“ und „Kamm“ zusammen. Sie haben nichts miteinander zu tun.
+          - text: Die beiden sind nicht verwandt, weil ihre Bedeutungen nichts verbindet.
+            correct: true
+            info: Verwandte Wörter passen in der Schreibung und in der Bedeutung zusammen.
+          - text: Der Stamm von „fahren“ ist nur „Fa“, darum passt „Farbe“ knapp nicht.
+            correct: false
+            info: "Der Stamm heißt „fahr“: fahren, Fahrt, Fahrer."
+        explanation: Zu einem Stamm gehören Wörter, die auch in der Bedeutung zusammenhängen.
       - type: single-choice
         id: vorsilbe
         text: In welchem Wort ist der erste Teil eine Vorsilbe?
@@ -102,12 +134,12 @@ blocks:
           - text: Vogel
             correct: false
             info: „Vo“ ist nur eine Silbe, kein Baustein. „Vogel“ hat keine Vorsilbe.
-          - text: Verkehr
-            correct: true
-            info: „Ver“ ist die Vorsilbe, „kehr“ der Stamm (wie in „umkehren“).
           - text: Feder
             correct: false
             info: „Fe“ ist eine Silbe, aber kein Baustein mit eigener Aufgabe.
+          - text: Verkehr
+            correct: true
+            info: „Ver“ ist die Vorsilbe, „kehr“ der Stamm (wie in „umkehren“).
         explanation: Ein Baustein hat eine eigene Aufgabe. Eine Silbe ist nur ein Sprechteil.
       - type: vue-component
         id: bausteine-ueben

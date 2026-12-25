@@ -20,13 +20,21 @@ Deutsch als Muttersprache, Richtstufe 5-6 der Lernlandkarte Deutsch (https://ler
 
 ## Content structure
 
-Jede Seite: Sektion `einstieg` („Probier es aus“: zuerst eine `SilbenBogen`-Aufgabe), `regel` (Text, Figur oder `SilbenBogenAnzeige`, Definitionen), `uebung` (mindestens vier Übungen aus zwei Arten, mindestens eine feste Frage). Seiten in Reihenfolge wie oben. Die letzte Seite jedes Kapitels endet mit `schreiben` (`open-task` mit Checkliste und Musterlösung), die offene Aufgabe der letzten Seite der App (`s-brief`) greift alle vier Kapitel auf. Keine recap-Seiten.
+Jede Seite, in dieser Reihenfolge (Nachtrag 7 der Regeln in #488):
+
+1. Erster Block `text`, vor den Abschnitten: Anschluss an die vorige Seite und in einem Satz, wozu, an einer Lage aus dem Leben (nie „Hier lernst du …“).
+2. `einstieg`: ein Fund oder Rätsel, an dem das Kind selbst etwas bemerkt, mit einer `single-choice`-Frage dazu; danach die erste `SilbenBogen`-Aufgabe.
+3. `regel`: eine zusammenhängende Erklärung als Fließtext, die genau diesen Fund erklärt, höchstens ein **Merke**-Satz am Ende. Keine zweite Box mit demselben Inhalt (keine Liste, kein Merkkasten). Figur `SilbenBogenAnzeige`, Definitionen nur für neue Fachwörter.
+4. `uebung`: begründen und anwenden (ein ausgedachtes Kind sagt oder schreibt etwas, das Kind entscheidet mit Grund), dazu die Generatoren. Keine reinen Etiketten-Zuordnungen.
+5. Am Ende jedes Kapitels `schreiben`: `open-task` mit abgedrucktem Text eines ausgedachten Kindes und Adressat, mehr als die Aufgaben davor (Fehler selbst finden, auch Richtiges von Falschem unterscheiden), drei bis vier Checklistenpunkte mit dem Inhalt an diesem Text, Musterlösung genau dazu. Nichts im Text vormarkieren.
+
+Die vier offenen Aufgaben: `nele-nachricht`, `aushang`, `emil-brief`, `s-brief` (mit einem „Hunt“ aus Kapitel 1). Keine recap-Seiten. `src/components/Aufgaben.test.ts` prüft, dass die richtige Option die Stelle wechselt und nicht meist die längste ist.
 
 ## Terminology
 
 Silbe (Sprechsilbe), Bogen, betonte Silbe, Kern (Vokal, Umlaut, Zwielaut), offen, geschlossen, lang, kurz, Gelenk, Konsonant, Vokal, Zwielaut, Vorsilbe, Stamm, Nachsilbe, Endung, Trennstrich, Dehnungs-h, silbentrennendes h, Doppelvokal, summt, zischt. Anrede „du“, einfache Sprache.
 
-Regeln: „offen heißt lang“ immer als „meist“; ch, sch, ng werden nie verdoppelt; la-chen, Ta-sche, Wüs-te, Mond stehen im Merkkasten, nie in Aufgaben. Sprechsilbe und Trennung sind zweierlei: das Gelenk zeigen nur die Bögen, Trennaufgaben folgen dem Regelwerk (Zu-cker, Kat-ze). Kein Ton: keine Aufgabe verlangt Hören; bei s-Lauten steht „summt“ oder „zischt“ als Zeichen an der Aufgabe.
+Regeln: „offen heißt lang“ immer als „meist“; ch, sch, ng werden nie verdoppelt; la-chen, Ta-sche, Wüs-te, Mond stehen in der Erklärung als Ausnahmen; in Aufgaben nur, um „meist“ zu begründen (`mond`). Sprechsilbe und Trennung sind zweierlei: das Gelenk zeigen nur die Bögen, Trennaufgaben folgen dem Regelwerk (Zu-cker, Kat-ze). Kein Ton: keine Aufgabe verlangt Hören; bei s-Lauten steht „summt“ oder „zischt“ als Zeichen an der Aufgabe.
 
 ## Exercise patterns
 
@@ -36,7 +44,7 @@ Alle im Modul `SilbenBogen` (Modus = Prop `modus`), Wörter aus `src/data/woerte
 - `bausteine`: Grenzen setzen und jede Art wählen.
 - `trennen`: alle erlaubten Trennstellen; `aufgabe: zeile` = ein Trennstrich im Satz am Zeilenende, jede erlaubte Stelle gilt. Bei „alle“ gibt es die Antwort „Das Wort bleibt ganz“.
 - `vokal`: betonte Silbe offen/geschlossen und Vokal lang/kurz.
-- `luecke`: Buchstaben tippen; Bei echten Wörtern nennt der Hinweis nur, was man hört (Laut; bei s „summt“/„zischt“), nie die Länge und nie die Schreibung: die Länge entscheidet das Kind. Bei ausgedachten Wörtern nennt er die Länge. Merkwörter stehen vorher als Liste in der Regel. Bei `s-stamm` und `s-ende` steht die längere Form erst hinter einem Aufklappfeld.
+- `luecke`: Buchstaben tippen; Bei echten Wörtern nennt der Hinweis nur, was man hört (Laut; bei s „summt“/„zischt“), nie die Länge und nie die Schreibung: die Länge entscheidet das Kind. Bei ausgedachten Wörtern nennt er die Länge. Merkwörter stehen vorher in der Erklärung der Regel. Bei `s-stamm` und `s-ende` steht die längere Form erst hinter einem Aufklappfeld.
 
 `reason` nennt Probe oder Regel (Vorlagen in `src/data/meldungen.yaml`), nie die Lösung.
 

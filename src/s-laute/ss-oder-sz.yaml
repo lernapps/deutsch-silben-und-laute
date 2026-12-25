@@ -5,12 +5,32 @@ competencies:
   - s-laute
 scope: "Zischendes s zwischen Vokalen: ss nach kurzem Vokal, ß nach langem Vokal oder Zwielaut."
 blocks:
+  - type: text
+    text:
+      Summt das s, ist die Sache klar. Schreibst du aber in einer Einladung „Straße“ und „Tasse“, zischt das s in beiden
+      Wörtern, und du musst dich entscheiden.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Tasse und Straße
     blocks:
       - type: text
-        text: In **Wasser** und in **Straße** zischt das s. Trotzdem schreibst du es verschieden. Probier es.
+        text: Sprich **Tasse** und **Straße**. In beiden zischt das s, geschrieben wird es verschieden.
+      - type: single-choice
+        id: tasse-strasse
+        text: Was unterscheidet die beiden Wörter vor dem s-Laut?
+        options:
+          - text: Das a in „Tasse“ ist lang, in „Straße“ ist es kurz.
+            correct: false
+            info: "Sprich beide: Es ist umgekehrt."
+          - text: Nur in „Tasse“ steht davor ein Vokal.
+            correct: false
+            info: Auch in „Straße“ steht ein a vor dem s-Laut.
+          - text: Das a in „Tasse“ ist kurz, in „Straße“ ist es lang.
+            correct: true
+            info: Und das zeigt sich in der Schreibung.
+        explanation: Die Länge des Vokals entscheidet beim zischenden s.
+      - type: text
+        text: Probier es selbst.
       - type: vue-component
         id: ss-start
         component: SilbenBogen
@@ -32,40 +52,38 @@ blocks:
               seed: 1
   - type: section
     id: regel
-    title: Zwei Fragen
+    title: Kurz ss, lang ß
     blocks:
       - type: text
         text: >-
-          Frag der Reihe nach:
+          In „Tasse“ ist das a kurz. Du verdoppelst den Konsonanten, wie bei nn und tt: Ta**ss**e, kü**ss**en. In
+          „Straße“ ist das a lang, da wird nicht verdoppelt, und du schreibst **ß**. Dasselbe gilt nach einem Zwielaut:
+          drau**ß**en, hei**ß**en.
 
 
-          1. **Summt** das s? Dann **s**.
-
-          2. Es **zischt**. Ist der Vokal davor **kurz**? Dann **ss**: Ta**ss**e, kü**ss**en.
-
-          3. Es zischt und davor steht ein **langer** Vokal oder ein **Zwielaut** (au, ei, eu)? Dann **ß**:
-          Stra**ß**e, drau**ß**en, hei**ß**en.
+          Frag deshalb der Reihe nach: Summt das s? Dann s. Zischt es? Dann hör auf den Vokal davor.
 
 
-          Das ß ist ein Zeichen für ein zischendes s nach lang oder Zwielaut. Nach kurzem Vokal steht es nie.
+          **Merke: Ein zischendes s zwischen Vokalen wird nach kurzem Vokal zu ss, nach langem Vokal oder Zwielaut zu
+          ß.**
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: single-choice
         id: strasse
-        text: "Warum schreibst du „Straße“ mit ß?"
+        text: Warum schreibst du „heißen“ mit ß?
         options:
-          - text: "Weil das s zischt und davor ein langer Vokal steht."
+          - text: Weil das s zischt und davor ein kurzer Vokal steht.
+            correct: false
+            info: Vor dem s-Laut steht „ei“, und das ist nicht kurz.
+          - text: Weil das s zischt und davor ein Zwielaut steht.
             correct: true
-            info: "Zischt und lang: ß."
-          - text: "Weil davor ein kurzer Vokal steht und das s zischt."
+            info: Nach au, ei und eu steht für das zischende s ein ß.
+          - text: Weil das s zwischen zwei Vokalen leise summt.
             correct: false
-            info: "Das a ist lang: Stra-ße."
-          - text: "Weil das s zwischen zwei Vokalen summt."
-            correct: false
-            info: "Summt es, wäre es s."
-        explanation: "Erst Klang prüfen, dann Vokallänge."
+            info: Summt es, schreibst du s.
+        explanation: Ein Zwielaut zählt wie ein langer Vokal.
       - type: vue-component
         id: ss-ueben
         component: SilbenBogen

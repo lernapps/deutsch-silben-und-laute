@@ -5,12 +5,34 @@ competencies:
   - dehnung
 scope: h zwischen Silben (Regel); Dehnungs-h vor l, m, n, r und aa, ee, oo (Merkwörter).
 blocks:
+  - type: text
+    text:
+      Die meisten langen Vokale bleiben ohne Zeichen. Trotzdem steht in „Schuh“ und „Zahl“ ein h, das man nicht hört.
+      Bei manchen Wörtern kannst du es herausfinden, bei anderen hilft nur Merken.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Schuh und Zahl
     blocks:
       - type: text
-        text: In **gehen** steht zwischen den zwei Silben ein Buchstabe, den du kaum hörst. Ergänze.
+        text:
+          "Verlängere beide Wörter und sprich sie in Silben: Aus **Schuh** wird **Schu – he**, aus **Zahl** wird **Zah –
+          len**."
+      - type: single-choice
+        id: schuh-zahl
+        text: Wo steht das h nach dem Verlängern?
+        options:
+          - text: In beiden Wörtern beginnt es die zweite Silbe.
+            correct: false
+            info: In „Zah – len“ beginnt die zweite Silbe mit l.
+          - text: Bei „Schu-he“ beginnt es die zweite Silbe, bei „Zah-len“ steht es vor dem l.
+            correct: true
+            info: Nur bei „Schuhe“ steht es zwischen zwei Vokalen.
+          - text: In beiden Wörtern ist es beim Verlängern verschwunden.
+            correct: false
+            info: Das h bleibt in beiden Wörtern stehen.
+        explanation: Die beiden h sitzen an verschiedenen Stellen, und das macht den Unterschied.
+      - type: text
+        text: Ergänze den Buchstaben, den du zwischen zwei Silben kaum hörst.
       - type: vue-component
         id: h-start
         component: SilbenBogen
@@ -31,31 +53,26 @@ blocks:
               seed: 1
   - type: section
     id: regel
-    title: "Zuerst die Regel: h zwischen den Silben"
+    title: "Herausfinden oder merken"
     blocks:
       - type: text
         text: >-
-          Folgt auf einen einfachen langen Vokal gleich eine Silbe, die mit einem Vokal beginnt, schreibst du
-          dazwischen ein **h**: ge-**h**en, se-**h**en, Ru-**h**e.
+          In „Schu-he“ steht das h zwischen zwei Vokalen und trennt die Silben. So auch in ge-**h**en, se-**h**en und
+          Ru-**h**e. Dieses h findest du durch Verlängern: Schuh – Schu-he.
 
 
-          **Probe:** Sprich das Wort in zwei Silben oder verlängere es: Schuh – Schu-**h**e.
-  - type: section
-    id: merkwoerter
-    title: Dann die Merkwörter
-    blocks:
-      - type: text
-        text: >-
-          Steht das h **vor l, m, n oder r**, kannst du es nicht hören und nicht berechnen. Dieses h heißt
-          **Dehnungs-h**. Du lernst das Wort: **Zahl**, **Sohn**, **Uhr**, **fahren**. Viele Wörter mit langem Vokal
-          vor l, m, n, r haben aber **kein** h: Tal, Name, Ton, Tür.
-
-          **Diese Merkwörter übst du hier:** Kahn, Zahl, Sohn, Uhr, fahren, Stuhl, Höhle, Bühne, wählen, bohren.
-          Lies sie dir gut durch.
+          In „Zahl“ steht das h vor einem l. Hier hilft keine Probe. Vor **l, m, n und r** heißt so ein h
+          **Dehnungs-h**, und du lernst es mit dem Wort. Es steht längst nicht immer da: Tal, Name, Ton und Tür haben
+          keins. Diese Wörter mit h übst du hier: Kahn, Zahl, Sohn, Uhr, fahren, Stuhl, Höhle, Bühne, wählen, bohren.
+          Wenige Wörter verdoppeln stattdessen den Vokal, auch sie merkst du dir: Haar, Meer, Boot, Schnee, Saal, Zoo,
+          Tee, Moos.
 
 
-          Nur wenige Wörter verdoppeln den Vokal: **aa**, **ee**, **oo**: Haar, Meer, Boot, Schnee, Saal, Zoo, Tee,
-          Moos.
+          **Merke: Das h zwischen zwei Silben findest du durch Verlängern, Dehnungs-h und doppelte Vokale merkst du
+          dir.**
+      - type: definition
+        term: Dehnungs-h
+        explanation: Ein h hinter einem langen Vokal und vor l, m, n oder r, das man sich mit dem Wort merkt, wie in Zahl.
   - type: section
     id: uebung
     title: Übung
@@ -67,12 +84,12 @@ blocks:
           - text: Zahl
             correct: false
             info: Das h steht vor l. Das lernst du als Merkwort.
-          - text: Kuh
-            correct: true
-            info: "Kü-he: Verlängert hörst du zwei Silben, und zwischen den Vokalen steht h."
           - text: Boot
             correct: false
             info: Das doppelte o ist ein Merkwort.
+          - text: Kuh
+            correct: true
+            info: "Kü-he: Verlängert hörst du zwei Silben, und zwischen den Vokalen steht h."
         explanation: Verlängern hilft beim h zwischen den Silben.
       - type: vue-component
         id: h-ueben
@@ -110,11 +127,20 @@ blocks:
             correct: false
             info: "Ze-hen: Du hörst zwei Silben mit Vokalen um das h."
         explanation: "h vor l, m, n, r und doppelte Vokale sind Merkwörter."
-      - type: true-false
+      - type: single-choice
         id: vor-m
-        text: Vor m steht nach langem Vokal immer ein h.
-        answer: false
-        explanation: "Nein: „Name“ hat keins. Ein Dehnungs-h lernst du für jedes Wort."
+        text: "Lea schreibt „Nahme“ und sagt: „Vor m steht nach langem Vokal immer ein h.“ Was stimmt?"
+        options:
+          - text: Lea hat recht, das gilt für alle Wörter mit m.
+            correct: false
+            info: „Name“ und „Blume“ haben kein h.
+          - text: "Man muss verlängern, dann hört man das h: Na-hme."
+            correct: false
+            info: Vor m bringt Verlängern kein h zum Klingen.
+          - text: Eine solche Regel gibt es nicht, es heißt „Name“.
+            correct: true
+            info: Ein Dehnungs-h lernst du für jedes Wort einzeln.
+        explanation: Vor l, m, n, r steht nur manchmal ein h.
       - type: vue-component
         id: h-gemischt
         component: SilbenBogen
@@ -143,22 +169,30 @@ blocks:
               seed: 1
   - type: section
     id: schreiben
-    title: Deine Wörterliste
+    title: Emils Brief
     blocks:
       - type: open-task
-        id: vokal-liste
-        task:
-          "Sammle fünf Wörter: zwei mit doppeltem Konsonanten, ck oder tz, eins mit ie, eins mit h zwischen den Silben
-          und ein Merkwort. Schreib zu jedem dazu: Vokal lang oder kurz."
+        id: emil-brief
+        task: >-
+          Emil (ausgedacht) zeigt dir seinen Brief, bevor er ihn abschickt:
+
+
+          „Liebe Oma, wir haben jetzt eine Kaze. Am liebsten schläft sie in meinem Bet. Gestern hat sie eine Bine
+          gejagt. Wann komst du sie besuchen? Dein Emil“
+
+
+          Finde alle Fehler. Schreib jedes Wort richtig und erklär Emil mit dem Vokal davor, warum es so geschrieben
+          wird.
         points:
-          - text: Vor doppeltem Konsonanten, ck und tz steht ein kurzer Vokal.
+          - text: "„Katze“: Das a ist kurz, darum tz."
+            source: /vokale/ck-und-tz/#regel
+          - text: "„Bett“: Das e ist kurz und man hört nur ein t, darum tt."
             source: /vokale/doppelt/#regel
-          - text: Das Wort mit ie hat ein langes i.
+          - text: "„Biene“: Das i ist lang, darum ie."
             source: /vokale/lang-ohne-zeichen/#regel
-          - text: Beim h-Wort hörst du verlängert zwei Silben mit Vokalen.
-            source: /vokale/h-und-doppelvokal/#regel
-          - text: Das Merkwort ist ein Wort, das du nicht aus der Regel ableiten kannst.
-            kind: form
-          - text: Alle Wörter sind richtig abgeschrieben, Nomen groß.
-            kind: form
-        solution: "So kann es aussehen: Sonne (kurz), Katze (kurz), Biene (lang), sehen (lang), Meer (lang, Merkwort)."
+          - text: "„kommst“: Das o ist kurz, und der Stamm von „kommen“ behält sein mm."
+            source: /vokale/doppelt/#regel
+        solution:
+          "„Lieber Emil, vier Wörter sind noch falsch. **Katze**: Das a ist kurz, statt zz schreibt man tz. **Bett**:
+          kurzes e und nur ein t zu hören, also tt. **Biene**: Das i ist lang, also ie. **kommst**: Das o ist kurz, und
+          in ‚kommen‘ steht auch mm.“"

@@ -5,12 +5,38 @@ competencies:
   - silbentrennung
 scope: Zusammensetzungen und Wörter mit Vorsilbe an der Naht trennen, sonst nach Sprechsilben.
 blocks:
+  - type: text
+    text: Bisher hast du nach Silben getrennt. Bei langen Wörtern aus mehreren Wörtern kann ein Strich an der falschen
+      Stelle die Leser aber in die Irre führen, etwa auf einem Schild im Gartenmarkt.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Blumento-Pferde?
     blocks:
       - type: text
-        text: „Haustür“ besteht aus „Haus“ und „Tür“. Wo trennst du? Und wo bei „Freibad“?
+        text: |-
+          Auf einem Schild (ausgedacht) wird mitten im Wort die Zeile gewechselt:
+
+          „Neu im Angebot: Blumento-
+
+          pferde“
+
+          Wer das liest, sucht Pferde. Gemeint ist Erde für Blumentöpfe.
+      - type: single-choice
+        id: blumentopf
+        text: Wo hätte der Strich besser gestanden?
+        options:
+          - text: Blumentop-ferde
+            correct: false
+            info: So wird „Topf“ immer noch zerrissen.
+          - text: Blumentopfe-rde
+            correct: false
+            info: Auch so wird „Erde“ zerrissen, und niemand liest es richtig.
+          - text: Blumentopf-erde
+            correct: true
+            info: "Beide Teile bleiben erkennbar: Blumentopf und Erde."
+        explanation: Die Teile eines zusammengesetzten Wortes sollen erkennbar bleiben.
+      - type: text
+        text: „Haustür“ besteht aus „Haus“ und „Tür“. Wo trennst du? Probier es mit den Wörtern unten.
       - type: vue-component
         id: naht-start
         component: SilbenBogen
@@ -40,16 +66,15 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Ist ein Wort aus zwei Wörtern gebaut, trennst du an der **Naht** zwischen ihnen: **Haus-tür**,
-          **Schul-hof**, **Baum-haus**.
+          „Blumentopferde“ ist aus „Blumentopf“ und „Erde“ gebaut. Wo zwei Wörter aneinanderstoßen, liegt die **Naht**,
+          und dort trennst du: Blumentopf-erde, Haus-tür, Schul-hof. So bleiben beim Lesen beide Wörter ganz. Auch
+          hinter einer Vorsilbe wie be-, ent-, er- oder auf- liegt eine Naht: ent-kom-men, ver-eisen, nicht ve-reisen.
 
 
-          Auch hinter einer **Vorsilbe** (zum Beispiel be-, ent-, er-, auf-) darfst du trennen: **ent-kom-men**,
-          **ver-eisen**. Die Naht gewinnt: Du trennst „vereisen“ nicht als „ve-reisen“.
+          Hat ein Teil selbst mehrere Silben, darfst du ihn nach den bekannten Regeln weiter trennen: Haus-meis-ter.
 
 
-          Erst wenn ein Teil selbst noch mehrere Silben hat, trennst du ihn nach den Regeln, die du kennst:
-          **Haus-meis-ter**.
+          **Merke: Erst die Naht suchen, dann die Silben.**
       - type: definition
         term: Zusammensetzung
         explanation: Eine Zusammensetzung ist ein Wort aus zwei oder mehr Wörtern, zum Beispiel Haus + Tür.
@@ -64,12 +89,12 @@ blocks:
         id: vereisen
         text: Auf einem Schild steht am Zeilenende „un-echt“. Warum steht der Strich dort?
         options:
-          - text: Weil hinter der Vorsilbe „un“ die Naht ist.
-            correct: true
-            info: "un + echt: An der Naht trennst du zuerst."
           - text: Weil c und h nie in der ersten Silbe stehen.
             correct: false
             info: In „Dach“ stehen c und h in derselben Silbe wie das a.
+          - text: Weil hinter der Vorsilbe „un“ die Naht ist.
+            correct: true
+            info: "un + echt: An der Naht trennst du zuerst."
           - text: Weil man nach jedem n trennt.
             correct: false
             info: "Das stimmt nicht: Bei „Tante“ trennst du Tan-te, und bei „Sonne“ zwischen den beiden n."
@@ -174,19 +199,37 @@ blocks:
               seed: 1
   - type: section
     id: schreiben
-    title: Ein Zettel mit Trennstrichen
+    title: Jonas’ Aushang
     blocks:
       - type: open-task
-        id: trennzettel
-        task: Schreib zwei Sätze mit mindestens vier langen Wörtern. Trenne vier davon mit Trennstrich. Mindestens eines
-          soll eine Zusammensetzung sein, eines soll **ch**, **sch** oder **ck** haben.
+        id: aushang
+        task: >-
+          Jonas (ausgedacht) hat einen Aushang für den Kuchenbasar getippt und viermal am Zeilenende getrennt. Der
+          Schrägstrich / zeigt, wo die neue Zeile beginnt:
+
+
+          1. Am Freitag gibt es Zuc-/kerkuchen.
+
+          2. Unser Stand ist auf dem Schulh-/of.
+
+          3. Bitte nichts in den O-/fen stellen, er ist kaputt.
+
+          4. Dazu gibt es eine Apfelsaftfla-/sche für jeden Tisch.
+
+
+          Prüfe alle vier Stellen. Schreib Jonas zu jeder, ob sie richtig ist. Wenn nicht: Wie geht es richtig, und
+          warum?
         points:
-          - text: Jeder Trennstrich steht zwischen zwei Sprechsilben.
-            source: /trennen/zwischen-den-boegen/#regel
-          - text: ch, sch und ck sind nicht zerrissen und kein Buchstabe steht allein.
+          - text: "1 ist falsch: ck bleibt zusammen, also Zu-ckerkuchen."
             source: /trennen/zusammen-bleiben/#regel
-          - text: Zusammensetzungen sind an der Naht getrennt.
+          - text: "2 ist falsch: Die Naht liegt zwischen „Schul“ und „hof“, also Schul-hof."
             source: /trennen/zusammengesetzt/#regel
-          - text: Deine Sätze beginnen groß und enden mit einem Satzzeichen.
-            kind: form
-        solution: "So kann es aussehen: Im Baum-haus backen wir Ku-chen. Die Schne-cke kriecht durch den Schul-hof."
+          - text: "3 ist falsch: Ein einzelner Buchstabe bleibt nicht allein, „Ofen“ bleibt ganz."
+            source: /trennen/zusammen-bleiben/#regel
+          - text: "4 ist richtig: Getrennt ist zwischen zwei Silben, und sch bleibt zusammen."
+            source: /trennen/zusammen-bleiben/#regel
+        solution:
+          "„Lieber Jonas, bei 1 gehört ck zusammen auf die neue Zeile: **Zu-ckerkuchen**. Bei 2 trennst du an der Naht
+          zwischen den beiden Wörtern: **Schul-hof**. Bei 3 darf das O nicht allein stehen, schreib **Ofen** ganz in die
+          neue Zeile. 4 ist richtig: **Apfelsaftfla-sche** ist zwischen zwei Silben getrennt, und sch bleibt
+          beisammen.“"

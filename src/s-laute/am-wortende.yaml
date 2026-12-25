@@ -5,14 +5,32 @@ competencies:
   - s-laute
 scope: s-Laut am Wortende über die Verlängerung entscheiden.
 blocks:
+  - type: text
+    text:
+      Zwischen zwei Vokalen kannst du summen und zischen unterscheiden. Am Ende eines Wortes geht das nicht mehr. Wer
+      „Hauß“ schreibt, hat deshalb aus gutem Grund gezweifelt.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Haus, Fluss, Fuß
     blocks:
       - type: text
-        text:
-          "**Haus**, **Fluss** und **Fuß** enden alle mit einem zischenden Laut. Am Ende hörst du keinen Unterschied.
-          Was hilft? Schau auf die längere Form."
+        text: "Am Ende klingen **Haus**, **Fluss** und **Fuß** gleich: Es zischt. Geschrieben werden sie dreimal verschieden."
+      - type: single-choice
+        id: haus-fluss-fuss
+        text: Wie findest du heraus, welches s gemeint ist?
+        options:
+          - text: Ich spreche das Wortende besonders deutlich.
+            correct: false
+            info: Am Ende zischt es immer, auch bei deutlichem Sprechen.
+          - text: Ich bilde eine längere Form wie „Häuser“ oder „Füße“.
+            correct: true
+            info: Dann steht der s-Laut zwischen Vokalen, und du hörst mehr.
+          - text: Ich zähle die Buchstaben, die im Wort vor dem s-Laut stehen.
+            correct: false
+            info: Die Zahl der Buchstaben sagt nichts über das s.
+        explanation: Die längere Form verrät, was am Ende versteckt ist.
+      - type: text
+        text: Probier es. Unter der Lücke kannst du eine längere Form zum Vergleich aufklappen.
       - type: vue-component
         id: ende-start
         component: SilbenBogen
@@ -33,24 +51,20 @@ blocks:
               seed: 1
   - type: section
     id: regel
-    title: Verlängern
+    title: Erst verlängern
     blocks:
       - type: text
-        text: |-
-          Bilde eine längere Form (Mehrzahl oder mit -er): **Haus – Häuser**, **Fluss – Flüsse**, **Fuß – Füße**.
+        text: >-
+          In der längeren Form rutscht der s-Laut zwischen zwei Vokale, und du kannst wieder deine zwei Fragen stellen.
+          In „Häu-ser“ summt er, also Hau**s**. In „Flüs-se“ zischt er nach kurzem ü, also Flu**ss**. In „Fü-ße“ zischt
+          er nach langem ü, also Fu**ß**. Genauso gehören hei**ß**er und hei**ß** zusammen.
 
-          Dann entscheidest du wie vorher:
 
-          - Summt es in der langen Form, schreibst du **s**: Häu**s**er → Hau**s**.
-          - Zischt es und der Vokal ist kurz: **ss**: Flü**ss**e → Flu**ss**.
-          - Zischt es nach langem Vokal oder Zwielaut: **ß**: Fü**ß**e → Fu**ß**, hei**ß**er → hei**ß**.
-      - type: note
-        title: Merkkasten
-        blocks:
-          - type: text
-            text:
-              "Ein paar kurze Wörter enden nur auf **s**: **bis**, **was**, **Bus**, **das**. Auch die Nachsilbe **-nis**
-              hat nur ein s: Zeugni**s**."
+          Ein paar Wörter merkst du dir mit nur einem s: **bis**, **was**, **das**, **Bus** und die Nachsilbe **-nis**
+          (Zeugni**s**, obwohl es „Zeugnisse“ heißt).
+
+
+          **Merke: Am Wortende erst verlängern, dann entscheiden.**
   - type: section
     id: uebung
     title: Übung
@@ -59,15 +73,15 @@ blocks:
         id: glas
         text: Warum schreibst du „Glas“ mit s?
         options:
-          - text: Weil das s in „Gläser“ summt.
-            correct: true
-            info: Die lange Form zeigt es.
           - text: Weil der Vokal kurz ist.
             correct: false
             info: Das a ist lang.
           - text: Weil man am Ende immer s schreibt.
             correct: false
             info: „Fuß“ endet nicht auf s.
+          - text: Weil das s in „Gläser“ summt.
+            correct: true
+            info: Die lange Form zeigt es.
         explanation: Verlängern, dann hinhören.
       - type: vue-component
         id: ende-ueben
@@ -104,11 +118,20 @@ blocks:
             correct: true
             info: "Strauß: In „Sträuße“ zischt es nach dem Zwielaut."
         explanation: Die lange Form zeigt den Klang und die Vokallänge.
-      - type: true-false
+      - type: single-choice
         id: bis
-        text: Du schreibst „bis“ mit einem s.
-        answer: true
-        explanation: „bis“ ist ein Merkwort.
+        text: Tom verlängert „Bus“ zu „Busse“ und schreibt darum „Buss“. Was stimmt?
+        options:
+          - text: Tom hat recht, die längere Form entscheidet immer.
+            correct: false
+            info: Bei wenigen Wörtern steht am Ende trotzdem nur ein s.
+          - text: „Bus“ ist eine Ausnahme und hat am Ende nur ein s.
+            correct: true
+            info: Wie bei „bis“ und „was“ merkst du dir die Schreibung.
+          - text: Richtig ist „Buß“, weil am Ende oft ein ß steht.
+            correct: false
+            info: Das u in „Bus“ ist kurz, ß passt nicht.
+        explanation: Ein paar kurze Wörter muss man sich merken.
       - type: vue-component
         id: ende-gemischt
         component: SilbenBogen

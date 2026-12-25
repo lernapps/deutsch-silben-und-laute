@@ -5,18 +5,38 @@ competencies:
   - s-laute
 scope: Summendes s schreibt man mit s.
 blocks:
+  - type: text
+    text:
+      Ob ein Vokal lang oder kurz ist, hilft dir auch beim s-Laut. Vorher brauchst du aber eine zweite Frage, denn das s
+      in „Rose“ und das in „Tasse“ klingen verschieden.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Summen oder zischen
     blocks:
       - type: text
         text: >-
-          Sprich **Riese** und halte dabei die Finger an den Hals. Beim s summt es. Sprich nun **reißen**. Da zischt
-          es nur.
+          Halte die Finger an den Hals. Sprich **Rose, Nase, lesen**: Beim s summt es. Sprich **Tasse, Straße, reißen**:
+          Es zischt nur.
 
 
-          Hörst du keinen Unterschied? Das ist in manchen Gegenden so. Dann nimm das Zeichen **summt** oder
-          **zischt** neben dem Hinweis: Es sagt dir, wie das s klingt.
+          Hörst du keinen Unterschied? Das ist in manchen Gegenden so. Dann merk dir, welche Gruppe „summt“ heißt. In
+          den Aufgaben steht das Wort dabei.
+      - type: single-choice
+        id: summt-gemeinsam
+        text: Was haben „Rose, Nase, lesen“, was „Tasse, Straße, reißen“ nicht haben?
+        options:
+          - text: Einen langen Vokal vor dem s.
+            correct: false
+            info: Auch in „Straße“ und „reißen“ ist der Vokal oder Zwielaut vor dem s lang.
+          - text: Ein einzelnes s.
+            correct: true
+            info: In der anderen Gruppe steht ss oder ß.
+          - text: Sie sind alle Nomen.
+            correct: false
+            info: „lesen“ ist ein Verb.
+        explanation: Die summenden Wörter sind gleich geschrieben, mit einem s.
+      - type: text
+        text: Ergänze jetzt die Lücken.
       - type: vue-component
         id: summt-start
         component: SilbenBogen
@@ -41,11 +61,13 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Ein **summendes** s steht immer als **s**: Na-**s**e, Wie-**s**e, le-**s**en, Ei-**s**en.
+          In „Rose“, „Nase“ und „lesen“ steht für das summende s ein einzelnes **s**. Ein summendes s wird nicht
+          verdoppelt und nicht als ß geschrieben. Beim zischenden s gibt es dagegen mehrere Schreibungen, zum Beispiel
+          „Tasse“ und „Straße“. Die Länge des Vokals allein hilft dir noch nicht, denn lang ist er in „Rose“ und in
+          „Straße“. Zuerst fragst du also nach dem Klang.
 
 
-          Ein summendes s wird nie verdoppelt und nie als ß geschrieben. Ein **zischendes** s zwischen zwei Vokalen
-          schreibst du anders: ss oder ß. Das lernst du auf der nächsten Seite.
+          **Merke: Summt das s, schreibst du s.**
       - type: definition
         term: summendes s
         explanation: Ein summendes s klingt weich, man spürt die Stimme am Hals, wie in Riese.
@@ -63,13 +85,30 @@ blocks:
           - text: Tasse
             correct: false
             info: "Hier zischt es: Tasse."
-          - text: Fuß
-            correct: false
-            info: "Hier zischt es: Fuß."
           - text: Besen
             correct: true
             info: "Be-sen: Das s summt."
+          - text: Fuß
+            correct: false
+            info: "Hier zischt es: Fuß."
         explanation: Ein summendes s steht immer als s.
+      - type: multiple-choice
+        id: summend-regeln
+        text: "Ein Kind kennt ein neues Wort und weiß: Das s darin summt. Was folgt daraus?"
+        options:
+          - text: Es schreibt ein einzelnes s.
+            correct: true
+            info: Das gilt für jedes summende s.
+          - text: Es kann kein ß sein.
+            correct: true
+            info: Ein ß steht nur für ein zischendes s.
+          - text: Der Vokal davor ist sicher kurz.
+            correct: false
+            info: In „Rose“ ist er lang.
+          - text: Es schreibt ss, wenn der Vokal kurz ist.
+            correct: false
+            info: Ein summendes s wird nicht verdoppelt.
+        explanation: "Summt das s, ist die Schreibung entschieden: ein s."
       - type: vue-component
         id: summt-ueben
         component: SilbenBogen
@@ -91,31 +130,17 @@ blocks:
           rejected:
             - answer: ss
               seed: 1
-      - type: true-false
+      - type: single-choice
         id: summt-ss
-        text: Ein summendes s kann mit ß geschrieben werden.
-        answer: false
-        explanation: Nein. Summt es, schreibst du s.
-      - type: multiple-choice
-        id: klang
-        text: "In welchen Wörtern summt das s?"
+        text: "Paul schreibt „die Wieße“ und sagt: „Das i ist lang, also ß.“ Was stimmt?"
         options:
-          - text: "Rose"
+          - text: Das s in „Wiese“ summt, und dann schreibt man s.
             correct: true
-            info: "Ro-se: Das s summt."
-          - text: "Straße"
+            info: Nach dem Klang fragst du zuerst, die Länge kommt danach.
+          - text: Paul hat recht, denn nach langem Vokal steht immer ß.
             correct: false
-            info: "ß steht immer für ein zischendes s."
-          - text: "Besen"
-            correct: true
-            info: "Be-sen: Das s summt."
-          - text: "Tasse"
+            info: In „Rose“ ist der Vokal lang, und es steht s.
+          - text: Richtig wäre „Wiesse“, denn das s steht zwischen Vokalen.
             correct: false
-            info: "ss zischt."
-          - text: "Wiese"
-            correct: true
-            info: "Wie-se: Das s summt."
-          - text: "reißen"
-            correct: false
-            info: "ß zischt."
-        explanation: "ss und ß zischen immer. Ein summendes s ist ein einfaches s."
+            info: Ein summendes s wird nicht verdoppelt.
+        explanation: Erst der Klang, dann die Länge.

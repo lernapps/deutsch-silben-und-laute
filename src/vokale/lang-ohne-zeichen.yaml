@@ -5,12 +5,31 @@ competencies:
   - dehnung
 scope: Langer Vokal ohne Kennzeichnung; langes i meist ie.
 blocks:
+  - type: text
+    text: Kurze Vokale erkennt man oft am doppelten Konsonanten dahinter. Und lange? Wer „Bine“ statt „Biene“ schreibt,
+      merkt, dass es auch dort etwas zu wissen gibt.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Wer bekommt etwas dazu?
     blocks:
       - type: text
-        text: Viele lange Vokale bekommen **kein** Zeichen. Eine Ausnahme ist das lange **i**. Ergänze.
+        text: "**Hose, Regen, Tüte, Wiese, Biene**: In jedem dieser Wörter ist der betonte Vokal lang."
+      - type: single-choice
+        id: wer-bekommt
+        text: Hinter welchem langen Vokal steht hier ein Buchstabe, den man nicht spricht?
+        options:
+          - text: hinter dem o
+            correct: false
+            info: In „Hose“ folgt auf das o sofort das s.
+          - text: hinter dem ü
+            correct: false
+            info: In „Tüte“ folgt auf das ü sofort das t.
+          - text: hinter dem i
+            correct: true
+            info: In „Wiese“ und „Biene“ steht ein e, das du nicht einzeln hörst.
+        explanation: Das lange i ist hier ein Sonderfall.
+      - type: text
+        text: Viele lange Vokale bekommen kein Zeichen. Ergänze die Lücken.
       - type: vue-component
         id: lang-start
         component: SilbenBogen
@@ -31,25 +50,21 @@ blocks:
               seed: 1
   - type: section
     id: regel
-    title: Meist ohne Zeichen
+    title: Meist nichts, beim i ein e
     blocks:
       - type: text
         text: >-
-          Ist der Vokal lang, schreibst du ihn meist einfach: H**o**-se, T**ü**-te, R**e**-gen.
+          Einen langen Vokal schreibst du meist einfach: H**o**se, T**ü**te, R**e**gen. Die offene Silbe zeigt schon,
+          dass er lang ist. Beim i ist es in deutschen Wörtern anders: Das lange i schreibst du meist **ie**, wie in
+          W**ie**se und B**ie**ne. Das e sprichst du nicht, es zeigt die Länge. Das kurze i bekommt kein e (Kiste,
+          Winter).
 
 
-          Beim langen **i** ist das anders: In deutschen Wörtern schreibst du meist **ie**: W**ie**-se, B**ie**-ne,
-          sp**ie**-len.
+          Ein paar Wörter merkst du dir: **Tiger**, **Igel**, **mir**, **dir**, **wir** haben ein langes i ohne e,
+          **ihm** und **Vieh** haben ein h.
 
 
-          Den **kurzen** Vokal i schreibst du ohne e: Kiste, Winter.
-      - type: note
-        title: Merkwörter
-        blocks:
-          - type: text
-            text:
-              "Wenige Wörter haben ein langes i ohne e, zum Beispiel **Tiger**, **Igel** und **mir**, **dir**, **wir**.
-              Manche haben **ih** oder **ieh**: **ihm**, **Vieh**. Diese prägst du dir ein."
+          **Merke: Ein langer Vokal bleibt meist ohne Zeichen, ein langes i wird meist zu ie.**
   - type: section
     id: uebung
     title: Übung
@@ -58,12 +73,12 @@ blocks:
         id: i-schreiben
         text: "Welches Wort ist richtig geschrieben?"
         options:
-          - text: "Bine"
-            correct: false
-            info: "Das i ist lang und steht in einem deutschen Wort: Biene."
           - text: "Stiefel"
             correct: true
             info: "Langes i als ie."
+          - text: "Bine"
+            correct: false
+            info: "Das i ist lang und steht in einem deutschen Wort: Biene."
           - text: "Stiffel"
             correct: false
             info: "Das i ist lang, dann wird f nicht verdoppelt."
@@ -113,11 +128,20 @@ blocks:
             correct: true
             info: "Brief hat ie."
         explanation: "Meist ie, aber Merkwörter prägst du dir ein."
-      - type: true-false
+      - type: single-choice
         id: o-zeichen
-        text: Jeder lange Vokal braucht ein zweites Zeichen.
-        answer: false
-        explanation: "Die meisten haben keines: Hose, Tüte, Nase."
+        text: "Kim schreibt „Hoose“ und sagt: „Das o ist lang, das muss man doch zeigen.“ Was stimmt?"
+        options:
+          - text: Richtig wäre „Hohse“, denn jeder lange Vokal braucht dahinter ein h.
+            correct: false
+            info: Die meisten langen Vokale haben kein h.
+          - text: Richtig ist „Hose“, denn meist braucht die Länge kein Zeichen.
+            correct: true
+            info: Die offene Silbe „Ho“ zeigt die Länge schon.
+          - text: „Hoose“ ist richtig, denn lange Vokale schreibt man doppelt.
+            correct: false
+            info: Doppelt stehen Vokale nur in wenigen Wörtern.
+        explanation: Die meisten langen Vokale bleiben ohne Zeichen.
       - type: vue-component
         id: lang-gemischt
         component: SilbenBogen
