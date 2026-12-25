@@ -33,38 +33,6 @@ blocks:
             correct: false
             info: „lich“ steht auch in „freundlich“, wo niemand etwas kauft.
         explanation: Ein Teil trägt die Bedeutung. Die anderen Teile ändern sie.
-      - type: text
-        text:
-          "Probier es an einem anderen Wort: Setz die Grenzen und wähle für jeden Teil seine Art. Was die Arten bedeuten,
-          steht darunter."
-      - type: vue-component
-        id: bausteine-start
-        component: SilbenBogen
-        props:
-          modus: bausteine
-          gruppen:
-            - bau
-          woerter:
-            data: woerter
-          texte:
-            data: meldungen
-        examples:
-          accepted:
-            - answer:
-                grenzen:
-                  - 2
-                arten:
-                  - vorsilbe
-                  - stamm
-              seed: 1
-          rejected:
-            - answer:
-                grenzen:
-                  - 2
-                arten:
-                  - endung
-                  - stamm
-              seed: 1
   - type: section
     id: regel
     title: Wie so ein Wort gebaut ist
@@ -84,6 +52,9 @@ blocks:
 
 
           **Merke: Such zuerst den Stamm. Dann siehst du, was davor und dahinter steht.**
+
+          Im Bild darunter siehst du Bausteine. Die Silben trennen dieselben Wörter manchmal anders, darum geht es auf
+          der nächsten Seite.
       - type: vue-component
         id: figur-bausteine
         component: SilbenBogenAnzeige

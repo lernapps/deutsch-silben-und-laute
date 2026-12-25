@@ -31,9 +31,7 @@ blocks:
             info: Eine Vorsilbe ändert nichts am Wortende.
         explanation: Die längere Form macht den Laut hörbar.
       - type: text
-        text:
-          Verlängern verschiebt also eine Silbengrenze. Zerlege das Wort unten in Silben und merk dir die Grenzen. Liegen
-          die Bausteine an denselben Stellen?
+        text: In „Hun – de“ liegt die Silbengrenze vor dem d, obwohl der Stamm „Hund“ heißt. Zerlege das Wort unten in Silben. Überleg dabei, ob die Grenzen der Bausteine an denselben Stellen lägen.
       - type: vue-component
         id: silben-vergleich
         component: SilbenBogen

@@ -65,7 +65,7 @@ blocks:
           Schreibung: küssen – du küsst, passen – es passt, fressen – du frisst.
 
 
-          **Merke: Vor einem Konsonanten steht ein s, außer der Stamm hat ss.**
+          **Merke: Nach kurzem Vokal steht vor einem Konsonanten ein s, außer der Stamm hat ss.**
   - type: section
     id: uebung
     title: Übung
@@ -176,15 +176,15 @@ blocks:
           Jule (ausgedacht) will diesen Brief an Mira schicken:
 
 
-          „Hallo Mira, gestern war ich mit meinem Hunt am Fluß. Meine Oma lass auf der Wiese ein Buch. Du musst
+          „Hallo Mira, gestern war ich am Fluß. Meine Oma lass auf der Wiese ein Buch und aß ein Stück Kuc-/hen (dort war die Zeile zu Ende). Du musst
           unbedingt einmal mitkommen! Liebe Grüsse, Jule“
 
 
           Finde alle Fehler, schreib die Wörter richtig und erklär jeden. Schreib Jule auch, bei welchem Wort mit s-Laut
           man zweifeln könnte, obwohl es richtig ist.
         points:
-          - text: "„Hund“ mit d: In „Hunde“ hört man das d."
-            source: /silben-und-wortbausteine/silben-und-bausteine/#regel
+          - text: "„Kuc-/hen“ ist falsch getrennt: ch bleibt zusammen, also Ku-/chen."
+            source: /trennen/zusammen-bleiben/#regel
           - text: „Fluss“ mit ss (Flüsse, kurzes ü). „musst“ ist schon richtig, denn „müssen“ hat ss im Stamm.
             source: /s-laute/s-vor-konsonant/#regel
           - text: "„las“ mit einem s: Es kommt von „lesen“, und dort summt das s."
@@ -192,6 +192,6 @@ blocks:
           - text: "„Grüße“ mit ß: Das ü ist lang, und das s zischt."
             source: /s-laute/ss-oder-sz/#regel
         solution:
-          "„Liebe Jule, es heißt **Hund**, denn in ‚Hunde‘ hörst du das d. **Fluss** hat ss: Das ü ist kurz, wie in
+          "„Liebe Jule, bei **Kuchen** bleibt ch zusammen, du trennst Ku-chen. **Fluss** hat ss: Das ü ist kurz, wie in
           ‚Flüsse‘. Deine Oma **las**, von ‚lesen‘ mit summendem s. Und es heißt **Grüße** mit ß, weil du das ü lang
           sprichst. Bei **musst** könnte man zweifeln, aber es ist richtig: Es kommt von ‚müssen‘.“"

@@ -13,9 +13,7 @@ blocks:
     title: Kuc-hen?
     blocks:
       - type: text
-        text:
-          "In „Kuchen“ stehen zwischen u und e zwei Konsonanten, c und h. Nach der Regel der letzten Seite käme heraus:
-          **Kuc-hen**. So trennt aber niemand."
+        text: "Bei den Bögen hast du schon gesehen: Es heißt Ku-chen. Dabei stehen zwischen u und e zwei Konsonanten, c und h. Nach der Regel der letzten Seite käme also **Kuc-hen** heraus."
       - type: single-choice
         id: kuchen
         text: Warum trennt man nicht zwischen c und h?
@@ -59,10 +57,8 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Die Regel zählt eigentlich Laute, nicht Buchstaben. **ch**, **sch** und **ck** stehen zusammen für einen Laut.
-          Darum bleiben sie beieinander und kommen gemeinsam auf die neue Zeile: Ku-chen, wa-schen, Zu-cker. Beim
-          Sprechen von „Zucker“ hörst du das k auch in der ersten Silbe, beim Trennen wandert ck trotzdem ganz nach
-          unten.
+          **ch**, **sch** und **ck** stehen jeweils zusammen für einen Laut. Darum bleiben sie beieinander und kommen gemeinsam auf die neue Zeile: Ku-chen, wa-schen, Zu-cker. Beim
+          Sprechen von „Zucker“ hörst du das k auch in der ersten Silbe, beim Trennen wandert ck trotzdem ganz nach unten. Bei **tz** und **ng** ist das nicht so, sie werden getrennt: Kat-ze, sin-gen.
 
 
           Eine zweite Grenze hat mit dem Lesen zu tun: Ein einzelner Buchstabe sähe auf einer Zeile verloren aus und
