@@ -6,8 +6,9 @@ competencies:
 scope: Langer Vokal ohne Kennzeichnung; langes i meist ie.
 blocks:
   - type: text
-    text: Kurze Vokale erkennt man oft am doppelten Konsonanten dahinter. Und lange? Wer „Bine“ statt „Biene“ schreibt,
-      merkt, dass es auch dort etwas zu wissen gibt.
+    text:
+      "Auf deinem Wunschzettel steht vielleicht ein Spiel mit Bienen. Schreibst du „Binen“, fehlt etwas: Auch bei langen
+      Vokalen gibt es etwas zu wissen, nicht nur bei den kurzen."
   - type: section
     id: einstieg
     title: Wer bekommt etwas dazu?
@@ -115,18 +116,18 @@ blocks:
         id: ie-nicht
         text: "In welche Lücke gehört ie?"
         options:
-          - text: "T▯ger"
+          - text: T▯ger
             correct: false
-            info: "Tiger ist ein Merkwort mit i."
-          - text: "Z▯ge"
+            info: Tiger ist ein Merkwort mit i.
+          - text: Zw▯bel
             correct: true
-            info: "Ziege hat ie."
-          - text: "w▯r"
-            correct: false
-            info: "„wir“ ist ein Merkwort mit i."
-          - text: "Br▯f"
+            info: Zwiebel hat ie.
+          - text: Sp▯gel
             correct: true
-            info: "Brief hat ie."
+            info: Spiegel hat ie.
+          - text: Br▯f
+            correct: true
+            info: Brief hat ie.
         explanation: "Meist ie, aber Merkwörter prägst du dir ein."
       - type: single-choice
         id: o-zeichen

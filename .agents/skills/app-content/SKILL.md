@@ -23,12 +23,12 @@ Deutsch als Muttersprache, Richtstufe 5-6 der Lernlandkarte Deutsch (https://ler
 Jede Seite, in dieser Reihenfolge (Nachtrag 7 der Regeln in #488):
 
 1. Erster Block `text`, vor den Abschnitten: Anschluss an die vorige Seite und in einem Satz, wozu, an einer Lage aus dem Leben (nie „Hier lernst du …“).
-2. `einstieg`: ein Fund oder Rätsel, an dem das Kind selbst etwas bemerkt, mit einer `single-choice`-Frage dazu; danach die erste `SilbenBogen`-Aufgabe.
+2. `einstieg`: ein Fund oder Rätsel, an dem das Kind selbst etwas bemerkt, mit einer `single-choice`-Frage dazu; danach, wo es passt, die erste `SilbenBogen`-Aufgabe.
 3. `regel`: eine zusammenhängende Erklärung als Fließtext, die genau diesen Fund erklärt, höchstens ein **Merke**-Satz am Ende. Keine zweite Box mit demselben Inhalt (keine Liste, kein Merkkasten). Figur `SilbenBogenAnzeige`, Definitionen nur für neue Fachwörter.
 4. `uebung`: begründen und anwenden (ein ausgedachtes Kind sagt oder schreibt etwas, das Kind entscheidet mit Grund), dazu die Generatoren. Keine reinen Etiketten-Zuordnungen.
-5. Am Ende jedes Kapitels `schreiben`: `open-task` mit abgedrucktem Text eines ausgedachten Kindes und Adressat, mehr als die Aufgaben davor (Fehler selbst finden, auch Richtiges von Falschem unterscheiden), drei bis vier Checklistenpunkte mit dem Inhalt an diesem Text, Musterlösung genau dazu. Nichts im Text vormarkieren.
+5. Am Ende jedes Kapitels `schreiben`: `open-task` mit abgedrucktem Text eines ausgedachten Kindes und Adressat, mehr als die Aufgaben davor (Fehler selbst finden, auch Richtiges von Falschem unterscheiden), drei bis vier Checklistenpunkte mit dem Inhalt an diesem Text, Musterlösung genau dazu. Die Fehlerwörter sind neue Wörter, nicht die Beispiele der Erklärungen, dazu ein richtiges Zweifelswort. Nichts im Text vormarkieren.
 
-Die vier offenen Aufgaben: `nele-nachricht`, `aushang`, `emil-brief`, `s-brief` (mit einem „Hunt“ aus Kapitel 1). Keine recap-Seiten. `src/components/Aufgaben.test.ts` prüft, dass die richtige Option die Stelle wechselt und nicht meist die längste ist.
+Die vier offenen Aufgaben: `nele-nachricht`, `aushang`, `emil-brief`, `s-brief` (mit einer Trennung aus Kapitel 2, damit die App mit früherem Stoff endet). Keine recap-Seiten. `src/components/Aufgaben.test.ts` prüft, dass die richtige Option die Stelle wechselt und nicht meist die längste ist.
 
 ## Terminology
 

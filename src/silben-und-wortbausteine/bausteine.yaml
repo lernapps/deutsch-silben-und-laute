@@ -51,10 +51,11 @@ blocks:
           mehrere.
 
 
-          **Merke: Such zuerst den Stamm. Dann siehst du, was davor und dahinter steht.**
-
           Im Bild darunter siehst du Bausteine. Die Silben trennen dieselben Wörter manchmal anders, darum geht es auf
           der nächsten Seite.
+
+
+          **Merke: Such zuerst den Stamm. Dann siehst du, was davor und dahinter steht.**
       - type: vue-component
         id: figur-bausteine
         component: SilbenBogenAnzeige
@@ -76,10 +77,10 @@ blocks:
         explanation: Eine Vorsilbe ist ein Baustein vor dem Stamm, zum Beispiel ver- oder un-.
       - type: definition
         term: Nachsilbe
-        explanation: Eine Nachsilbe ist ein Baustein hinter dem Stamm, zum Beispiel -ung oder -lich.
+        explanation: Eine Nachsilbe ist ein Baustein hinter dem Stamm, der ein neues Wort bildet, zum Beispiel -ung oder -lich.
       - type: definition
         term: Endung
-        explanation: Eine Endung ist der letzte Baustein. Sie ändert sich im Satz, zum Beispiel -t oder -en.
+        explanation: Eine Endung ist ein Baustein ganz am Ende, der dasselbe Wort in den Satz einpasst, zum Beispiel -t oder -en.
   - type: section
     id: uebung
     title: Übung
@@ -102,16 +103,30 @@ blocks:
         id: vorsilbe
         text: In welchem Wort ist der erste Teil eine Vorsilbe?
         options:
-          - text: Vogel
+          - text: Berg
             correct: false
-            info: „Vo“ ist nur eine Silbe, kein Baustein. „Vogel“ hat keine Vorsilbe.
-          - text: Feder
+            info: „Ber“ ist kein Baustein, „Berg“ ist ein Stamm.
+          - text: Besen
             correct: false
-            info: „Fe“ ist eine Silbe, aber kein Baustein mit eigener Aufgabe.
-          - text: Verkehr
+            info: „Be“ ist hier nur eine Silbe, kein Baustein.
+          - text: Besuch
             correct: true
-            info: „Ver“ ist die Vorsilbe, „kehr“ der Stamm (wie in „umkehren“).
+            info: „Be“ ist die Vorsilbe, „such“ der Stamm wie in „suchen“.
         explanation: Ein Baustein hat eine eigene Aufgabe. Eine Silbe ist nur ein Sprechteil.
+      - type: single-choice
+        id: unbezahlbar
+        text: Du liest, ein altes Bild sei „unbezahlbar“. Was sagen dir die Bausteine?
+        options:
+          - text: Man kann es mit keinem Geld bezahlen.
+            correct: true
+            info: "„un“ verneint, „zahl“ ist der Stamm, „bar“ heißt: man kann es."
+          - text: Es wurde noch nicht bezahlt.
+            correct: false
+            info: Dann hieße es „unbezahlt“. „bar“ sagt, was man kann.
+          - text: Man darf es nur in bar bezahlen.
+            correct: false
+            info: "„bar“ ist hier eine Nachsilbe und meint: man kann es."
+        explanation: Stamm, Vorsilbe und Nachsilbe geben zusammen den Sinn.
       - type: vue-component
         id: bausteine-ueben
         component: SilbenBogen

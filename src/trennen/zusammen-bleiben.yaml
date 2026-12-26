@@ -13,17 +13,19 @@ blocks:
     title: Kuc-hen?
     blocks:
       - type: text
-        text: "Bei den Bögen hast du schon gesehen: Es heißt Ku-chen. Dabei stehen zwischen u und e zwei Konsonanten, c und h. Nach der Regel der letzten Seite käme also **Kuc-hen** heraus."
+        text:
+          "Bei den Bögen hast du schon gesehen: Es heißt Ku-chen. Dabei stehen zwischen u und e zwei Konsonanten, c und h.
+          Nach der Regel der letzten Seite käme also **Kuc-hen** heraus."
       - type: single-choice
         id: kuchen
         text: Warum trennt man nicht zwischen c und h?
         options:
           - text: Das u in „Kuchen“ wird lang gesprochen.
             correct: false
-            info: "Die Länge entscheidet nicht: „Wüs-te“ hat ein langes ü und wird trotzdem getrennt."
+            info: "Auch in „la-chen“ mit kurzem a bleibt ch zusammen."
           - text: c und h stehen zusammen für einen einzigen Laut.
             correct: true
-            info: Was man als einen Laut spricht, zerreißt man nicht.
+            info: ch ist eine feste Buchstabengruppe.
           - text: „Kuchen“ ist ein Nomen, Nomen trennt man anders.
             correct: false
             info: Die Wortart spielt beim Trennen keine Rolle.
@@ -57,8 +59,10 @@ blocks:
     blocks:
       - type: text
         text: >-
-          **ch**, **sch** und **ck** stehen jeweils zusammen für einen Laut. Darum bleiben sie beieinander und kommen gemeinsam auf die neue Zeile: Ku-chen, wa-schen, Zu-cker. Beim
-          Sprechen von „Zucker“ hörst du das k auch in der ersten Silbe, beim Trennen wandert ck trotzdem ganz nach unten. Bei **tz** und **ng** ist das nicht so, sie werden getrennt: Kat-ze, sin-gen.
+          **ch** und **sch** sind feste Buchstabengruppen für einen Laut, der keinen eigenen Buchstaben hat. Sie bleiben
+          zusammen, **ck** auch, und kommen gemeinsam auf die neue Zeile: Ku-chen, wa-schen, Zu-cker. Doppelte
+          Konsonanten, **tz** und **ng** trennst du dagegen wie gewohnt, auch wenn du nur einen Laut hörst: Son-ne,
+          Kat-ze, sin-gen.
 
 
           Eine zweite Grenze hat mit dem Lesen zu tun: Ein einzelner Buchstabe sähe auf einer Zeile verloren aus und

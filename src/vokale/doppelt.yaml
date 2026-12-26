@@ -7,8 +7,8 @@ scope: Doppelkonsonant nach kurzem betontem Vokal, wenn nur ein Konsonant folgt.
 blocks:
   - type: text
     text:
-      "Du kannst jetzt hören, ob ein Vokal kurz ist. Das hat Folgen beim Schreiben: Ohne sie wird in deiner Nachricht
-      aus „Ich komme“ ein „Ich kome“."
+      "Du kannst jetzt hören, ob ein Vokal kurz ist. Das brauchst du, wenn du „Ich komme später“ tippst: Mit nur einem m
+      stünde da ein falsches Wort."
   - type: section
     id: einstieg
     title: Zwei Gruppen
@@ -32,7 +32,7 @@ blocks:
             info: lk, nt, mp. In Gruppe 1 ist nur ein Konsonant zu hören.
         explanation: Entscheidend ist, wie viele verschiedene Konsonanten auf den kurzen Vokal folgen.
       - type: text
-        text: Wie viele n schreibst du also in „Sonne“? Ergänze die Lücke.
+        text: Ergänze jetzt die Lücke im Wort unten.
       - type: vue-component
         id: doppelt-start
         component: SilbenBogen
@@ -59,7 +59,8 @@ blocks:
         text: >-
           Nach einem kurzen Vokal stehen in der Schreibung meist zwei Konsonanten. In „Wolke“ sind sie schon da, l und
           k. In „Sonne“ hörst du nur ein n, darum schreibst du es doppelt: So**nn**e, We**tt**er, ko**mm**en. Beim
-          Sprechen gehört dieses n zu beiden Silben, beim Trennen steht eines oben und eines unten. Die doppelten Buchstaben bleiben im Stamm auch dann, wenn noch etwas folgt: kommen, du kommst.
+          Sprechen gehört dieses n zu beiden Silben, beim Trennen steht eines oben und eines unten. Die doppelten
+          Buchstaben bleiben im Stamm auch dann, wenn noch etwas folgt: kommen, du kommst.
 
 
           Nach einem langen Vokal wie in „Rose“ bleibt der Konsonant einfach. **ch**, **sch** und **ng** verdoppelst du
@@ -85,6 +86,20 @@ blocks:
             correct: false
             info: "„Held“ hat nach e ein l und dann ein d."
         explanation: "Kurzer Vokal und ein Konsonant danach."
+      - type: single-choice
+        id: rennst
+        text: Warum schreibst du „du rennst“ mit nn, obwohl nach dem e mehrere Konsonanten stehen?
+        options:
+          - text: Weil vor einem st jeder Konsonant doppelt steht.
+            correct: false
+            info: „du lernst“ hat nur ein n.
+          - text: Weil der Stamm von „rennen“ schon nn hat.
+            correct: true
+            info: Der Stamm behält seine Schreibung.
+          - text: Weil das e in diesem Wort lang gesprochen wird.
+            correct: false
+            info: Das e ist kurz.
+        explanation: Frag nach dem längeren, verwandten Wort.
       - type: vue-component
         id: doppelt-ueben
         component: SilbenBogen
@@ -120,9 +135,9 @@ blocks:
           - text: "Wo▯ke"
             correct: true
             info: "Wolke: Nach o stehen l und k, also wird nicht verdoppelt."
-          - text: "Ha▯er"
+          - text: "Hi▯el"
             correct: false
-            info: "Hammer: kurzes a, ein m zu hören."
+            info: "Himmel: kurzes i, ein m zu hören."
           - text: "Ho▯e"
             correct: true
             info: "Hose: Das o ist lang."

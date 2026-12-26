@@ -208,26 +208,27 @@ blocks:
           Schrägstrich / zeigt, wo die neue Zeile beginnt:
 
 
-          1. Am Freitag gibt es Zuc-/kerkuchen.
+          1. Alles kommt frisch aus der Bäc-/kerei.
 
-          2. Unser Stand ist auf dem Schulh-/of.
+          2. Am Nachmittag ist Fußb-/all.
 
-          3. Bitte nichts in den O-/fen stellen, er ist kaputt.
+          3. Bitte füttert nicht den E-/sel im Schulgarten.
 
-          4. Dazu gibt es eine Apfelsaftfla-/sche für jeden Tisch.
+          4. Die Kasse steht neben dem Blumen-/strauß.
 
 
-          Prüfe alle vier Stellen. Schreib Jonas zu jeder, ob man so trennen darf. Wenn nicht: Wie geht es richtig, und warum?
+          Prüfe alle vier Stellen. Schreib Jonas zu jeder, ob man so trennen darf. Wenn nicht: Wie geht es richtig, und
+          warum?
         points:
-          - text: "1 ist falsch, weil ck zusammenbleibt. Richtig ist Zucker-kuchen (an der Naht) oder Zu-ckerkuchen."
+          - text: "1 ist falsch: ck bleibt zusammen, richtig ist Bä-ckerei."
             source: /trennen/zusammen-bleiben/#regel
-          - text: "2 ist falsch: Die Naht liegt zwischen „Schul“ und „hof“, also Schul-hof."
+          - text: "2 ist falsch: Die Naht liegt zwischen „Fuß“ und „ball“, also Fuß-ball."
             source: /trennen/zusammengesetzt/#regel
-          - text: "3 ist falsch: Ein einzelner Buchstabe bleibt nicht allein, „Ofen“ bleibt ganz."
+          - text: "3 ist falsch: Ein einzelner Buchstabe bleibt nicht allein, „Esel“ bleibt ganz."
             source: /trennen/zusammen-bleiben/#regel
-          - text: "4 ist erlaubt: Getrennt ist zwischen zwei Silben, und sch bleibt zusammen."
-            source: /trennen/zusammen-bleiben/#regel
+          - text: "4 ist erlaubt: Getrennt ist an der Naht zwischen „Blumen“ und „strauß“."
+            source: /trennen/zusammengesetzt/#regel
         solution:
-          "„Lieber Jonas, bei 1 darfst du ck nicht zerreißen. Am besten trennst du an der Naht: **Zucker-kuchen** (auch Zu-ckerkuchen geht). Bei 2 trennst du an der Naht
-          zwischen den beiden Wörtern: **Schul-hof**. Bei 3 darf das O nicht allein stehen, schreib **Ofen** ganz in die
-          neue Zeile. 4 ist erlaubt: **Apfelsaftfla-sche** ist zwischen zwei Silben getrennt, und sch bleibt beisammen. Noch leichter liest sich Apfelsaft-flasche.“"
+          "„Lieber Jonas, bei 1 darfst du ck nicht zerreißen: **Bä-ckerei**. Bei 2 trennst du an der Naht: **Fuß-ball**.
+          Bei 3 darf das E nicht allein stehen, **Esel** bleibt ganz. 4 ist erlaubt: **Blumen-strauß** ist an der Naht
+          getrennt.“"

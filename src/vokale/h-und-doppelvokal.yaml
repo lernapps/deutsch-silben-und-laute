@@ -7,8 +7,8 @@ scope: h zwischen Silben (Regel); Dehnungs-h vor l, m, n, r und aa, ee, oo (Merk
 blocks:
   - type: text
     text:
-      Die meisten langen Vokale bleiben ohne Zeichen. Trotzdem steht in „Schuh“ und „Zahl“ ein h, das man nicht hört.
-      Bei manchen Wörtern kannst du es herausfinden, bei anderen hilft nur Merken.
+      Auf deinem Einkaufszettel stehen „Schuhe“ und „Mehl“, und in beiden steht ein h, das man kaum hört. Bei manchen
+      Wörtern kannst du es herausfinden, bei anderen hilft nur Merken.
   - type: section
     id: einstieg
     title: Schuh und Zahl
@@ -21,13 +21,13 @@ blocks:
         id: schuh-zahl
         text: Wo steht das h nach dem Verlängern?
         options:
-          - text: In beiden Wörtern beginnt es die zweite Silbe.
+          - text: Bei „Schu-he“ und bei „Zah-len“ beginnt es jeweils die zweite Silbe.
             correct: false
             info: In „Zah – len“ beginnt die zweite Silbe mit l.
           - text: Bei „Schu-he“ beginnt es die zweite Silbe, bei „Zah-len“ steht es vor dem l.
             correct: true
             info: Nur bei „Schuhe“ steht es zwischen zwei Vokalen.
-          - text: In beiden Wörtern ist es beim Verlängern verschwunden.
+          - text: Bei „Schu-he“ und bei „Zah-len“ ist es beim Verlängern verschwunden.
             correct: false
             info: Das h bleibt in beiden Wörtern stehen.
         explanation: Die beiden h sitzen an verschiedenen Stellen, und das macht den Unterschied.
@@ -177,22 +177,22 @@ blocks:
           Emil (ausgedacht) zeigt dir seinen Brief, bevor er ihn abschickt:
 
 
-          „Liebe Oma, wir haben jetzt eine Kaze. Am liebsten schläft sie in meinem Bet. Gestern hat sie eine Bine
-          gejagt. Wann komst du sie besuchen? Dein Emil“
+          „Liebe Oma, ich habe eine neue Müze und neue Schue. Im Spigel sehe ich toll aus. Mein Hund rent mir nach, und
+          die Katze schläft. Dein Emil“
 
 
-          Finde alle Fehler. Schreib jedes Wort richtig und erklär Emil mit dem Vokal davor, warum es so geschrieben
-          wird.
+          Finde alle Fehler, schreib die Wörter richtig und erklär Emil mit dem Vokal davor, warum man sie so schreibt.
+          Er ist auch bei „schläft“ unsicher.
         points:
-          - text: "„Katze“: Das a ist kurz, darum tz."
+          - text: "„Mütze“ mit tz und „rennt“ mit nn: Der Vokal davor ist kurz."
             source: /vokale/ck-und-tz/#regel
-          - text: "„Bett“: Das e ist kurz und man hört nur ein t, darum tt."
-            source: /vokale/doppelt/#regel
-          - text: "„Biene“: Das i ist lang, darum ie."
+          - text: "„Spiegel“ mit ie: Das i ist lang."
             source: /vokale/lang-ohne-zeichen/#regel
-          - text: "„kommst“: Das o ist kurz, und der Stamm von „kommen“ behält sein mm."
-            source: /vokale/doppelt/#regel
+          - text: "„Schuhe“ mit h: Das h steht zwischen den Silben Schu-he."
+            source: /vokale/h-und-doppelvokal/#regel
+          - text: "„schläft“ ist richtig: Das ä ist lang und braucht kein Zeichen."
+            source: /vokale/lang-ohne-zeichen/#regel
         solution:
-          "„Lieber Emil, vier Wörter sind noch falsch. **Katze**: Das a ist kurz, statt zz schreibt man tz. **Bett**:
-          kurzes e und nur ein t zu hören, also tt. **Biene**: Das i ist lang, also ie. **kommst**: Das o ist kurz, und
-          in ‚kommen‘ steht auch mm.“"
+          "„Lieber Emil, **Mütze** hat tz und **rennt** nn, weil ü und e kurz sind. **Spiegel** schreibt man mit ie, das
+          i ist lang. **Schuhe** hat ein h: Sprich Schu-he. **schläft** ist schon richtig, ein langes ä braucht kein
+          Zeichen.“"
