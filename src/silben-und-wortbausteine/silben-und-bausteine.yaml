@@ -5,14 +5,35 @@ competencies:
   - silben-und-wortbausteine
 scope: Silben (sprechen) und Bausteine (schreiben) sind verschieden. ver- immer mit v, der Stamm behält seine Schreibung.
 blocks:
+  - type: text
+    text: "Jetzt kennst du zwei Zerlegungen: Silben zum Sprechen und Bausteine mit Bedeutung. Die zweite hilft dir beim
+      Schreiben, wenn du einen Buchstaben nicht hören kannst, schon in einer kurzen Nachricht über deinen Hund."
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Sam hat genau hingehört
     blocks:
       - type: text
         text:
-          Zerlege das Wort in **Silben** und merk dir, wo die Grenzen liegen. Darunter erfährst du, ob die Bausteine an
-          denselben Stellen getrennt sind.
+          "Sam schreibt einer Freundin (ausgedacht): „Mein **Hunt** bellt.“ Sam sagt: „Ich habe genau hingehört. Am Ende ist
+          ein t.“ Gehört hat Sam richtig, geschrieben ist es trotzdem falsch."
+      - type: single-choice
+        id: sam-hunt
+        text: Was kann Sam tun, um den richtigen Buchstaben zu hören?
+        options:
+          - text: Das Wort sehr laut und sehr langsam sprechen.
+            correct: false
+            info: Am Wortende klingt d auch dann wie t.
+          - text: Das Wort verlängern und „Hunde“ sagen.
+            correct: true
+            info: In „Hun – de“ beginnt der Laut eine neue Silbe, und du hörst d.
+          - text: Eine Vorsilbe davorsetzen und das neue Wort sprechen.
+            correct: false
+            info: Eine Vorsilbe ändert nichts am Wortende.
+        explanation: Die längere Form macht den Laut hörbar.
+      - type: text
+        text:
+          In „Hun – de“ liegt die Silbengrenze vor dem d, obwohl der Stamm „Hund“ heißt. Zerlege das Wort unten in Silben.
+          Überleg dabei, ob die Grenzen der Bausteine an denselben Stellen lägen.
       - type: vue-component
         id: silben-vergleich
         component: SilbenBogen
@@ -44,17 +65,16 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Silben hörst du beim Sprechen. Bausteine zeigen dir, wie ein Wort gebaut ist. Oft liegen die Grenzen an
-          verschiedenen Stellen: Silben **Kin – der**, Bausteine **Kind – er**.
+          Am Ende von „Hund“ klingt das d wie t. In „Hunde“ beginnt es eine neue Silbe, Hun – de, und du hörst es. Der
+          **Stamm** „Hund“ schreibt sich in allen verwandten Wörtern gleich (nur a, o, u und au können zu ä, ö, ü und äu
+          werden), deshalb gilt das d auch ohne das e. Silben und Bausteine schneiden hier verschieden: Gesprochen heißt
+          es Hun – de, gebaut ist es aus „Hund“ und „e“.
 
 
-          Bausteine helfen beim Schreiben:
+          Auch die Vorsilben **ver-** und **vor-** schreibst du immer gleich, mit **v**, obwohl du ein f hörst.
 
 
-          - **ver-** und **vor-** schreibt man immer mit **v**.
-
-          - Der **Stamm** behält seine Schreibung: Kind – Kinder – kindlich. Darum schreibst du „Kind“ mit d, auch
-          wenn du am Ende ein t hörst.
+          **Merke: Der Stamm behält seine Schreibung.**
       - type: vue-component
         id: figur-vergleich
         component: SilbenBogenAnzeige
@@ -66,15 +86,16 @@ blocks:
             - verkaufen
           bausteine: true
           silbentext: true
-        nojs: "Kinder: Silben Kin – der, Bausteine Kind (Stamm) und er (Endung). verkaufen: Silben ver – kau – fen,
-          Bausteine ver (Vorsilbe), kauf (Stamm), en (Endung)."
+        nojs:
+          "Kinder: Silben Kin – der, Bausteine Kind (Stamm) und er (Endung). verkaufen: Silben ver – kau – fen, Bausteine
+          ver (Vorsilbe), kauf (Stamm), en (Endung)."
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: single-choice
         id: kinder-grenze
-        text: Ina zerlegt „Häuser“ in die Bausteine „Häu – ser“. Was hat sie verwechselt?
+        text: Ina zerlegt „Häuser“ in die Bausteine „Häu – ser“. Was ist daran falsch?
         options:
           - text: „Häuser“ hat gar keine Bausteine.
             correct: false
@@ -103,24 +124,20 @@ blocks:
             correct: false
             info: "Beide Male un-klar."
         explanation: "Sprich die Silben und vergleiche mit den Bausteinen."
-      - type: matching
-        id: art-zuordnen
-        text: Ordne jedem Teil seine Art zu.
-        pairs:
-          - left: ver in verstehen
-            right: Vorsilbe
-          - left: Freund in Freundschaft
-            right: Stamm
-          - left: heit in Freiheit
-            right: Nachsilbe
-          - left: st in du lachst
-            right: Endung
-        explanation: Vorsilbe davor, Stamm mit der Bedeutung, Nachsilbe und Endung dahinter.
-      - type: true-false
-        id: ver-v
-        text: In „Verkehr“, „verlieren“ und „vergessen“ schreibst du den Anfang immer mit v.
-        answer: true
-        explanation: „ver“ ist eine Vorsilbe und wird immer mit v geschrieben, auch wenn es wie f klingt.
+      - type: single-choice
+        id: vogel-v
+        text: "Ben erklärt: „‚Vogel‘ schreibt man mit V, weil die Vorsilbe ‚ver-‘ immer mit v beginnt.“ Was stimmt?"
+        options:
+          - text: Alles stimmt, denn „Vogel“ beginnt mit der Vorsilbe „ver-“.
+            correct: false
+            info: In „Vogel“ steht kein „ver“.
+          - text: Nichts stimmt, denn eigentlich müsste man das Wort mit F am Anfang schreiben.
+            correct: false
+            info: „Vogel“ ist richtig geschrieben.
+          - text: Das Wort ist richtig geschrieben, aber die Begründung passt nicht.
+            correct: true
+            info: „Vogel“ hat keine Vorsilbe. Das V musst du dir merken.
+        explanation: Die Regel zu ver- und vor- gilt nur, wenn wirklich eine Vorsilbe da ist.
       - type: vue-component
         id: bausteine-gemischt
         component: SilbenBogen
@@ -159,39 +176,43 @@ blocks:
               seed: 1
       - type: single-choice
         id: kind-d
-        text: Warum schreibst du „Hund“ mit d, obwohl du am Ende ein t hörst?
+        text: Warum schreibst du „Wald“ am Ende mit d?
         options:
-          - text: "Weil der Stamm seine Schreibung behält: „Hunde“ hat ein hörbares d."
+          - text: In „Wälder“ hört man ein d, und der Stamm bleibt gleich.
             correct: true
-            info: Der Stamm „Hund“ bleibt gleich. In „Hunde“ hörst du das d.
-          - text: Weil es ein Merkwort ist, das man auswendig lernt.
+            info: Die längere Form zeigt den Buchstaben.
+          - text: Nach einem l steht am Wortende immer ein d.
             correct: false
-            info: "Du kannst es prüfen: Verlängere das Wort zu „Hunde“, dann hörst du d."
-          - text: Weil nach n immer d steht.
+            info: „alt“ und „Zelt“ enden nach l auf t.
+          - text: Alle Nomen enden auf d, wenn man beim Sprechen am Schluss ein t hört.
             correct: false
-            info: "Das stimmt nicht: „bunt“ und „Ente“ haben nach n ein t."
-        explanation: Der Stamm behält seine Schreibung. Ein verwandtes, längeres Wort macht sie hörbar.
+            info: „Zelt“ ist ein Nomen und endet auf t.
+        explanation: Ein verwandtes, längeres Wort macht die Schreibung hörbar.
   - type: section
     id: schreiben
-    title: Dein eigenes Wort
+    title: Neles Nachricht
     blocks:
       - type: open-task
-        id: eigene-woerter
-        task:
-          "Wähl einen Stamm, zum Beispiel **spiel** oder **fahr**. Schreib drei Wörter mit diesem Stamm, eines davon mit
-          Vorsilbe oder Nachsilbe. Zerlege jedes Wort zweimal: oben in Silben, unten in Bausteine."
-        points:
-          - text: In jedem Wort steckt derselbe Stamm.
-            source: /silben-und-wortbausteine/bausteine/#regel
-          - text: Jede Silbe hat genau einen Kern.
-            source: /silben-und-wortbausteine/boegen/#regel
-          - text: Bei mindestens einem Wort liegen Silben- und Bausteingrenzen verschieden.
-            source: /silben-und-wortbausteine/silben-und-bausteine/#regel
-          - text: Du hast die Wörter richtig abgeschrieben, Nomen groß.
-            kind: form
-        solution: |-
-          So kann es aussehen:
+        id: nele-nachricht
+        task: >-
+          Nele (ausgedacht) schreibt dir:
 
-          - spielen: Silben spie – len, Bausteine spiel – en
-          - Spieler: Silben Spie – ler, Bausteine Spiel – er
-          - verspielt: Silben ver – spielt, Bausteine ver – spiel – t
+
+          „In Kunst habe ich ein Bilt mit einem Berk gemalt. Es wurde sehr bunt. Danach durfte ich forlesen, und dann
+          war entlich Pause. Ich habe alles so geschrieben, wie ich es höre. Was ist daran falsch?“
+
+
+          Antworte Nele. Finde die falsch geschriebenen Wörter, schreib sie richtig und erklär, wie sie die Schreibung
+          herausfinden kann. Ein Wort mit t am Ende ist richtig: Sag ihr auch, welches und warum.
+        points:
+          - text: "„Bild“ mit d (Bilder) und „Berg“ mit g (Berge): In der längeren Form hört man den Buchstaben."
+            source: /silben-und-wortbausteine/silben-und-bausteine/#regel
+          - text: "„vorlesen“ mit v: „vor“ ist eine Vorsilbe und wird immer mit v geschrieben."
+            source: /silben-und-wortbausteine/silben-und-bausteine/#regel
+          - text: "„endlich“ mit d: Der Stamm steckt in „Ende“, dahinter steht die Nachsilbe „lich“."
+            source: /silben-und-wortbausteine/bausteine/#regel
+          - text: "„bunt“ ist richtig: In „bunte“ hört man ein t."
+            source: /silben-und-wortbausteine/silben-und-bausteine/#regel
+        solution: "„Liebe Nele, Hören allein reicht nicht. Verlängere: **Bild** wegen ‚Bilder‘, **Berg** wegen ‚Berge‘.
+          **vorlesen** hat die Vorsilbe ‚vor‘, immer mit v. In **endlich** steckt ‚Ende‘, dahinter kommt ‚lich‘.
+          **bunt** ist richtig, denn in ‚bunte‘ hörst du ein t.“"

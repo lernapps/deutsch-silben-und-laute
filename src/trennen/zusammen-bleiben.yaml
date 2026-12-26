@@ -5,12 +5,33 @@ competencies:
   - silbentrennung
 scope: ch, sch und ck nicht trennen; keinen einzelnen Buchstaben abtrennen.
 blocks:
+  - type: text
+    text: „Nur der letzte Konsonant geht mit“ klappt oft. Schreibst du aber „Kuchen“ auf dein Plakat, kommst du damit zu
+      einem seltsamen Ergebnis.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Kuc-hen?
     blocks:
       - type: text
-        text: Trenne die Wörter unten. Manche Wörter kannst du gar nicht trennen. Dann wählst du „Das Wort bleibt ganz“.
+        text:
+          "Bei den Bögen hast du schon gesehen: Es heißt Ku-chen. Dabei stehen zwischen u und e zwei Konsonanten, c und h.
+          Nach der Regel der letzten Seite käme also **Kuc-hen** heraus."
+      - type: single-choice
+        id: kuchen
+        text: Warum trennt man nicht zwischen c und h?
+        options:
+          - text: Das u in „Kuchen“ wird lang gesprochen.
+            correct: false
+            info: "Auch in „la-chen“ mit kurzem a bleibt ch zusammen."
+          - text: c und h stehen zusammen für einen einzigen Laut.
+            correct: true
+            info: ch ist eine feste Buchstabengruppe.
+          - text: „Kuchen“ ist ein Nomen, Nomen trennt man anders.
+            correct: false
+            info: Die Wortart spielt beim Trennen keine Rolle.
+        explanation: Zwei Buchstaben können zusammen ein Laut sein.
+      - type: text
+        text: Trenne die Wörter unten. Manche kannst du gar nicht trennen. Dann wählst du „Das Wort bleibt ganz“.
       - type: vue-component
         id: bleibt-start
         component: SilbenBogen
@@ -34,19 +55,21 @@ blocks:
               seed: 1
   - type: section
     id: regel
-    title: Zwei Ausnahmen
+    title: Was zusammenbleibt
     blocks:
       - type: text
         text: >-
-          **ch**, **sch** und **ck** stehen zusammen für einen Laut. Sie bleiben zusammen. Stehen sie zwischen zwei
-          Vokalen, kommen sie auf die neue Zeile: **la-chen**, **wa-schen**, **Zu-cker**.
+          **ch** und **sch** sind feste Buchstabengruppen für einen Laut, der keinen eigenen Buchstaben hat. Sie bleiben
+          zusammen, **ck** auch, und kommen gemeinsam auf die neue Zeile: Ku-chen, wa-schen, Zu-cker. Doppelte
+          Konsonanten, **tz** und **ng** trennst du dagegen wie gewohnt, auch wenn du nur einen Laut hörst: Son-ne,
+          Kat-ze, sin-gen.
 
 
-          Du trennst **keinen einzelnen Buchstaben** ab. „Ofen“ bleibt ganz, nicht „O-fen“. „Abend“ bleibt ebenfalls
-          ganz: Die Silben heißen A – bend, aber das A darf nicht allein stehen.
+          Eine zweite Grenze hat mit dem Lesen zu tun: Ein einzelner Buchstabe sähe auf einer Zeile verloren aus und
+          wird nicht abgetrennt. „Ofen“ und „Abend“ bleiben deshalb ganz, auch wenn du A – bend klatschst.
 
 
-          So, „Zu-cker“, schreibst du nur beim Trennen. Beim Sprechen hörst du das k auch in der ersten Silbe.
+          **Merke: ch, sch und ck bleiben zusammen, und kein Buchstabe bleibt allein.**
   - type: section
     id: uebung
     title: Übung
@@ -114,12 +137,12 @@ blocks:
           - text: Kü-che
             correct: false
             info: "ch bleibt zusammen: Das ist richtig."
-          - text: Büc-her
-            correct: true
-            info: Hier wird ch zerrissen. Richtig ist Bü-cher.
           - text: Fla-sche
             correct: false
             info: "sch bleibt zusammen: Das ist richtig."
+          - text: Büc-her
+            correct: true
+            info: Hier wird ch zerrissen. Richtig ist Bü-cher.
         explanation: ch, sch und ck zerreißt du nicht.
       - type: vue-component
         id: bleibt-gemischt

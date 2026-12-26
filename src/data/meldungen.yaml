@@ -24,7 +24,7 @@
 - { id: silben.zuwenig, text: "„{wort}“ hat mehr Silben. Sprich das Wort langsam und klatsche jede Silbe mit." }
 - {
     id: silben.anders,
-    text: "Die Anzahl stimmt, aber eine Grenze sitzt falsch. Prüf die Regel: Ein Konsonant zwischen zwei Kernen beginnt die nächste Silbe, von mehreren nur der letzte. Zusammengesetzte Wörter teilst du zuerst an der Naht.",
+    text: "Die Anzahl stimmt, aber eine Grenze sitzt falsch. Prüf die Regel: Ein Konsonant zwischen zwei Kernen beginnt die nächste Silbe, von mehreren nur der letzte. Wörter aus zwei Teilen teilst du zuerst zwischen den Teilen.",
   }
 - { id: bausteine.auftrag, text: "Zerleg das Wort in Bausteine. Setz die Grenzen und wähle für jeden Teil seine Art." }
 - { id: bausteine.leer, text: "Setz zuerst die Grenzen und wähle jede Art." }
@@ -34,7 +34,7 @@
   }
 - {
     id: bausteine.art,
-    text: "Die Grenzen stimmen, aber die Art von „{teil}“ nicht. Der Stamm trägt die Bedeutung, die Vorsilbe steht davor, Nachsilbe und Endung dahinter.",
+    text: "Die Grenzen stimmen, aber die Art von „{teil}“ nicht. Der Stamm trägt die Bedeutung, die Vorsilbe steht davor. Dahinter macht eine Nachsilbe ein neues Wort, eine Endung passt es nur in den Satz ein.",
   }
 - { id: bausteine.waehlen, text: "Art wählen" }
 - {
@@ -42,7 +42,7 @@
     text: "Setz alle erlaubten Trennstellen. Darf man das Wort gar nicht trennen, wähle „Das Wort bleibt ganz“.",
   }
 - { id: trennen.auftrag.zeile, text: "Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort." }
-- { id: trennen.leer, text: "Du hast noch nichts gewählt. Setz Trennstellen oder wähle „Das Wort bleibt ganz“." }
+- { id: trennen.leer, text: "Du hast noch nichts gewählt. Setz zuerst eine Trennstelle." }
 - { id: trennen.ganz, text: "Das Wort bleibt ganz" }
 - { id: trennen.einzel, text: "Ein einzelner Buchstabe bleibt nicht allein auf der Zeile." }
 - {
@@ -53,7 +53,7 @@
 - { id: trennen.fehlt, text: "Es fehlt noch eine erlaubte Stelle. Sprich „{wort}“ in Silben und prüfe jeden Bogen." }
 - {
     id: trennen.stelle,
-    text: "Zwischen „{links}“ und „{rechts}“ wird nicht getrennt. Trenne nach Sprechsilben: Stehen mehrere Konsonanten zwischen Vokalen, kommt nur der letzte auf die neue Zeile. Zusammensetzungen und Vorsilben trennst du zuerst an der Naht.",
+    text: "Zwischen „{links}“ und „{rechts}“ wird nicht getrennt. Trenne nach Sprechsilben: Stehen mehrere Konsonanten zwischen Vokalen, kommt nur der letzte auf die neue Zeile. Besteht das Wort aus zwei Teilen, trenne zuerst zwischen den Teilen.",
   }
 - { id: vokal.auftrag, text: "Schau auf den dicken Bogen: die betonte Silbe." }
 - { id: vokal.hinweis, text: "Betonte Silbe: „{silbe}“. Der betonte Vokal ist fett und farbig hinterlegt: {vokal}." }

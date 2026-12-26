@@ -5,15 +5,37 @@ competencies:
   - dehnung
 scope: Betonte Silbe offen oder geschlossen; Vokal lang oder kurz (Regel „meist“).
 blocks:
+  - type: text
+    text:
+      "Beim Trennen hast du auf Silben geachtet. Jetzt brauchst du sie zum Schreiben. Wenn du jemandem schreibst, dass
+      der Ofen offen ist, müssen die beiden Wörter verschieden aussehen. Sie klingen auch verschieden: Das o ist einmal
+      lang und einmal kurz."
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Rate oder Ratte?
     blocks:
       - type: text
-        text: >-
-          Sprich **Ofen** und **offen** laut. Das o klingt nicht gleich. Schau bei den Wörtern unten auf den dicken
-          Bogen und entscheide. „Offen“ heißt: Die Silbe endet mit dem Vokal. „Geschlossen“ heißt: Danach kommt noch
-          ein Konsonant.
+        text:
+          Sprich **Ra – te** (ein Teil eines Geldbetrags) und **Rat – te**. Hör auf das a und schau, wo die erste Silbe
+          endet.
+      - type: single-choice
+        id: rate-ratte
+        text: Was stimmt?
+        options:
+          - text: In „Rat – te“ endet die erste Silbe mit t, und das a ist lang.
+            correct: false
+            info: Das a in „Ratte“ klingt kurz.
+          - text: In „Ra – te“ endet die erste Silbe mit a, und das a ist lang.
+            correct: true
+            info: Bei „Ratte“ folgt dagegen noch ein t, und das a ist kurz.
+          - text: Das a klingt in beiden Wörtern gleich, nur die Schreibung ist anders.
+            correct: false
+            info: "Sprich beide noch einmal: Die Wörter klingen verschieden."
+        explanation: Wie die erste Silbe endet, hängt mit der Länge des Vokals zusammen.
+      - type: text
+        text:
+          "Schau bei den Wörtern unten auf den dicken Bogen. „Offen“ heißt: Die Silbe endet mit dem Vokal. „Geschlossen“
+          heißt: Danach kommt noch ein Konsonant."
       - type: vue-component
         id: laenge-start
         component: SilbenBogen
@@ -42,17 +64,18 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Die **betonte Silbe** ist die, die du lauter sprichst.
+          In „Ra – te“ endet die betonte Silbe mit dem Vokal. Sie ist **offen**, und das a ist lang. Bei „Rat – te“
+          steht nach dem a noch ein Konsonant in derselben Silbe. Sie ist **geschlossen**, und das a ist kurz, wie in
+          Kan-te oder Win-ter. Das t in „Ratte“ gehört zu beiden Silben. Darum greifen die Bögen in solchen Wörtern
+          ineinander.
 
 
-          - Endet sie mit dem Vokal, ist sie **offen**. Der Vokal ist dann **meist lang**: **Ha**-se, **O**-fen,
-          **Re**-gen.
+          Die Regel gilt meist, nicht immer: „Mond“ und „Wüs-te“ haben trotz geschlossener Silbe einen langen Vokal. Solche Wörter prägst du dir ein. Bei ch und sch ist es anders: Die Buchstaben bleiben zusammen, darum
+          sieht die erste Silbe in „la-chen“ und „Ta-sche“ offen aus, und der Vokal ist trotzdem kurz. Im Bild zeigt ein
+          Strich den langen und ein Punkt den kurzen Vokal.
 
-          - Folgt nach dem Vokal noch ein Konsonant in dieser Silbe, ist sie **geschlossen**. Der Vokal ist dann
-          **meist kurz**: **Kan**-te, **Win**-ter, **Fens**-ter.
-      - type: text
-        text: "Überlappen zwei Bögen, gehört ein Konsonant zu beiden Silben (Gelenk, wie in Sup-pe). Die erste Silbe ist
-          dann geschlossen. Im Bild zeigt ein Strich einen langen und ein Punkt einen kurzen Vokal."
+
+          **Merke: In offener Silbe ist der Vokal meist lang, in geschlossener meist kurz.**
       - type: vue-component
         id: figur-laenge
         component: SilbenBogenAnzeige
@@ -65,14 +88,6 @@ blocks:
           laenge: true
           silbentext: true
         nojs: "Hase: Ha – se, betont Ha, offen, a lang (Strich). Kante: Kan – te, betont Kan, geschlossen, a kurz (Punkt)."
-      - type: note
-        title: "Merkkasten: Die Regel heißt „meist“"
-        blocks:
-          - type: text
-            text:
-              "Manchmal ist es anders: **Mond** und **Wüs**-te haben eine geschlossene Silbe und trotzdem einen langen
-              Vokal. Bei **ch** und **sch** kann die Silbe offen aussehen, und der Vokal ist kurz: **la**-chen,
-              **Ta**-sche. Solche Wörter prägst du dir ein."
       - type: definition
         term: offene Silbe
         explanation: Eine offene Silbe endet mit einem Vokal, zum Beispiel Ha in Hase.
@@ -132,15 +147,15 @@ blocks:
         id: stift
         text: Welches Wort hat eine geschlossene betonte Silbe mit kurzem Vokal?
         options:
-          - text: Lampe
-            correct: true
-            info: "Lam-pe: Nach dem a folgt noch ein m."
           - text: Rose
             correct: false
             info: Ro-se endet in der ersten Silbe mit o.
           - text: Ufer
             correct: false
             info: U-fer ist offen.
+          - text: Lampe
+            correct: true
+            info: "Lam-pe: Nach dem a folgt noch ein m."
         explanation: Sprich die Silben einzeln.
       - type: single-choice
         id: tueten
@@ -149,18 +164,27 @@ blocks:
           - text: "Weil das Wort aus genau zwei Silben besteht."
             correct: false
             info: "„Wolke“ hat auch zwei Silben, das o ist kurz."
-          - text: "Weil ein ü in jedem Wort lang gesprochen wird."
-            correct: false
-            info: "In „Hütte“ ist das ü kurz."
           - text: "Weil die betonte Silbe „Tü“ offen ist."
             correct: true
             info: "Tü-te: Die erste Silbe endet mit dem Vokal."
+          - text: "Weil ein ü in jedem Wort lang gesprochen wird."
+            correct: false
+            info: "In „Hütte“ ist das ü kurz."
         explanation: "Es zählt, wie die betonte Silbe endet."
-      - type: true-false
+      - type: single-choice
         id: mond
-        text: Jeder betonte Vokal in einer geschlossenen Silbe ist kurz.
-        answer: false
-        explanation: "Meist, aber nicht immer: Mond und Wüste haben einen langen Vokal."
+        text: "Jan sagt: „‚Mond‘ endet auf zwei Konsonanten, also ist das o kurz.“ Was antwortest du?"
+        options:
+          - text: Die Regel gilt nur meist, und „Mond“ hat trotzdem ein langes o.
+            correct: true
+            info: "Sprich das Wort: Das o ist lang. Solche Ausnahmen merkt man sich."
+          - text: Jan hat recht, denn in geschlossenen Silben ist jeder Vokal kurz.
+            correct: false
+            info: "Sprich „Mond“ laut: Das o ist lang."
+          - text: Die Silbe in „Mond“ ist offen, weil man das d am Ende kaum hört.
+            correct: false
+            info: Nach dem o stehen n und d. Die Silbe ist geschlossen.
+        explanation: "„Meist“ heißt: Es gibt Ausnahmen, die man sich merkt."
       - type: vue-component
         id: laenge-gemischt
         component: SilbenBogen

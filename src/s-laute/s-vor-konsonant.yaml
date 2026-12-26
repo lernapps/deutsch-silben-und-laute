@@ -5,12 +5,34 @@ competencies:
   - s-laute
 scope: s vor Konsonant; ss aus dem Stamm bleibt in Verbformen.
 blocks:
+  - type: text
+    text:
+      Bisher stand der s-Laut zwischen Vokalen oder am Wortende. In „Wespe“ oder „Kiste“ folgt ihm direkt ein Konsonant.
+      Das brauchst du, sobald du von Wespen am Kuchen oder von deiner Bastelkiste schreibst.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Kiste, aber du küsst
     blocks:
       - type: text
-        text: In **Fenster** steht nach dem s noch ein t. Wie viele s schreibst du?
+        text:
+          In **Kiste** und in **du küsst** ist der Vokal kurz, und nach dem s-Laut kommt ein t. Trotzdem steht einmal ein s
+          und einmal zwei.
+      - type: single-choice
+        id: kiste-kuesst
+        text: Woran liegt das?
+        options:
+          - text: „küsst“ kommt von „küssen“, und dort hat der Stamm schon ss.
+            correct: true
+            info: Das t ist nur angehängt.
+          - text: „küsst“ ist ein Verb, und bei Verben steht vor einem t immer ein ss.
+            correct: false
+            info: „du liest“ ist ein Verb und hat nur ein s.
+          - text: Das ü wird kürzer gesprochen als das i.
+            correct: false
+            info: Beide Vokale sind kurz.
+        explanation: Verwandte Wörter zeigen, wie der Stamm geschrieben wird.
+      - type: text
+        text: Wie viele s gehören in die Lücken?
       - type: vue-component
         id: vor-start
         component: SilbenBogen
@@ -18,47 +40,52 @@ blocks:
           modus: luecke
           gruppen:
             - s-vor
+            - s-stamm
           woerter:
             data: woerter
           texte:
             data: meldungen
         examples:
           accepted:
-            - answer: s
+            - answer: ss
               seed: 1
           rejected:
-            - answer: ss
+            - answer: s
               seed: 1
   - type: section
     id: regel
-    title: Ein s genügt, außer der Stamm will zwei
+    title: Ein s genügt, außer der Stamm hat zwei
     blocks:
       - type: text
         text: >-
-          Folgt nach einem kurzen Vokal auf das s ein anderer Konsonant, schreibst du **ein s**: We**s**pe,
-          Ki**s**te, Fen**s**ter, A**s**t.
+          In „Kiste“ stehen nach dem kurzen i schon zwei verschiedene Konsonanten, s und t. Wie bei „Wolke“ muss nichts
+          verdoppelt werden: We**s**pe, Fen**s**ter, A**s**t.
 
 
-          Aber: Der **Stamm** behält seine Schreibung. Von **küssen** kommt **du küsst**, von **passen** **es
-          passt**.
+          „küsst“ ist anders gebaut. Der Stamm kommt von „küssen“, das t ist die Endung. Und der Stamm behält seine
+          Schreibung: küssen – du küsst, passen – es passt, fressen – du frisst. Auch ß bleibt: heißen – er heißt. Wird
+          der Vokal in einer Form aber lang oder kurz, ändert sich die Schreibung mit: essen – er aß, beißen – der Biss.
+
+
+          **Merke: Nach kurzem Vokal steht vor einem Konsonanten ein s, außer der Stamm hat ss.**
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: single-choice
         id: kiste
-        text: Welches Wort ist richtig?
+        text: Warum schreibt man „fast“ mit einem s, „er fasst“ aber mit zwei?
         options:
-          - text: Kisste
+          - text: Weil das a in „er fasst“ kürzer gesprochen wird.
             correct: false
-            info: "Nach i folgen s und t: Ein s genügt."
-          - text: Kiße
+            info: In beiden Wörtern ist das a kurz.
+          - text: Weil nach „er“ das Verb immer ein ss bekommt.
             correct: false
-            info: Nach kurzem Vokal steht kein ß.
-          - text: Kiste
+            info: „er liest“ hat nur ein s.
+          - text: Weil „er fasst“ von „fassen“ mit ss im Stamm kommt.
             correct: true
-            info: "Zwei verschiedene Konsonanten: keine Verdopplung."
-        explanation: "Schon zwei verschiedene Konsonanten: nicht verdoppeln."
+            info: „fast“ hat kein verwandtes Wort mit ss.
+        explanation: Der Stamm entscheidet, ob vor dem t ein oder zwei s stehen.
       - type: vue-component
         id: vor-ueben
         component: SilbenBogen
@@ -76,18 +103,18 @@ blocks:
               seed: 1
       - type: single-choice
         id: kuesst
-        text: "Warum schreibst du „du küsst“ mit ss?"
+        text: Nele schreibt „du ließt“ für das, was man mit einem Buch tut. Warum ist das falsch?
         options:
-          - text: "Weil vor einem t immer ein doppeltes s steht."
+          - text: Weil nach einem ie immer ss stehen muss.
             correct: false
-            info: "„Kiste“ hat nur ein s."
-          - text: "Weil der Stamm von „küssen“ ss hat."
+            info: „du liest“ hat auch kein ss.
+          - text: Weil der Stamm von „lesen“ ein einfaches s hat.
             correct: true
-            info: "Der Stamm behält seine Schreibung."
-          - text: "Weil das ü in diesem Wort lang ist."
+            info: "Der Stamm behält sein s: lesen, du liest."
+          - text: Weil vor einem t niemals ein ß stehen kann, auch nicht nach ie.
             correct: false
-            info: "Das ü ist kurz."
-        explanation: "Verwandte Wörter zeigen den Stamm."
+            info: „er heißt“ hat ß vor t.
+        explanation: Frag nach dem längeren, verwandten Wort.
       - type: multiple-choice
         id: richtig-s
         text: "Welche Wörter sind richtig geschrieben?"
@@ -143,23 +170,30 @@ blocks:
               seed: 1
   - type: section
     id: schreiben
-    title: Ein Brief mit vielen s
+    title: Jules Brief
     blocks:
       - type: open-task
         id: s-brief
-        task: Schreib einen kurzen Brief (vier bis sechs Sätze) an jemanden, den du erfindest. Verwende mindestens drei
-          Wörter mit s, ss oder ß und zwei Wörter mit Doppelkonsonant, ck oder tz. Trenne ein Wort am Zeilenende.
+        task: >-
+          Jule (ausgedacht) will diesen Brief an Mira schicken. Der Schrägstrich / zeigt, wo eine neue Zeile beginnt:
+
+
+          „Hallo Mira, gestern war ich am Fluß. Meine Oma lass auf der Wiese ein Buch und aß ein paar Kirs-/chen. Du
+          musst unbedingt einmal mitkommen! Liebe Grüsse, Jule“
+
+
+          Finde alle Fehler, auch beim Trennen, schreib richtig und erklär jeden. Schreib Jule außerdem, bei welchen
+          Wörtern mit s-Laut man zweifeln könnte, obwohl sie richtig sind.
         points:
-          - text: Summende s sind als s geschrieben, ss steht nach kurzem Vokal, ß nach langem Vokal oder Zwielaut.
-            source: /s-laute/ss-oder-sz/#regel
-          - text: Wörter am Ende mit s-Laut habe ich mit einer längeren Form geprüft.
+          - text: „Fluss“ mit ss (Flüsse, kurzes ü) und „las“ mit einem s (von „lesen“, dort summt das s).
             source: /s-laute/am-wortende/#regel
-          - text: Doppelkonsonant, ck und tz stehen nur nach kurzem Vokal.
-            source: /vokale/doppelt/#regel
-          - text: Die Trennung liegt zwischen zwei Sprechsilben.
-            source: /trennen/zwischen-den-boegen/#regel
-          - text: Jeder Satz beginnt groß und endet mit einem Satzzeichen.
-            kind: form
+          - text: "„Grüße“ mit ß: Das ü ist lang, und das s zischt."
+            source: /s-laute/ss-oder-sz/#regel
+          - text: "„musst“ und „aß“ sind richtig: „müssen“ hat ss im Stamm; in „aß“ ist das a lang, darum ß, obwohl „essen“ ss hat."
+            source: /s-laute/s-vor-konsonant/#regel
+          - text: "„Kirs-/chen“ ist falsch getrennt: sch bleibt zusammen, also Kir-/schen."
+            source: /trennen/zusammen-bleiben/#regel
         solution:
-          "So kann es aussehen: Liebe Frau Gurke, draußen fließt ein großer Fluss. Die Ziege frisst süße Nüsse. Der
-          Kuchen ist le-cker. Bis bald!"
+          "„Liebe Jule, **Fluss** hat ss: Das ü ist kurz, wie in ‚Flüsse‘. Deine Oma **las**, von ‚lesen‘ mit summendem
+          s. Es heißt **Grüße** mit ß, weil du das ü lang sprichst. **Kirschen** trennst du Kir-schen, denn sch bleibt
+          zusammen. Richtig sind **musst** (von ‚müssen‘) und **aß**: Das a ist lang, auch wenn ‚essen‘ ss hat.“"

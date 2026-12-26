@@ -5,14 +5,33 @@ competencies:
   - silbentrennung
 scope: Trennung zwischen Sprechsilben; bei mehreren Konsonanten kommt nur der letzte auf die neue Zeile.
 blocks:
+  - type: text
+    text:
+      Du kannst Wörter in Silben teilen. Das brauchst du, wenn du ein Plakat beschriftest und die Zeile mitten in einem
+      Wort endet. Dann setzt du einen Trennstrich, aber nicht irgendwo.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Vier Striche auf einem Plakat
     blocks:
       - type: text
-        text:
-          "Du weißt schon: Jede Silbe hat einen Bogen. Wenn die Zeile zu Ende ist, darfst du zwischen zwei Bögen einen
-          Trennstrich setzen. Probier es: Tippe den Buchstaben an, **hinter** dem du trennst."
+        text: "Auf einem Plakat für den Schulgarten (ausgedacht) wurde viermal richtig getrennt: **Na-se**, **Kin-der**,
+          **Gar-ten**, **Fens-ter**."
+      - type: single-choice
+        id: vier-striche
+        text: Was ist bei allen vier Trennungen gleich?
+        options:
+          - text: Vor dem Strich steht am Ende immer ein Vokal.
+            correct: false
+            info: „Kin“ endet mit n, „Gar“ mit r.
+          - text: Die neue Zeile beginnt mit genau einem Konsonanten.
+            correct: true
+            info: "s, d, t, t: immer genau einer."
+          - text: Vor dem Strich stehen in allen vier Fällen genau zwei Buchstaben.
+            correct: false
+            info: „Gar“ hat drei, „Fens“ hat vier.
+        explanation: Die neue Zeile beginnt hier jedes Mal mit einem Konsonanten.
+      - type: text
+        text: "Probier es: Tippe den Buchstaben an, **hinter** dem du trennst."
       - type: vue-component
         id: trennen-start
         component: SilbenBogen
@@ -35,26 +54,20 @@ blocks:
               seed: 1
   - type: section
     id: regel
-    title: Die Regel
+    title: Der letzte Konsonant geht mit
     blocks:
       - type: text
         text: >-
-          Du trennst, wie du in Silben sprichst.
+          Getrennt wird zwischen zwei Silben, also zwischen zwei Bögen. In „Na-se“ steht zwischen den Vokalen nur ein
+          Konsonant, das s. Er kommt auf die neue Zeile. In „Fens-ter“ stehen dort drei, n, s und t. Dann kommt nur der
+          letzte mit.
 
 
-          - Steht **ein** Konsonant zwischen zwei Vokalen, kommt er auf die neue Zeile: **Ho-se**, **Re-gen**.
-
-          - Stehen **mehrere** Konsonanten dazwischen, kommt nur der **letzte** auf die neue Zeile: **Wes-pe**,
-          **Kat-ze**, **Was-ser**.
+          Das gilt auch, wenn du beim Sprechen bloß einen Laut hörst: Aus „Katze“ wird Kat-ze, aus „Wasser“ Was-ser.
+          Trennen heißt nicht neu schreiben, kein Buchstabe fällt weg und keiner kommt dazu.
 
 
-          Bei „Katze“ und „Wasser“ klingt in der Silbe nur ein Konsonant. Beim Trennen stehen die beiden Buchstaben
-          trotzdem auf zwei Zeilen.
-      - type: note
-        title: Kurz gemerkt
-        blocks:
-          - type: text
-            text: "Trennen heißt nicht neu schreiben: Kein Buchstabe fällt weg und keiner kommt dazu."
+          **Merke: Nur der letzte Konsonant kommt auf die neue Zeile.**
   - type: section
     id: uebung
     title: Übung
@@ -66,12 +79,12 @@ blocks:
           - text: Ka-sten
             correct: false
             info: Nur der letzte Konsonant kommt auf die neue Zeile. Das s bleibt oben.
-          - text: Kas-ten
-            correct: true
-            info: s und t stehen zwischen den Vokalen. Nur t kommt auf die neue Zeile.
           - text: Kast-en
             correct: false
             info: Bei mehreren Konsonanten beginnt die neue Zeile mit dem letzten von ihnen.
+          - text: Kas-ten
+            correct: true
+            info: s und t stehen zwischen den Vokalen. Nur t kommt auf die neue Zeile.
         explanation: Bei mehreren Konsonanten kommt nur der letzte auf die neue Zeile.
       - type: vue-component
         id: trennen-ueben
@@ -94,11 +107,20 @@ blocks:
             - answer:
                 - 1
               seed: 1
-      - type: true-false
+      - type: single-choice
         id: doppelt
-        text: In „Sonne“ darfst du zwischen den beiden n trennen.
-        answer: true
-        explanation: "n und n stehen zwischen den Vokalen. Eines bleibt oben, eines geht auf die neue Zeile: Son-ne."
+        text: "Mia trennt „Sonne“ so: „Son-e“. Was ist passiert?"
+        options:
+          - text: Ein n ist verloren gegangen, denn eines gehört oben hin und eines unten.
+            correct: true
+            info: Richtig ist Son-ne.
+          - text: Nichts ist passiert, denn man hört in „Sonne“ auch nur ein einziges n.
+            correct: false
+            info: Beim Trennen bleiben alle Buchstaben erhalten.
+          - text: Der Strich sitzt falsch, denn beide n gehören zusammen auf die neue Zeile.
+            correct: false
+            info: Von zwei Konsonanten kommt nur der letzte auf die neue Zeile.
+        explanation: Beim Trennen fällt kein Buchstabe weg.
       - type: vue-component
         id: trennen-zeile
         component: SilbenBogen
