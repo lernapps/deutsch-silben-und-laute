@@ -48,7 +48,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ein s, das summt, schreibst du mit einem s.
 
-Ob ein Vokal lang oder kurz ist, hilft dir auch beim s-Laut. Vorher brauchst du aber eine zweite Frage, denn das s in „Rose“ und das in „Tasse“ klingen verschieden.
+Du schreibst eine Karte: „Die Rosen auf der Wiese sind riesig.“ Überall hörst du ein weiches s, in „Tasse“ aber ein scharfes. Bevor es um ss und ß geht, brauchst du diesen Unterschied.
 
 ### Summen oder zischen
 

@@ -62,7 +62,7 @@ In „Hun – de“ liegt die Silbengrenze vor dem d, obwohl der Stamm „Hund�
 
 ### Oben sprechen, unten schreiben
 
-Am Ende von „Hund“ klingt das d wie t. In „Hunde“ beginnt es eine neue Silbe, Hun – de, und du hörst es. Der **Stamm** „Hund“ schreibt sich in allen verwandten Wörtern gleich, deshalb gilt das d auch ohne das e. Silben und Bausteine schneiden hier verschieden: Gesprochen heißt es Hun – de, gebaut ist es aus „Hund“ und „e“.
+Am Ende von „Hund“ klingt das d wie t. In „Hunde“ beginnt es eine neue Silbe, Hun – de, und du hörst es. Der **Stamm** „Hund“ schreibt sich in allen verwandten Wörtern gleich (nur a, o, u und au können zu ä, ö, ü und äu werden), deshalb gilt das d auch ohne das e. Silben und Bausteine schneiden hier verschieden: Gesprochen heißt es Hun – de, gebaut ist es aus „Hund“ und „e“.
 
 Auch die Vorsilben **ver-** und **vor-** schreibst du immer gleich, mit **v**, obwohl du ein f hörst.
 
@@ -134,7 +134,7 @@ Interaktiv: Kinder: Silben Kin – der, Bausteine Kind (Stamm) und er (Endung). 
 
 ### Aufgabe kinder-grenze
 
-- Aufgabe: Ina zerlegt „Häuser“ in die Bausteine „Häu – ser“. Was hat sie verwechselt?
+- Aufgabe: Ina zerlegt „Häuser“ in die Bausteine „Häu – ser“. Was ist daran falsch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Häuser“ hat gar keine Bausteine. – Das Wort hat den Stamm „Häus“ (wie in „Haus“) und die Endung „er“.
@@ -217,13 +217,13 @@ Interaktiv: Kinder: Silben Kin – der, Bausteine Kind (Stamm) und er (Endung). 
 
 ### Aufgabe nele-nachricht
 
-- Aufgabe: Nele (ausgedacht) schreibt dir: „Am Samstag war ich mit meinem Hunt im Walt. Dort wollte mir ein Junge einen Ball ferkaufen. Er war sehr freuntlich. Ich habe alles so geschrieben, wie ich es höre. Was ist daran falsch?“ Antworte Nele. Finde die vier falsch geschriebenen Wörter, schreib sie richtig und erklär bei jedem, wie sie die Schreibung herausfinden kann.
+- Aufgabe: Nele (ausgedacht) schreibt dir: „In Kunst habe ich ein Bilt mit einem Berk gemalt. Es wurde sehr bunt. Danach durfte ich forlesen, und dann war entlich Pause. Ich habe alles so geschrieben, wie ich es höre. Was ist daran falsch?“ Antworte Nele. Finde die falsch geschriebenen Wörter, schreib sie richtig und erklär, wie sie die Schreibung herausfinden kann. Ein Wort mit t am Ende ist richtig: Sag ihr auch, welches und warum.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) „Hund“ mit d: In „Hunde“ hört man das d, und der Stamm bleibt gleich. Quelle: [/silben-und-wortbausteine/silben-und-bausteine/#regel](../../../silben-und-wortbausteine/silben-und-bausteine/#regel)
-  - P2 (Inhalt) „Wald“ mit d: In „Wälder“ hört man das d. Quelle: [/silben-und-wortbausteine/silben-und-bausteine/#regel](../../../silben-und-wortbausteine/silben-und-bausteine/#regel)
-  - P3 (Inhalt) „verkaufen“ mit v: „ver“ ist eine Vorsilbe und wird immer mit v geschrieben. Quelle: [/silben-und-wortbausteine/silben-und-bausteine/#regel](../../../silben-und-wortbausteine/silben-und-bausteine/#regel)
-  - P4 (Inhalt) „freundlich“ mit d: Der Stamm ist „Freund“ (Freunde), dahinter steht die Nachsilbe „lich“. Quelle: [/silben-und-wortbausteine/bausteine/#regel](../../../silben-und-wortbausteine/bausteine/#regel)
-- Musterantwort: „Liebe Nele, Hören allein reicht nicht. Es heißt **Hund**: Sag ‚Hunde‘, dann hörst du das d. Es heißt **Wald**, wegen ‚Wälder‘. **verkaufen** hat die Vorsilbe ‚ver‘, die schreibt man immer mit v. Und in **freundlich** steckt der Stamm ‚Freund‘ wie in ‚Freunde‘, dahinter kommt ‚lich‘.“
+  - P1 (Inhalt) „Bild“ mit d (Bilder) und „Berg“ mit g (Berge): In der längeren Form hört man den Buchstaben. Quelle: [/silben-und-wortbausteine/silben-und-bausteine/#regel](../../../silben-und-wortbausteine/silben-und-bausteine/#regel)
+  - P2 (Inhalt) „vorlesen“ mit v: „vor“ ist eine Vorsilbe und wird immer mit v geschrieben. Quelle: [/silben-und-wortbausteine/silben-und-bausteine/#regel](../../../silben-und-wortbausteine/silben-und-bausteine/#regel)
+  - P3 (Inhalt) „endlich“ mit d: Der Stamm steckt in „Ende“, dahinter steht die Nachsilbe „lich“. Quelle: [/silben-und-wortbausteine/bausteine/#regel](../../../silben-und-wortbausteine/bausteine/#regel)
+  - P4 (Inhalt) „bunt“ ist richtig: In „bunte“ hört man ein t. Quelle: [/silben-und-wortbausteine/silben-und-bausteine/#regel](../../../silben-und-wortbausteine/silben-und-bausteine/#regel)
+- Musterantwort: „Liebe Nele, Hören allein reicht nicht. Verlängere: **Bild** wegen ‚Bilder‘, **Berg** wegen ‚Berge‘. **vorlesen** hat die Vorsilbe ‚vor‘, immer mit v. In **endlich** steckt ‚Ende‘, dahinter kommt ‚lich‘. **bunt** ist richtig, denn in ‚bunte‘ hörst du ein t.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#nele-nachricht](../?via=tutor#nele-nachricht)

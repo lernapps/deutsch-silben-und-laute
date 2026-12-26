@@ -64,7 +64,7 @@ Wie viele s gehören in die Lücken?
 
 In „Kiste“ stehen nach dem kurzen i schon zwei verschiedene Konsonanten, s und t. Wie bei „Wolke“ muss nichts verdoppelt werden: We**s**pe, Fen**s**ter, A**s**t.
 
-„küsst“ ist anders gebaut. Der Stamm kommt von „küssen“, das t ist die Endung. Und der Stamm behält seine Schreibung: küssen – du küsst, passen – es passt, fressen – du frisst.
+„küsst“ ist anders gebaut. Der Stamm kommt von „küssen“, das t ist die Endung. Und der Stamm behält seine Schreibung: küssen – du küsst, passen – es passt, fressen – du frisst. Auch ß bleibt: heißen – er heißt. Wird der Vokal in einer Form aber lang oder kurz, ändert sich die Schreibung mit: essen – er aß, beißen – der Biss.
 
 **Merke: Nach kurzem Vokal steht vor einem Konsonanten ein s, außer der Stamm hat ss.**
 
@@ -105,23 +105,29 @@ In „Kiste“ stehen nach dem kurzen i schon zwei verschiedene Konsonanten, s u
   - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
 - Link zu Nummer n: `../?vor-start=n&via=tutor#vor-start`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welche Buchstaben gehören in die Lücke? Die Vögel bauen Ne▯ter. Hinweis: das s zischt, danach kommt noch ein t. → Lösung: Nester
-  - Nr. 2: Welche Buchstaben gehören in die Lücke? Das Fen▯ter ist offen. Hinweis: das s zischt, danach kommt noch ein t. → Lösung: Fenster
-  - Nr. 3: Welche Buchstaben gehören in die Lücke? Ein A▯t liegt im Weg. Hinweis: das s zischt, danach kommt noch ein t. → Lösung: Ast
+  - Nr. 1: Welche Buchstaben gehören in die Lücke? Du kü▯t den Frosch. Hinweis: das s zischt. → Lösung: küsst
+  - Nr. 2: Welche Buchstaben gehören in die Lücke? Ein A▯t liegt im Weg. Hinweis: das s zischt, danach kommt noch ein t. → Lösung: Ast
+  - Nr. 3: Welche Buchstaben gehören in die Lücke? Die Kuh fri▯t Gras. Hinweis: das s zischt. → Lösung: frisst
   - Nr. 4: Welche Buchstaben gehören in die Lücke? Die We▯pe sitzt am Saft. Hinweis: das s zischt, danach kommt noch ein p. → Lösung: Wespe
-  - Nr. 5: Welche Buchstaben gehören in die Lücke? In der Ki▯te liegen Socken. Hinweis: das s zischt, danach kommt noch ein t. → Lösung: Kiste
-  - Nr. 6: Welche Buchstaben gehören in die Lücke? Die La▯t ist schwer. Hinweis: das s zischt, danach kommt noch ein t. → Lösung: Last
+  - Nr. 5: Welche Buchstaben gehören in die Lücke? Die Vögel bauen Ne▯ter. Hinweis: das s zischt, danach kommt noch ein t. → Lösung: Nester
+  - Nr. 6: Welche Buchstaben gehören in die Lücke? Das Fen▯ter ist offen. Hinweis: das s zischt, danach kommt noch ein t. → Lösung: Fenster
+  - Nr. 7: Welche Buchstaben gehören in die Lücke? Sie mi▯t den Tisch. Hinweis: das s zischt. → Lösung: misst
+  - Nr. 8: Welche Buchstaben gehören in die Lücke? Er lä▯t den Drachen los. Hinweis: das s zischt. → Lösung: lässt
+  - Nr. 9: Welche Buchstaben gehören in die Lücke? Du i▯t eine Gurke. Hinweis: das s zischt. → Lösung: isst
+  - Nr. 10: Welche Buchstaben gehören in die Lücke? In der Ki▯te liegen Socken. Hinweis: das s zischt, danach kommt noch ein t. → Lösung: Kiste
+  - Nr. 11: Welche Buchstaben gehören in die Lücke? Die La▯t ist schwer. Hinweis: das s zischt, danach kommt noch ein t. → Lösung: Last
+  - Nr. 12: Welche Buchstaben gehören in die Lücke? Der Hut pa▯t dem Huhn. Hinweis: das s zischt. → Lösung: passt
 
 ### Aufgabe kiste
 
-- Aufgabe: Welches Wort ist richtig?
+- Aufgabe: Warum schreibt man „fast“ mit einem s, „er fasst“ aber mit zwei?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Kisste – Nach i folgen s und t: Ein s genügt.
-  - ✓ Kiste – Zwei verschiedene Konsonanten: keine Verdopplung.
-  - ✗ Kiße – Nach kurzem Vokal steht kein ß.
-- Lösung: Kiste
-- Erklärung: Schon zwei verschiedene Konsonanten: nicht verdoppeln.
+  - ✗ Weil das a in „er fasst“ kürzer gesprochen wird. – In beiden Wörtern ist das a kurz.
+  - ✗ Weil nach „er“ das Verb immer ein ss bekommt. – „er liest“ hat nur ein s.
+  - ✓ Weil „er fasst“ von „fassen“ mit ss im Stamm kommt. – „fast“ hat kein verwandtes Wort mit ss.
+- Lösung: Weil „er fasst“ von „fassen“ mit ss im Stamm kommt.
+- Erklärung: Der Stamm entscheidet, ob vor dem t ein oder zwei s stehen.
 - Link: [../?via=tutor#kiste](../?via=tutor#kiste)
 
 ### Aufgabe vor-ueben
@@ -251,13 +257,13 @@ In „Kiste“ stehen nach dem kurzen i schon zwei verschiedene Konsonanten, s u
 
 ### Aufgabe s-brief
 
-- Aufgabe: Jule (ausgedacht) will diesen Brief an Mira schicken: „Hallo Mira, gestern war ich am Fluß. Meine Oma lass auf der Wiese ein Buch und aß ein Stück Kuc-/hen (dort war die Zeile zu Ende). Du musst unbedingt einmal mitkommen! Liebe Grüsse, Jule“ Finde alle Fehler, schreib die Wörter richtig und erklär jeden. Schreib Jule auch, bei welchem Wort mit s-Laut man zweifeln könnte, obwohl es richtig ist.
+- Aufgabe: Jule (ausgedacht) will diesen Brief an Mira schicken. Der Schrägstrich / zeigt, wo eine neue Zeile beginnt: „Hallo Mira, gestern war ich am Fluß. Meine Oma lass auf der Wiese ein Buch und aß ein paar Kirs-/chen. Du musst unbedingt einmal mitkommen! Liebe Grüsse, Jule“ Finde alle Fehler, auch beim Trennen, schreib richtig und erklär jeden. Schreib Jule außerdem, bei welchen Wörtern mit s-Laut man zweifeln könnte, obwohl sie richtig sind.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) „Kuc-/hen“ ist falsch getrennt: ch bleibt zusammen, also Ku-/chen. Quelle: [/trennen/zusammen-bleiben/#regel](../../../trennen/zusammen-bleiben/#regel)
-  - P2 (Inhalt) „Fluss“ mit ss (Flüsse, kurzes ü). „musst“ ist schon richtig, denn „müssen“ hat ss im Stamm. Quelle: [/s-laute/s-vor-konsonant/#regel](../../../s-laute/s-vor-konsonant/#regel)
-  - P3 (Inhalt) „las“ mit einem s: Es kommt von „lesen“, und dort summt das s. Quelle: [/s-laute/am-wortende/#regel](../../../s-laute/am-wortende/#regel)
-  - P4 (Inhalt) „Grüße“ mit ß: Das ü ist lang, und das s zischt. Quelle: [/s-laute/ss-oder-sz/#regel](../../../s-laute/ss-oder-sz/#regel)
-- Musterantwort: „Liebe Jule, bei **Kuchen** bleibt ch zusammen, du trennst Ku-chen. **Fluss** hat ss: Das ü ist kurz, wie in ‚Flüsse‘. Deine Oma **las**, von ‚lesen‘ mit summendem s. Und es heißt **Grüße** mit ß, weil du das ü lang sprichst. Bei **musst** könnte man zweifeln, aber es ist richtig: Es kommt von ‚müssen‘.“
+  - P1 (Inhalt) „Fluss“ mit ss (Flüsse, kurzes ü) und „las“ mit einem s (von „lesen“, dort summt das s). Quelle: [/s-laute/am-wortende/#regel](../../../s-laute/am-wortende/#regel)
+  - P2 (Inhalt) „Grüße“ mit ß: Das ü ist lang, und das s zischt. Quelle: [/s-laute/ss-oder-sz/#regel](../../../s-laute/ss-oder-sz/#regel)
+  - P3 (Inhalt) „musst“ und „aß“ sind richtig: „müssen“ hat ss im Stamm; in „aß“ ist das a lang, darum ß, obwohl „essen“ ss hat. Quelle: [/s-laute/s-vor-konsonant/#regel](../../../s-laute/s-vor-konsonant/#regel)
+  - P4 (Inhalt) „Kirs-/chen“ ist falsch getrennt: sch bleibt zusammen, also Kir-/schen. Quelle: [/trennen/zusammen-bleiben/#regel](../../../trennen/zusammen-bleiben/#regel)
+- Musterantwort: „Liebe Jule, **Fluss** hat ss: Das ü ist kurz, wie in ‚Flüsse‘. Deine Oma **las**, von ‚lesen‘ mit summendem s. Es heißt **Grüße** mit ß, weil du das ü lang sprichst. **Kirschen** trennst du Kir-schen, denn sch bleibt zusammen. Richtig sind **musst** (von ‚müssen‘) und **aß**: Das a ist lang, auch wenn ‚essen‘ ss hat.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#s-brief](../?via=tutor#s-brief)

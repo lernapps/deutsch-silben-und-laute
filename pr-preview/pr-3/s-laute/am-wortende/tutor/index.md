@@ -48,7 +48,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Am Wortende zischt jedes s: Verlängern zeigt, ob s, ss oder ß.
 
-Zwischen zwei Vokalen kannst du summen und zischen unterscheiden. Am Ende eines Wortes geht das nicht mehr. Wer „Hauß“ schreibt, hat deshalb aus gutem Grund gezweifelt.
+Du schreibst eine Karte aus dem Urlaub: „Viele Grüße, unser Haus am See ist toll.“ Am Ende von „Haus“ hörst du nicht, welches s dort steht. Zwischen zwei Vokalen ging das noch, am Wortende hilft ein Trick.
 
 ### Haus, Fluss, Fuß
 

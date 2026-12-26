@@ -62,8 +62,9 @@ Im Museum steht neben einer alten Vase ein Schild (ausgedacht): „Diese Vase is
 
 Nachsilbe und Endung stehen beide hinten. Eine Nachsilbe macht ein neues Wort, eine Endung passt dasselbe Wort an. Deshalb kann „er“ beides sein: In „Lehr-er“ entsteht aus „lehren“ ein neues Wort, in „Kind-er“ sind es nur mehrere.
 
-**Merke: Such zuerst den Stamm. Dann siehst du, was davor und dahinter steht.**
 Im Bild darunter siehst du Bausteine. Die Silben trennen dieselben Wörter manchmal anders, darum geht es auf der nächsten Seite.
+
+**Merke: Such zuerst den Stamm. Dann siehst du, was davor und dahinter steht.**
 
 Interaktiv: Zwei Wörter mit Bausteinen: Lehr (Stamm), er (Nachsilbe), in (Nachsilbe). Be (Vorsilbe), zahl (Stamm), ung (Nachsilbe).
 
@@ -71,15 +72,17 @@ Interaktiv: Zwei Wörter mit Bausteinen: Lehr (Stamm), er (Nachsilbe), in (Nachs
 
 - **Vorsilbe**: Eine Vorsilbe ist ein Baustein vor dem Stamm, zum Beispiel ver- oder un-.
 
-- **Nachsilbe**: Eine Nachsilbe ist ein Baustein hinter dem Stamm, zum Beispiel -ung oder -lich.
+- **Nachsilbe**: Eine Nachsilbe ist ein Baustein hinter dem Stamm, der ein neues Wort bildet, zum Beispiel -ung oder -lich.
 
-- **Endung**: Eine Endung ist der letzte Baustein. Sie ändert sich im Satz, zum Beispiel -t oder -en.
+- **Endung**: Eine Endung ist ein Baustein ganz am Ende, der dasselbe Wort in den Satz einpasst, zum Beispiel -t oder -en.
 
 ### Übung
 
 - Aufgabe `stamm-finden` (unten)
 
 - Aufgabe `vorsilbe` (unten)
+
+- Aufgabe `unbezahlbar` (unten)
 
 - Aufgabe `bausteine-ueben` (unten)
 
@@ -115,12 +118,24 @@ Interaktiv: Zwei Wörter mit Bausteinen: Lehr (Stamm), er (Nachsilbe), in (Nachs
 - Aufgabe: In welchem Wort ist der erste Teil eine Vorsilbe?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Vogel – „Vo“ ist nur eine Silbe, kein Baustein. „Vogel“ hat keine Vorsilbe.
-  - ✗ Feder – „Fe“ ist eine Silbe, aber kein Baustein mit eigener Aufgabe.
-  - ✓ Verkehr – „Ver“ ist die Vorsilbe, „kehr“ der Stamm (wie in „umkehren“).
-- Lösung: Verkehr
+  - ✗ Berg – „Ber“ ist kein Baustein, „Berg“ ist ein Stamm.
+  - ✗ Besen – „Be“ ist hier nur eine Silbe, kein Baustein.
+  - ✓ Besuch – „Be“ ist die Vorsilbe, „such“ der Stamm wie in „suchen“.
+- Lösung: Besuch
 - Erklärung: Ein Baustein hat eine eigene Aufgabe. Eine Silbe ist nur ein Sprechteil.
 - Link: [../?via=tutor#vorsilbe](../?via=tutor#vorsilbe)
+
+### Aufgabe unbezahlbar
+
+- Aufgabe: Du liest, ein altes Bild sei „unbezahlbar“. Was sagen dir die Bausteine?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Man kann es mit keinem Geld bezahlen. – „un“ verneint, „zahl“ ist der Stamm, „bar“ heißt: man kann es.
+  - ✗ Es wurde noch nicht bezahlt. – Dann hieße es „unbezahlt“. „bar“ sagt, was man kann.
+  - ✗ Man darf es nur in bar bezahlen. – „bar“ ist hier eine Nachsilbe und meint: man kann es.
+- Lösung: Man kann es mit keinem Geld bezahlen.
+- Erklärung: Stamm, Vorsilbe und Nachsilbe geben zusammen den Sinn.
+- Link: [../?via=tutor#unbezahlbar](../?via=tutor#unbezahlbar)
 
 ### Aufgabe bausteine-ueben
 

@@ -48,7 +48,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Nach kurzem Vokal und nur einem hörbaren Konsonanten verdoppeln.
 
-Du kannst jetzt hören, ob ein Vokal kurz ist. Das hat Folgen beim Schreiben: Ohne sie wird in deiner Nachricht aus „Ich komme“ ein „Ich kome“.
+Du kannst jetzt hören, ob ein Vokal kurz ist. Das brauchst du, wenn du „Ich komme später“ tippst: Mit nur einem m stünde da ein falsches Wort.
 
 ### Zwei Gruppen
 
@@ -56,7 +56,7 @@ Gruppe 1: **Sonne, Wetter, kommen**. Gruppe 2: **Wolke, Winter, Lampe**. In alle
 
 - Aufgabe `zwei-gruppen` (unten)
 
-Wie viele n schreibst du also in „Sonne“? Ergänze die Lücke.
+Ergänze jetzt die Lücke im Wort unten.
 
 - Aufgabe `doppelt-start` (unten)
 
@@ -71,6 +71,8 @@ Nach einem langen Vokal wie in „Rose“ bleibt der Konsonant einfach. **ch**, 
 ### Übung
 
 - Aufgabe `welle` (unten)
+
+- Aufgabe `rennst` (unten)
 
 - Aufgabe `doppelt-ueben` (unten)
 
@@ -126,6 +128,18 @@ Nach einem langen Vokal wie in „Rose“ bleibt der Konsonant einfach. **ch**, 
 - Lösung: Weil nach dem kurzen e nur ein l zu hören ist.
 - Erklärung: Kurzer Vokal und ein Konsonant danach.
 - Link: [../?via=tutor#welle](../?via=tutor#welle)
+
+### Aufgabe rennst
+
+- Aufgabe: Warum schreibst du „du rennst“ mit nn, obwohl nach dem e mehrere Konsonanten stehen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Weil vor einem st jeder Konsonant doppelt steht. – „du lernst“ hat nur ein n.
+  - ✓ Weil der Stamm von „rennen“ schon nn hat. – Der Stamm behält seine Schreibung.
+  - ✗ Weil das e in diesem Wort lang gesprochen wird. – Das e ist kurz.
+- Lösung: Weil der Stamm von „rennen“ schon nn hat.
+- Erklärung: Frag nach dem längeren, verwandten Wort.
+- Link: [../?via=tutor#rennst](../?via=tutor#rennst)
 
 ### Aufgabe doppelt-ueben
 
@@ -210,7 +224,7 @@ Nach einem langen Vokal wie in „Rose“ bleibt der Konsonant einfach. **ch**, 
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Wo▯ke – Wolke: Nach o stehen l und k, also wird nicht verdoppelt.
-  - ✗ Ha▯er – Hammer: kurzes a, ein m zu hören.
+  - ✗ Hi▯el – Himmel: kurzes i, ein m zu hören.
   - ✓ Ho▯e – Hose: Das o ist lang.
   - ✗ Ze▯el – Zettel: kurzes e, ein t zu hören.
   - ✓ Pi▯sel – Pinsel: n und s sind schon zwei Konsonanten.

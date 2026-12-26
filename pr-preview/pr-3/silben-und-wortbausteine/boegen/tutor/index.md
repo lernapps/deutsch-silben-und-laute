@@ -111,34 +111,19 @@ Interaktiv: Drei Wörter mit Bögen: Ho – se (Ho betont), Wes – pe (Wes beto
   - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
 - Link zu Nummer n: `../?boegen-start=n&via=tutor#boegen-start`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Tulpe → Lösung: Tul – pe
-  - Nr. 2: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Löwe → Lösung: Lö – we
-  - Nr. 3: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Katze → Lösung: Kat – ze
+  - Nr. 1: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Schule → Lösung: Schu – le
+  - Nr. 2: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Auge → Lösung: Au – ge
+  - Nr. 3: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Löwe → Lösung: Lö – we
   - Nr. 4: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Regen → Lösung: Re – gen
-  - Nr. 5: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Eimer → Lösung: Ei – mer
-  - Nr. 6: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Nase → Lösung: Na – se
-  - Nr. 7: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Auge → Lösung: Au – ge
-  - Nr. 8: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Karpfen → Lösung: Karp – fen
-  - Nr. 9: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Rose → Lösung: Ro – se
-  - Nr. 10: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: rennen → Lösung: ren – nen
-  - Nr. 11: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: sitzen → Lösung: sit – zen
-  - Nr. 12: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Schule → Lösung: Schu – le
-  - Nr. 13: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: sinken → Lösung: sin – ken
-  - Nr. 14: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Hase → Lösung: Ha – se
-  - Nr. 15: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Welle → Lösung: Wel – le
-  - Nr. 16: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Kiste → Lösung: Kis – te
-  - Nr. 17: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Blume → Lösung: Blu – me
-  - Nr. 18: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Eltern → Lösung: El – tern
-  - Nr. 19: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: singen → Lösung: sin – gen
-  - Nr. 20: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Lampe → Lösung: Lam – pe
-  - Nr. 21: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Flügel → Lösung: Flü – gel
-  - Nr. 22: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Zeitung → Lösung: Zei – tung
-  - Nr. 23: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Wolke → Lösung: Wol – ke
-  - Nr. 24: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Winter → Lösung: Win – ter
-  - Nr. 25: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Städte → Lösung: Städ – te
-  - Nr. 26: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: beißen → Lösung: bei – ßen
-  - Nr. 27: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Nadel → Lösung: Na – del
-  - Nr. 28: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Helden → Lösung: Hel – den
+  - Nr. 5: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Rose → Lösung: Ro – se
+  - Nr. 6: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Zeitung → Lösung: Zei – tung
+  - Nr. 7: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Flügel → Lösung: Flü – gel
+  - Nr. 8: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Blume → Lösung: Blu – me
+  - Nr. 9: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Hase → Lösung: Ha – se
+  - Nr. 10: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Nase → Lösung: Na – se
+  - Nr. 11: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Nadel → Lösung: Na – del
+  - Nr. 12: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Eimer → Lösung: Ei – mer
+  - Nr. 13: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: beißen → Lösung: bei – ßen
 
 ### Aufgabe boegen-zwei
 
@@ -228,11 +213,11 @@ Interaktiv: Drei Wörter mit Bögen: Ho – se (Ho betont), Wes – pe (Wes beto
 - Aufgabe: Vier Kinder haben Wörter in Silben zerlegt. Wer hat es richtig gemacht?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ali: Re – gen – wurm – Jede Silbe hat einen Kern, und die Naht zwischen „Regen“ und „Wurm“ ist beachtet.
-  - ✗ Bea: Kuc – hen – ch steht für einen Laut und bleibt zusammen: Ku – chen.
-  - ✓ Cem: Tan – ne – Von zwei Konsonanten geht nur der letzte mit.
-  - ✗ Dana: Fe – nst – er – Von n, s und t geht nur t mit: Fens – ter.
-- Lösung: Ali: Re – gen – wurm; Cem: Tan – ne
+  - ✓ Ali: Ap – fel – baum – Jede Silbe hat einen Kern, und zwischen „Apfel“ und „Baum“ ist geteilt.
+  - ✗ Bea: Tas – che – sch bleibt zusammen: Ta – sche.
+  - ✓ Cem: Kis – sen – Von zwei Konsonanten geht nur der letzte mit.
+  - ✗ Dana: Ei – me – r – „r“ allein hat keinen Kern: Ei – mer.
+- Lösung: Ali: Ap – fel – baum; Cem: Kis – sen
 - Erklärung: Prüfe bei jeder Zerlegung den Kern und die Konsonanten an der Grenze.
 - Link: [../?via=tutor#zerlegungen](../?via=tutor#zerlegungen)
 

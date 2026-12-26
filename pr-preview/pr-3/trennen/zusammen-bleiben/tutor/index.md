@@ -62,7 +62,7 @@ Trenne die Wörter unten. Manche kannst du gar nicht trennen. Dann wählst du �
 
 ### Was zusammenbleibt
 
-**ch**, **sch** und **ck** stehen jeweils zusammen für einen Laut. Darum bleiben sie beieinander und kommen gemeinsam auf die neue Zeile: Ku-chen, wa-schen, Zu-cker. Beim Sprechen von „Zucker“ hörst du das k auch in der ersten Silbe, beim Trennen wandert ck trotzdem ganz nach unten. Bei **tz** und **ng** ist das nicht so, sie werden getrennt: Kat-ze, sin-gen.
+**ch** und **sch** sind feste Buchstabengruppen für einen Laut, der keinen eigenen Buchstaben hat. Sie bleiben zusammen, **ck** auch, und kommen gemeinsam auf die neue Zeile: Ku-chen, wa-schen, Zu-cker. Doppelte Konsonanten, **tz** und **ng** trennst du dagegen wie gewohnt, auch wenn du nur einen Laut hörst: Son-ne, Kat-ze, sin-gen.
 
 Eine zweite Grenze hat mit dem Lesen zu tun: Ein einzelner Buchstabe sähe auf einer Zeile verloren aus und wird nicht abgetrennt. „Ofen“ und „Abend“ bleiben deshalb ganz, auch wenn du A – bend klatschst.
 
@@ -85,8 +85,8 @@ Eine zweite Grenze hat mit dem Lesen zu tun: Ein einzelner Buchstabe sähe auf e
 - Aufgabe: Warum trennt man nicht zwischen c und h?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das u in „Kuchen“ wird lang gesprochen. – Die Länge entscheidet nicht: „Wüs-te“ hat ein langes ü und wird trotzdem getrennt.
-  - ✓ c und h stehen zusammen für einen einzigen Laut. – Was man als einen Laut spricht, zerreißt man nicht.
+  - ✗ Das u in „Kuchen“ wird lang gesprochen. – Auch in „la-chen“ mit kurzem a bleibt ch zusammen.
+  - ✓ c und h stehen zusammen für einen einzigen Laut. – ch ist eine feste Buchstabengruppe.
   - ✗ „Kuchen“ ist ein Nomen, Nomen trennt man anders. – Die Wortart spielt beim Trennen keine Rolle.
 - Lösung: c und h stehen zusammen für einen einzigen Laut.
 - Erklärung: Zwei Buchstaben können zusammen ein Laut sein.
