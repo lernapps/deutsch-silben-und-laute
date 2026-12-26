@@ -31,6 +31,7 @@ Die Lernenden verstehen auf jeder Seite, wozu sie das lernen, entdecken die Rege
 
 ## Key decisions
 
+- „summt“ hat keine Lückenaufgaben mehr (immer s war trivial), sondern Begründungsfragen (Orchestrator).
 - scope: bleibt wie bisher (die App hat offene Aufgaben).
 
 - Branch `ueberarbeitung` statt `increment/02-…`: so verlangt es der Auftrag (Orchestrator).
@@ -196,4 +197,4 @@ Commit, bis zur offenen Vorschau. Recherche und Plan bestätigt (Orchestrator). 
 ### Where I had to guess
 
 - Die letzte offene Aufgabe prüft Kapitel 4 und eine Trennung aus Kapitel 2 statt alle vier Kapitel.
-- Bewusst offen: Auf „summt“ ist in den Lückenaufgaben immer s die Antwort; „offen“ und „lang“ fallen in den Vokal-Aufgaben zusammen (Ausnahmen nur in der Erklärung); erste Generator-Aufgaben einer Seite üben nur eine Schreibung; die Selbsteinschätzung blieb unverändert.
+- Bewusst offen: „offen“ und „lang“ fallen in den Vokal-Aufgaben zusammen (Ausnahmen nur in der Erklärung); erste Generator-Aufgaben einer Seite üben nur eine Schreibung; die Selbsteinschätzung blieb unverändert.

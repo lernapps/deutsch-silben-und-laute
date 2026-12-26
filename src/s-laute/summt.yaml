@@ -35,26 +35,6 @@ blocks:
             correct: false
             info: „lesen“ ist ein Verb.
         explanation: Die summenden Wörter sind gleich geschrieben, mit einem s.
-      - type: text
-        text: Ergänze jetzt die Lücken.
-      - type: vue-component
-        id: summt-start
-        component: SilbenBogen
-        props:
-          modus: luecke
-          gruppen:
-            - s-summt
-          woerter:
-            data: woerter
-          texte:
-            data: meldungen
-        examples:
-          accepted:
-            - answer: s
-              seed: 1
-          rejected:
-            - answer: ss
-              seed: 1
   - type: section
     id: regel
     title: Summt es, schreibst du s
@@ -79,19 +59,19 @@ blocks:
     title: Übung
     blocks:
       - type: single-choice
-        id: riese
-        text: Welches Wort hat ein summendes s?
+        id: warum-besen
+        text: Warum schreibst du „Besen“ mit nur einem s?
         options:
-          - text: Tasse
+          - text: Weil der Vokal vor dem s lang gesprochen wird.
             correct: false
-            info: "Hier zischt es: Tasse."
-          - text: Besen
+            info: Auch in „Straße“ ist der Vokal lang, und dort steht kein s.
+          - text: Weil das s beim Sprechen summt und nicht zischt.
             correct: true
-            info: "Be-sen: Das s summt."
-          - text: Fuß
+            info: Ein summendes s schreibst du immer als s.
+          - text: Weil „Besen“ ein Nomen mit zwei Silben ist.
             correct: false
-            info: "Hier zischt es: Fuß."
-        explanation: Ein summendes s steht immer als s.
+            info: „Tasse“ ist auch so ein Nomen und hat ss.
+        explanation: Der Klang entscheidet zuerst.
       - type: multiple-choice
         id: summend-regeln
         text: "Ein Kind kennt ein neues Wort und weiß: Das s darin summt. Was folgt daraus?"
@@ -109,27 +89,6 @@ blocks:
             correct: false
             info: Ein summendes s wird nicht verdoppelt.
         explanation: "Summt das s, ist die Schreibung entschieden: ein s."
-      - type: vue-component
-        id: summt-ueben
-        component: SilbenBogen
-        props:
-          modus: luecke
-          gruppen:
-            - s-summt
-          ohne:
-            - riese
-            - nase
-          woerter:
-            data: woerter
-          texte:
-            data: meldungen
-        examples:
-          accepted:
-            - answer: s
-              seed: 1
-          rejected:
-            - answer: ss
-              seed: 1
       - type: single-choice
         id: summt-ss
         text: "Paul schreibt „die Wieße“ und sagt: „Das i ist lang, also ß.“ Was stimmt?"
@@ -144,3 +103,17 @@ blocks:
             correct: false
             info: Ein summendes s wird nicht verdoppelt.
         explanation: Erst der Klang, dann die Länge.
+      - type: single-choice
+        id: warum-lesen
+        text: "Jan schreibt „lessen“ und sagt: „Zwischen zwei Vokalen steht oft ss.“ Was antwortest du?"
+        options:
+          - text: Zwischen zwei Vokalen darf nie ein ss stehen.
+            correct: false
+            info: In „Tasse“ steht ss zwischen zwei Vokalen.
+          - text: Verdoppelt wird nur in Wörtern mit drei Silben.
+            correct: false
+            info: "Die Zahl der Silben entscheidet nicht: „Tasse“ hat zwei."
+          - text: Das s in „lesen“ summt, darum bleibt es bei einem s.
+            correct: true
+            info: Ein summendes s wird nicht verdoppelt.
+        explanation: Zuerst hörst du auf den Klang, dann erst auf den Vokal.
