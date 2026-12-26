@@ -167,20 +167,22 @@ Offene Aufgaben: (1) Neles Nachricht mit „Hunt, Walt, ferkaufen, freuntlich“
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Creator, über den Orchestrator: guck Dir die PRs an und merge, wenn es für Dich schlüssig ist. PR 3 ist gemergt.
+- [x] (skipped: Merge hat der Orchestrator gemacht (PR 3, squash)) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Eintrag unverändert) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: kein Push auf main: der Plan geht per kleinem PR nach main) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: Eintrag unverändert) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
-- [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
+- [x] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Orchestrator: Gemergt (PR #3). Leg noch Checkpoint und Rückschau als kleinen PR an, dann bist du fertig.
+- [x] (skipped: kein Push auf main: der Plan ist im kleinen PR) If the plan changed since its last push, commit it on `main` and push again.
 
 ## Retrospective
 
@@ -188,11 +190,11 @@ Offene Aufgaben: (1) Neles Nachricht mit „Hunt, Walt, ferkaufen, freuntlich“
 
 ### Phases reached
 
-Commit, bis zur offenen Vorschau. Recherche und Plan bestätigt (Orchestrator). Veröffentlichen steht aus.
+Commit; Recherche und Plan bestätigt (Orchestrator), mit PR 3 veröffentlicht; die neue Fassung ist unter der Adresse der App geprüft.
 
 ### Creator turns after the plan
 
-0.
+Keine eigene Nachricht; über den Orchestrator eine Freigabe zum Mergen. Vom Orchestrator nach dem Plan: „summt“-Lücken ersetzen, dann mergen.
 
 ### Where I had to guess
 
