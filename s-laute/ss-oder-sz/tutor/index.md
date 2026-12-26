@@ -48,21 +48,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Zischendes s zwischen Vokalen: nach kurzem Vokal ss, nach langem Vokal und Zwielaut ß.
 
-### Probier es aus
+Summt das s, ist die Sache klar. Schreibst du aber in einer Einladung „Straße“ und „Tasse“, zischt das s in beiden Wörtern, und du musst dich entscheiden.
 
-In **Wasser** und in **Straße** zischt das s. Trotzdem schreibst du es verschieden. Probier es.
+### Tasse und Straße
+
+Sprich **Tasse** und **Straße**. In beiden zischt das s, geschrieben wird es verschieden.
+
+- Aufgabe `tasse-strasse` (unten)
+
+Probier es selbst.
 
 - Aufgabe `ss-start` (unten)
 
-### Zwei Fragen
+### Kurz ss, lang ß
 
-Frag der Reihe nach:
+In „Tasse“ ist das a kurz. Du verdoppelst den Konsonanten, wie bei nn und tt: Ta**ss**e, kü**ss**en. In „Straße“ ist das a lang, da wird nicht verdoppelt, und du schreibst **ß**. Dasselbe gilt nach einem Zwielaut: drau**ß**en, hei**ß**en.
 
-1. **Summt** das s? Dann **s**.
-2. Es **zischt**. Ist der Vokal davor **kurz**? Dann **ss**: Ta**ss**e, kü**ss**en.
-3. Es zischt und davor steht ein **langer** Vokal oder ein **Zwielaut** (au, ei, eu)? Dann **ß**: Stra**ß**e, drau**ß**en, hei**ß**en.
+Frag deshalb der Reihe nach: Summt das s? Dann s. Zischt es? Dann hör auf den Vokal davor.
 
-Das ß ist ein Zeichen für ein zischendes s nach lang oder Zwielaut. Nach kurzem Vokal steht es nie.
+**Merke: Ein zischendes s zwischen Vokalen wird nach kurzem Vokal zu ss, nach langem Vokal oder Zwielaut zu ß.**
 
 ### Übung
 
@@ -73,6 +77,18 @@ Das ß ist ein Zeichen für ein zischendes s nach lang oder Zwielaut. Nach kurze
 - Aufgabe `sz-waehlen` (unten)
 
 - Aufgabe `ss-gemischt` (unten)
+
+### Aufgabe tasse-strasse
+
+- Aufgabe: Was unterscheidet die beiden Wörter vor dem s-Laut?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Das a in „Tasse“ ist lang, in „Straße“ ist es kurz. – Sprich beide: Es ist umgekehrt.
+  - ✗ Nur in „Tasse“ steht davor ein Vokal. – Auch in „Straße“ steht ein a vor dem s-Laut.
+  - ✓ Das a in „Tasse“ ist kurz, in „Straße“ ist es lang. – Und das zeigt sich in der Schreibung.
+- Lösung: Das a in „Tasse“ ist kurz, in „Straße“ ist es lang.
+- Erklärung: Die Länge des Vokals entscheidet beim zischenden s.
+- Link: [../?via=tutor#tasse-strasse](../?via=tutor#tasse-strasse)
 
 ### Aufgabe ss-start
 
@@ -102,14 +118,14 @@ Das ß ist ein Zeichen für ein zischendes s nach lang oder Zwielaut. Nach kurze
 
 ### Aufgabe strasse
 
-- Aufgabe: Warum schreibst du „Straße“ mit ß?
+- Aufgabe: Warum schreibst du „heißen“ mit ß?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Weil das s zischt und davor ein langer Vokal steht. – Zischt und lang: ß.
-  - ✗ Weil davor ein kurzer Vokal steht und das s zischt. – Das a ist lang: Stra-ße.
-  - ✗ Weil das s zwischen zwei Vokalen summt. – Summt es, wäre es s.
-- Lösung: Weil das s zischt und davor ein langer Vokal steht.
-- Erklärung: Erst Klang prüfen, dann Vokallänge.
+  - ✗ Weil das s zischt und davor ein kurzer Vokal steht. – Vor dem s-Laut steht „ei“, und das ist nicht kurz.
+  - ✓ Weil das s zischt und davor ein Zwielaut steht. – Nach au, ei und eu steht für das zischende s ein ß.
+  - ✗ Weil das s zwischen zwei Vokalen leise summt. – Summt es, schreibst du s.
+- Lösung: Weil das s zischt und davor ein Zwielaut steht.
+- Erklärung: Ein Zwielaut zählt wie ein langer Vokal.
 - Link: [../?via=tutor#strasse](../?via=tutor#strasse)
 
 ### Aufgabe ss-ueben

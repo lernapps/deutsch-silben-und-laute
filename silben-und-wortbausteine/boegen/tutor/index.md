@@ -48,31 +48,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ein Wort in Sprechsilben zerlegen und für jede Silbe einen Bogen setzen.
 
-### Probier es aus
+Du willst „Freundlichkeit“ auf ein Plakat schreiben, und mitten im Wort fehlt plötzlich ein Stück. Wer ein langes Wort in kleine Teile zerlegt und Teil für Teil schreibt, verliert nichts. Diese Teile heißen **Silben**. An ihnen hängt später auch, wo du am Zeilenende trennst.
 
-Sprich das Wort unten und klatsche dabei: Jeder Klatscher ist eine **Silbe**. Unter dem Wort liegt erst ein
-einziger Bogen. Teile ihn, bis unter jeder Silbe ein eigener Bogen liegt.
+### Was hat jeder Klatscher?
+
+Sprich diese Wörter und klatsche dabei mit: **Ho – se**, **O – fen**, **Frei – bad**. Jeder Klatscher ist eine Silbe. Die Silben sind verschieden lang, eine besteht sogar nur aus einem Buchstaben. Trotzdem haben alle etwas gemeinsam.
+
+- Aufgabe `jede-silbe` (unten)
+
+Jetzt du: Unter dem Wort liegt erst ein einziger Bogen. Teile ihn, bis unter jeder Silbe ein eigener Bogen liegt.
 
 - Aufgabe `boegen-start` (unten)
 
 ### Ein Bogen für jede Silbe
 
-Unter jede Silbe kommt ein **Bogen**. Jede Silbe hat genau einen **Kern**: einen Vokal (a, e, i, o, u),
-einen Umlaut (ä, ö, ü) oder einen Zwielaut (au, äu, ei, ai, eu). Auch „ie“ (wie in „Wie-se“) ist ein Kern.
-Ohne Kern gibt es keine Silbe.
-Alle anderen Buchstaben heißen **Konsonanten**.
+In „O – fen“ kann ein einzelnes O eine Silbe sein, weil es ein **Kern** ist: ein Vokal (a, e, i, o, u), ein Umlaut (ä, ö, ü) oder ein Zwielaut (au, äu, ei, ai, eu). Auch „ie“ wie in „Wie-se“ ist ein Kern. Jede Silbe hat genau einen. Alle anderen Buchstaben heißen **Konsonanten**, und allein bilden sie keine Silbe.
 
-Beim Klatschen hörst du nicht immer genau, wo die Grenze liegt. Dann hilft die Schreibung:
+Die Zahl der Silben hörst du beim Klatschen, die genaue Grenze aber nicht immer. Dann hilft die Schreibung. Steht zwischen zwei Kernen nur ein Konsonant, beginnt er die nächste Silbe: Ho – se. Stehen dort mehrere, geht nur der letzte mit: Wes – pe, Tan – ne. Dabei zählen ch, sch und ck wie ein einziger: Ku – chen, Zu – cker. Besteht ein Wort aus zwei Wörtern oder beginnt es mit einem Zusatz wie ver-, teilst du zuerst zwischen diesen Teilen: But – ter – brot, ver – ei – sen.
 
-- Steht zwischen zwei Kernen nur ein Konsonant, beginnt er die nächste Silbe: Ho – se.
-- Stehen mehrere, geht nur der letzte in die nächste Silbe: Wes – pe, Tan – ne.
-- ch, sch und ck zählen wie ein Konsonant und bleiben zusammen: Ku – chen, Zu – cker.
-- Zusammengesetzte Wörter und Wörter mit Vorsilbe teilst du zuerst an der Naht: But – ter – brot, ver – ei – sen.
+Eine Silbe sprichst du lauter als die anderen, die **betonte Silbe**. Ihr Bogen ist dicker.
 
-Das A in „A – bend“ ist beim Sprechen eine Silbe. Am Zeilenende trennt man einen einzelnen Buchstaben aber nicht
-ab. Das lernst du im Kapitel über die Trennung.
-
-Eine Silbe sprichst du lauter: die **betonte Silbe**. Ihr Bogen ist dicker.
+**Merke: Jede Silbe hat genau einen Kern.**
 
 Interaktiv: Drei Wörter mit Bögen: Ho – se (Ho betont), Wes – pe (Wes betont), Re – gen – wurm (Re betont).
 
@@ -90,7 +86,21 @@ Interaktiv: Drei Wörter mit Bögen: Ho – se (Ho betont), Wes – pe (Wes beto
 
 - Aufgabe `freibad` (unten)
 
+- Aufgabe `zerlegungen` (unten)
+
 - Aufgabe `boegen-drei` (unten)
+
+### Aufgabe jede-silbe
+
+- Aufgabe: Was steckt in jeder der sechs Silben Ho, se, O, fen, Frei, bad?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ein Buchstabe wie h, s, f oder b am Anfang oder am Ende. – In der Silbe „O“ steht keiner davon.
+  - ✓ Ein Vokal oder ein Zwielaut wie „ei“. – o, e, O, e, ei, a: Keine Silbe kommt ohne aus.
+  - ✗ Genau zwei Buchstaben. – „O“ hat nur einen Buchstaben, „Frei“ hat vier.
+- Lösung: Ein Vokal oder ein Zwielaut wie „ei“.
+- Erklärung: Ohne Vokal, Umlaut oder Zwielaut gibt es keine Silbe.
+- Link: [../?via=tutor#jede-silbe](../?via=tutor#jede-silbe)
 
 ### Aufgabe boegen-start
 
@@ -101,34 +111,19 @@ Interaktiv: Drei Wörter mit Bögen: Ho – se (Ho betont), Wes – pe (Wes beto
   - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
 - Link zu Nummer n: `../?boegen-start=n&via=tutor#boegen-start`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Tulpe → Lösung: Tul – pe
-  - Nr. 2: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Löwe → Lösung: Lö – we
-  - Nr. 3: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Katze → Lösung: Kat – ze
+  - Nr. 1: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Schule → Lösung: Schu – le
+  - Nr. 2: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Auge → Lösung: Au – ge
+  - Nr. 3: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Löwe → Lösung: Lö – we
   - Nr. 4: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Regen → Lösung: Re – gen
-  - Nr. 5: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Eimer → Lösung: Ei – mer
-  - Nr. 6: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Nase → Lösung: Na – se
-  - Nr. 7: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Auge → Lösung: Au – ge
-  - Nr. 8: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Karpfen → Lösung: Karp – fen
-  - Nr. 9: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Rose → Lösung: Ro – se
-  - Nr. 10: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: rennen → Lösung: ren – nen
-  - Nr. 11: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: sitzen → Lösung: sit – zen
-  - Nr. 12: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Schule → Lösung: Schu – le
-  - Nr. 13: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: sinken → Lösung: sin – ken
-  - Nr. 14: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Hase → Lösung: Ha – se
-  - Nr. 15: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Welle → Lösung: Wel – le
-  - Nr. 16: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Kiste → Lösung: Kis – te
-  - Nr. 17: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Blume → Lösung: Blu – me
-  - Nr. 18: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Eltern → Lösung: El – tern
-  - Nr. 19: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: singen → Lösung: sin – gen
-  - Nr. 20: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Lampe → Lösung: Lam – pe
-  - Nr. 21: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Flügel → Lösung: Flü – gel
-  - Nr. 22: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Zeitung → Lösung: Zei – tung
-  - Nr. 23: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Wolke → Lösung: Wol – ke
-  - Nr. 24: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Winter → Lösung: Win – ter
-  - Nr. 25: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Städte → Lösung: Städ – te
-  - Nr. 26: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: beißen → Lösung: bei – ßen
-  - Nr. 27: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Nadel → Lösung: Na – del
-  - Nr. 28: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Helden → Lösung: Hel – den
+  - Nr. 5: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Rose → Lösung: Ro – se
+  - Nr. 6: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Zeitung → Lösung: Zei – tung
+  - Nr. 7: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Flügel → Lösung: Flü – gel
+  - Nr. 8: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Blume → Lösung: Blu – me
+  - Nr. 9: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Hase → Lösung: Ha – se
+  - Nr. 10: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Nase → Lösung: Na – se
+  - Nr. 11: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Nadel → Lösung: Na – del
+  - Nr. 12: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: Eimer → Lösung: Ei – mer
+  - Nr. 13: Teile den Bogen in Silbenbögen: Tippe jeden Buchstaben an, mit dem eine Silbe endet. Am Wortende brauchst du nichts zu tippen. Wort: beißen → Lösung: bei – ßen
 
 ### Aufgabe boegen-zwei
 
@@ -194,9 +189,9 @@ Interaktiv: Drei Wörter mit Bögen: Ho – se (Ho betont), Wes – pe (Wes beto
 - Aufgabe: Ein Kind zerlegt das Wort „Fenster“ so: Fen – st – er. Was ist an dieser Zerlegung falsch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Im Teil „st“ fehlt ein Kern. – Eine Silbe braucht einen Vokal, Umlaut oder Zwielaut. „st“ hat keinen.
   - ✗ Das Wort hat vier Silben. – Klatsche „Fenster“ mit. Du klatschst zweimal, nicht viermal.
   - ✗ Jede Silbe muss mit einem Konsonanten beginnen. – Silben dürfen mit einem Vokal beginnen, zum Beispiel „A-bend“.
+  - ✓ Im Teil „st“ fehlt ein Kern. – Eine Silbe braucht einen Vokal, Umlaut oder Zwielaut. „st“ hat keinen.
 - Lösung: Im Teil „st“ fehlt ein Kern.
 - Erklärung: Jede Silbe hat genau einen Kern. „st“ allein kann keine Silbe sein.
 - Link: [../?via=tutor#kern-fehlt](../?via=tutor#kern-fehlt)
@@ -207,11 +202,24 @@ Interaktiv: Drei Wörter mit Bögen: Ho – se (Ho betont), Wes – pe (Wes beto
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „a“ ist kein Kern. – „a“ ist ein Vokal und damit ein Kern. Klatsche „Freibad“ mit.
-  - ✗ Jeder Vokalbuchstabe braucht einen eigenen Bogen, sie hat recht. – Klatsche „Freibad“ mit: Du klatschst nur zweimal.
   - ✓ „ei“ ist zusammen ein Kern, ein Zwielaut. – Zwei Vokalbuchstaben können zusammen ein Kern sein: „Frei – bad“ hat zwei Silben.
+  - ✗ Jeder Vokalbuchstabe braucht einen eigenen Bogen, sie hat recht. – Klatsche „Freibad“ mit: Du klatschst nur zweimal.
 - Lösung: „ei“ ist zusammen ein Kern, ein Zwielaut.
 - Erklärung: Ein Kern ist ein Vokal, ein Umlaut oder ein Zwielaut wie „ei“. Zähle Kerne, nicht Buchstaben.
 - Link: [../?via=tutor#freibad](../?via=tutor#freibad)
+
+### Aufgabe zerlegungen
+
+- Aufgabe: Vier Kinder haben Wörter in Silben zerlegt. Wer hat es richtig gemacht?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ali: Ap – fel – baum – Jede Silbe hat einen Kern, und zwischen „Apfel“ und „Baum“ ist geteilt.
+  - ✗ Bea: Tas – che – sch bleibt zusammen: Ta – sche.
+  - ✓ Cem: Kis – sen – Von zwei Konsonanten geht nur der letzte mit.
+  - ✗ Dana: Ei – me – r – „r“ allein hat keinen Kern: Ei – mer.
+- Lösung: Ali: Ap – fel – baum; Cem: Kis – sen
+- Erklärung: Prüfe bei jeder Zerlegung den Kern und die Konsonanten an der Grenze.
+- Link: [../?via=tutor#zerlegungen](../?via=tutor#zerlegungen)
 
 ### Aufgabe boegen-drei
 

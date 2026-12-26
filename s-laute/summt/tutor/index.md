@@ -27,11 +27,11 @@ und die Probe zu machen, statt die Lösung zu nennen. Es gibt keinen Ton; entsch
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?summt-start=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=summt-gemeinsam`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/s-laute/summt/?summt-start=12&via=tutor#summt-start`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/s-laute/summt/?via=tutor#summt-gemeinsam`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -48,19 +48,21 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ein s, das summt, schreibst du mit einem s.
 
-### Probier es aus
+Du schreibst eine Karte: „Die Rosen auf der Wiese sind riesig.“ Überall hörst du ein weiches s, in „Tasse“ aber ein scharfes. Bevor es um ss und ß geht, brauchst du diesen Unterschied.
 
-Sprich **Riese** und halte dabei die Finger an den Hals. Beim s summt es. Sprich nun **reißen**. Da zischt es nur.
+### Summen oder zischen
 
-Hörst du keinen Unterschied? Das ist in manchen Gegenden so. Dann nimm das Zeichen **summt** oder **zischt** neben dem Hinweis: Es sagt dir, wie das s klingt.
+Halte die Finger an den Hals. Sprich **Rose, Nase, lesen**: Beim s summt es. Sprich **Tasse, Straße, reißen**: Es zischt nur.
 
-- Aufgabe `summt-start` (unten)
+Hörst du keinen Unterschied? Das ist in manchen Gegenden so. Dann merk dir, welche Gruppe „summt“ heißt. In den Aufgaben steht das Wort dabei.
+
+- Aufgabe `summt-gemeinsam` (unten)
 
 ### Summt es, schreibst du s
 
-Ein **summendes** s steht immer als **s**: Na-**s**e, Wie-**s**e, le-**s**en, Ei-**s**en.
+In „Rose“, „Nase“ und „lesen“ steht für das summende s ein einzelnes **s**. Ein summendes s wird nicht verdoppelt und nicht als ß geschrieben. Beim zischenden s gibt es dagegen mehrere Schreibungen, zum Beispiel „Tasse“ und „Straße“. Die Länge des Vokals allein hilft dir noch nicht, denn lang ist er in „Rose“ und in „Straße“. Zuerst fragst du also nach dem Klang.
 
-Ein summendes s wird nie verdoppelt und nie als ß geschrieben. Ein **zischendes** s zwischen zwei Vokalen schreibst du anders: ss oder ß. Das lernst du auf der nächsten Seite.
+**Merke: Summt das s, schreibst du s.**
 
 - **summendes s**: Ein summendes s klingt weich, man spürt die Stimme am Hals, wie in Riese.
 
@@ -68,83 +70,71 @@ Ein summendes s wird nie verdoppelt und nie als ß geschrieben. Ein **zischendes
 
 ### Übung
 
-- Aufgabe `riese` (unten)
+- Aufgabe `warum-besen` (unten)
 
-- Aufgabe `summt-ueben` (unten)
+- Aufgabe `summend-regeln` (unten)
 
 - Aufgabe `summt-ss` (unten)
 
-- Aufgabe `klang` (unten)
+- Aufgabe `warum-lesen` (unten)
 
-### Aufgabe summt-start
+### Aufgabe summt-gemeinsam
 
-- Was zu tun ist: Das Kind zerlegt, trennt oder ergänzt ein Wort mit Silbenbögen.
-- Antwortformat: Es tippt Stellen im Wort an, wählt Arten oder schreibt die fehlenden Buchstaben und drückt „Prüfen“.
-- Was als richtig zählt: Richtig ist, was die Regel für dieses Wort verlangt.
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
-- Link zu Nummer n: `../?summt-start=n&via=tutor#summt-start`
-- Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welche Buchstaben gehören in die Lücke? Sie will ein Buch le▯en. Hinweis: das s summt. → Lösung: lesen
-  - Nr. 2: Welche Buchstaben gehören in die Lücke? Der Ha▯e frisst Salat. Hinweis: das s summt. → Lösung: Hase
-  - Nr. 3: Welche Buchstaben gehören in die Lücke? Der Be▯en lehnt an der Wand. Hinweis: das s summt. → Lösung: Besen
-  - Nr. 4: Welche Buchstaben gehören in die Lücke? Mir läuft die Na▯e. Hinweis: das s summt. → Lösung: Nase
-  - Nr. 5: Welche Buchstaben gehören in die Lücke? Die Ro▯e hat Dornen. Hinweis: das s summt. → Lösung: Rose
-  - Nr. 6: Welche Buchstaben gehören in die Lücke? Das Tor ist aus Ei▯en. Hinweis: das s summt. → Lösung: Eisen
-  - Nr. 7: Welche Buchstaben gehören in die Lücke? Der Rie▯e trinkt Kakao. Hinweis: das s summt. → Lösung: Riese
-  - Nr. 8: Welche Buchstaben gehören in die Lücke? Auf der Wie▯e liegt ein Sofa. Hinweis: das s summt. → Lösung: Wiese
-  - Nr. 9: Welche Buchstaben gehören in die Lücke? Der E▯el ruft laut. Hinweis: das s summt. → Lösung: Esel
-  - Nr. 10: Welche Buchstaben gehören in die Lücke? Wir rei▯en ans Meer. Hinweis: das s summt. → Lösung: reisen
-
-### Aufgabe riese
-
-- Aufgabe: Welches Wort hat ein summendes s?
+- Aufgabe: Was haben „Rose, Nase, lesen“, was „Tasse, Straße, reißen“ nicht haben?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Tasse – Hier zischt es: Tasse.
-  - ✗ Fuß – Hier zischt es: Fuß.
-  - ✓ Besen – Be-sen: Das s summt.
-- Lösung: Besen
-- Erklärung: Ein summendes s steht immer als s.
-- Link: [../?via=tutor#riese](../?via=tutor#riese)
+  - ✗ Einen langen Vokal vor dem s. – Auch in „Straße“ und „reißen“ ist der Vokal oder Zwielaut vor dem s lang.
+  - ✓ Ein einzelnes s. – In der anderen Gruppe steht ss oder ß.
+  - ✗ Sie sind alle Nomen. – „lesen“ ist ein Verb.
+- Lösung: Ein einzelnes s.
+- Erklärung: Die summenden Wörter sind gleich geschrieben, mit einem s.
+- Link: [../?via=tutor#summt-gemeinsam](../?via=tutor#summt-gemeinsam)
 
-### Aufgabe summt-ueben
+### Aufgabe warum-besen
 
-- Was zu tun ist: Das Kind zerlegt, trennt oder ergänzt ein Wort mit Silbenbögen.
-- Antwortformat: Es tippt Stellen im Wort an, wählt Arten oder schreibt die fehlenden Buchstaben und drückt „Prüfen“.
-- Was als richtig zählt: Richtig ist, was die Regel für dieses Wort verlangt.
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Eine Stelle oder ein Buchstabe passt nicht zur Regel.
-- Link zu Nummer n: `../?summt-ueben=n&via=tutor#summt-ueben`
-- Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welche Buchstaben gehören in die Lücke? Sie will ein Buch le▯en. Hinweis: das s summt. → Lösung: lesen
-  - Nr. 2: Welche Buchstaben gehören in die Lücke? Der E▯el ruft laut. Hinweis: das s summt. → Lösung: Esel
-  - Nr. 3: Welche Buchstaben gehören in die Lücke? Der Be▯en lehnt an der Wand. Hinweis: das s summt. → Lösung: Besen
-  - Nr. 4: Welche Buchstaben gehören in die Lücke? Die Ro▯e hat Dornen. Hinweis: das s summt. → Lösung: Rose
-  - Nr. 5: Welche Buchstaben gehören in die Lücke? Der Ha▯e frisst Salat. Hinweis: das s summt. → Lösung: Hase
-  - Nr. 6: Welche Buchstaben gehören in die Lücke? Auf der Wie▯e liegt ein Sofa. Hinweis: das s summt. → Lösung: Wiese
-  - Nr. 7: Welche Buchstaben gehören in die Lücke? Das Tor ist aus Ei▯en. Hinweis: das s summt. → Lösung: Eisen
-  - Nr. 8: Welche Buchstaben gehören in die Lücke? Wir rei▯en ans Meer. Hinweis: das s summt. → Lösung: reisen
+- Aufgabe: Warum schreibst du „Besen“ mit nur einem s?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Weil der Vokal vor dem s lang gesprochen wird. – Auch in „Straße“ ist der Vokal lang, und dort steht kein s.
+  - ✓ Weil das s beim Sprechen summt und nicht zischt. – Ein summendes s schreibst du immer als s.
+  - ✗ Weil „Besen“ ein Nomen mit zwei Silben ist. – „Tasse“ ist auch so ein Nomen und hat ss.
+- Lösung: Weil das s beim Sprechen summt und nicht zischt.
+- Erklärung: Der Klang entscheidet zuerst.
+- Link: [../?via=tutor#warum-besen](../?via=tutor#warum-besen)
+
+### Aufgabe summend-regeln
+
+- Aufgabe: Ein Kind kennt ein neues Wort und weiß: Das s darin summt. Was folgt daraus?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Es schreibt ein einzelnes s. – Das gilt für jedes summende s.
+  - ✓ Es kann kein ß sein. – Ein ß steht nur für ein zischendes s.
+  - ✗ Der Vokal davor ist sicher kurz. – In „Rose“ ist er lang.
+  - ✗ Es schreibt ss, wenn der Vokal kurz ist. – Ein summendes s wird nicht verdoppelt.
+- Lösung: Es schreibt ein einzelnes s.; Es kann kein ß sein.
+- Erklärung: Summt das s, ist die Schreibung entschieden: ein s.
+- Link: [../?via=tutor#summend-regeln](../?via=tutor#summend-regeln)
 
 ### Aufgabe summt-ss
 
-- Aufgabe: Ein summendes s kann mit ß geschrieben werden.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Nein. Summt es, schreibst du s.
+- Aufgabe: Paul schreibt „die Wieße“ und sagt: „Das i ist lang, also ß.“ Was stimmt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Das s in „Wiese“ summt, und dann schreibt man s. – Nach dem Klang fragst du zuerst, die Länge kommt danach.
+  - ✗ Paul hat recht, denn nach langem Vokal steht immer ß. – In „Rose“ ist der Vokal lang, und es steht s.
+  - ✗ Richtig wäre „Wiesse“, denn das s steht zwischen Vokalen. – Ein summendes s wird nicht verdoppelt.
+- Lösung: Das s in „Wiese“ summt, und dann schreibt man s.
+- Erklärung: Erst der Klang, dann die Länge.
 - Link: [../?via=tutor#summt-ss](../?via=tutor#summt-ss)
 
-### Aufgabe klang
+### Aufgabe warum-lesen
 
-- Aufgabe: In welchen Wörtern summt das s?
-- Antwortformat: alle richtigen Antworten wählen
+- Aufgabe: Jan schreibt „lessen“ und sagt: „Zwischen zwei Vokalen steht oft ss.“ Was antwortest du?
+- Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Rose – Ro-se: Das s summt.
-  - ✗ Straße – ß steht immer für ein zischendes s.
-  - ✓ Besen – Be-sen: Das s summt.
-  - ✗ Tasse – ss zischt.
-  - ✓ Wiese – Wie-se: Das s summt.
-  - ✗ reißen – ß zischt.
-- Lösung: Rose; Besen; Wiese
-- Erklärung: ss und ß zischen immer. Ein summendes s ist ein einfaches s.
-- Link: [../?via=tutor#klang](../?via=tutor#klang)
+  - ✗ Zwischen zwei Vokalen darf nie ein ss stehen. – In „Tasse“ steht ss zwischen zwei Vokalen.
+  - ✗ Verdoppelt wird nur in Wörtern mit drei Silben. – Die Zahl der Silben entscheidet nicht: „Tasse“ hat zwei.
+  - ✓ Das s in „lesen“ summt, darum bleibt es bei einem s. – Ein summendes s wird nicht verdoppelt.
+- Lösung: Das s in „lesen“ summt, darum bleibt es bei einem s.
+- Erklärung: Zuerst hörst du auf den Klang, dann erst auf den Vokal.
+- Link: [../?via=tutor#warum-lesen](../?via=tutor#warum-lesen)

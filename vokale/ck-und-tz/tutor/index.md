@@ -48,24 +48,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Statt kk schreibt man ck, statt zz schreibt man tz.
 
-### Probier es aus
+Die Verdopplung klappt bei n, t, m und vielen anderen. Trotzdem steht auf keinem Zettel für die Bäckerei „Bakken“. Bei k und z gilt eine eigene Schreibweise.
 
-Bei **k** und **z** ist die Verdopplung anders. Schreib die fehlenden Buchstaben.
+### Haken oder hacken
+
+Sprich **Haken** und **hacken**. Das a vor dem k klingt verschieden.
+
+- Aufgabe `haken-hacken` (unten)
+
+Ergänze jetzt selbst die fehlenden Buchstaben.
 
 - Aufgabe `ck-start` (unten)
 
-### Zwei Sonderzeichen
+### ck statt kk, tz statt zz
 
-Nach einem **kurzen** Vokal:
+Nach dem kurzen a in „hacken“ hörst du nur ein k. Nach der letzten Seite müsste es doppelt stehen. In deutschen Wörtern schreibt man aber statt **kk** ein **ck** (backen, Brücke) und statt **zz** ein **tz** (Katze, Pfütze).
 
-- statt **kk** schreibst du **ck**: ba**ck**en, Brü**ck**e,
-- statt **zz** schreibst du **tz**: Ka**tz**e, Pfü**tz**e.
+Steht vor k oder z kein kurzer Vokal, gibt es nichts zu verdoppeln: nach langem Vokal (Haken), nach au, ei oder eu (Schaukel, Kreuze) und nach einem anderen Konsonanten (Kerze, Holz).
 
-Steht vor k oder z **kein kurzer Vokal**, sondern ein langer Vokal, ein Zwielaut (au, ei, eu) oder ein Konsonant, bleibt es bei **k** und **z**: Ha-ken, Schau-kel, Kreu-ze, Ker-ze, Holz.
-
-**Merke: Merke**
-
-Nach **l, m, n, r** und nach **au, ei, eu** kommt nie tz oder ck.
+**Merke: ck und tz stehen nur direkt nach einem kurzen Vokal.**
 
 ### Übung
 
@@ -78,6 +79,18 @@ Nach **l, m, n, r** und nach **au, ei, eu** kommt nie tz oder ck.
 - Aufgabe `nach-n` (unten)
 
 - Aufgabe `ck-gemischt` (unten)
+
+### Aufgabe haken-hacken
+
+- Aufgabe: Warum hat „hacken“ ein ck und „Haken“ nur ein k?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Das a ist in „hacken“ kurz und in „Haken“ lang. – Nur nach dem kurzen Vokal wird etwas verdoppelt.
+  - ✗ „hacken“ ist ein Verb, und alle Verben mit einem k-Laut bekommen ck. – „quaken“ ist ein Verb und hat nur ein k.
+  - ✗ In „Haken“ hört man das k nur ganz schwach. – Das k hörst du in beiden Wörtern deutlich.
+- Lösung: Das a ist in „hacken“ kurz und in „Haken“ lang.
+- Erklärung: Auch hier entscheidet die Länge des Vokals.
+- Link: [../?via=tutor#haken-hacken](../?via=tutor#haken-hacken)
 
 ### Aufgabe ck-start
 
@@ -104,10 +117,16 @@ Nach **l, m, n, r** und nach **au, ei, eu** kommt nie tz oder ck.
 
 ### Aufgabe ck-tz
 
-- Aufgabe: Was gehört in die Lücke?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ja▯e – ck; Mü▯e – tz; Schau▯el – k; Ker▯e – z
-- Erklärung: Vor ck und tz steht ein kurzer Vokal.
+- Aufgabe: In welche Lücken kommt nur ein einfaches k oder z?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ja▯e – Jacke: kurzes a, also ck.
+  - ✓ Schau▯el – Schaukel: Vor dem k steht der Zwielaut au.
+  - ✗ Mü▯e – Mütze: kurzes ü, also tz.
+  - ✓ Ker▯e – Kerze: Vor dem z steht ein r.
+  - ✓ Kreu▯ – Kreuz: Vor dem z steht der Zwielaut eu.
+- Lösung: Schau▯el; Ker▯e; Kreu▯
+- Erklärung: Prüf, was direkt vor der Lücke steht: ein kurzer Vokal oder etwas anderes.
 - Link: [../?via=tutor#ck-tz](../?via=tutor#ck-tz)
 
 ### Aufgabe ck-ueben
@@ -199,10 +218,14 @@ Nach **l, m, n, r** und nach **au, ei, eu** kommt nie tz oder ck.
 
 ### Aufgabe nach-n
 
-- Aufgabe: Nach einem n kann tz stehen.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Nach l, m, n und r steht nur z oder k: „Tanz“, „Bank“.
+- Aufgabe: Warum schreibt man „Tanz“ nicht „Tantz“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Das a in „Tanz“ ist lang, dann steht kein tz. – Das a in „Tanz“ ist kurz.
+  - ✗ Ein Wort mit nur einer Silbe hat niemals tz. – „Satz“ und „Platz“ haben eine Silbe und tz.
+  - ✓ Vor dem z steht schon ein Konsonant, das n. – Dann gibt es nichts zu verdoppeln.
+- Lösung: Vor dem z steht schon ein Konsonant, das n.
+- Erklärung: tz steht nur direkt hinter einem kurzen Vokal.
 - Link: [../?via=tutor#nach-n](../?via=tutor#nach-n)
 
 ### Aufgabe ck-gemischt

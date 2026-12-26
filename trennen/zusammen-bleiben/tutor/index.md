@@ -48,19 +48,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ch, sch und ck bleiben beim Trennen zusammen, ein einzelner Buchstabe bleibt nicht allein.
 
-### Probier es aus
+„Nur der letzte Konsonant geht mit“ klappt oft. Schreibst du aber „Kuchen“ auf dein Plakat, kommst du damit zu einem seltsamen Ergebnis.
 
-Trenne die Wörter unten. Manche Wörter kannst du gar nicht trennen. Dann wählst du „Das Wort bleibt ganz“.
+### Kuc-hen?
+
+Bei den Bögen hast du schon gesehen: Es heißt Ku-chen. Dabei stehen zwischen u und e zwei Konsonanten, c und h. Nach der Regel der letzten Seite käme also **Kuc-hen** heraus.
+
+- Aufgabe `kuchen` (unten)
+
+Trenne die Wörter unten. Manche kannst du gar nicht trennen. Dann wählst du „Das Wort bleibt ganz“.
 
 - Aufgabe `bleibt-start` (unten)
 
-### Zwei Ausnahmen
+### Was zusammenbleibt
 
-**ch**, **sch** und **ck** stehen zusammen für einen Laut. Sie bleiben zusammen. Stehen sie zwischen zwei Vokalen, kommen sie auf die neue Zeile: **la-chen**, **wa-schen**, **Zu-cker**.
+**ch** und **sch** sind feste Buchstabengruppen für einen Laut, der keinen eigenen Buchstaben hat. Sie bleiben zusammen, **ck** auch, und kommen gemeinsam auf die neue Zeile: Ku-chen, wa-schen, Zu-cker. Doppelte Konsonanten, **tz** und **ng** trennst du dagegen wie gewohnt, auch wenn du nur einen Laut hörst: Son-ne, Kat-ze, sin-gen.
 
-Du trennst **keinen einzelnen Buchstaben** ab. „Ofen“ bleibt ganz, nicht „O-fen“. „Abend“ bleibt ebenfalls ganz: Die Silben heißen A – bend, aber das A darf nicht allein stehen.
+Eine zweite Grenze hat mit dem Lesen zu tun: Ein einzelner Buchstabe sähe auf einer Zeile verloren aus und wird nicht abgetrennt. „Ofen“ und „Abend“ bleiben deshalb ganz, auch wenn du A – bend klatschst.
 
-So, „Zu-cker“, schreibst du nur beim Trennen. Beim Sprechen hörst du das k auch in der ersten Silbe.
+**Merke: ch, sch und ck bleiben zusammen, und kein Buchstabe bleibt allein.**
 
 ### Übung
 
@@ -73,6 +79,18 @@ So, „Zu-cker“, schreibst du nur beim Trennen. Beim Sprechen hörst du das k 
 - Aufgabe `flasche` (unten)
 
 - Aufgabe `bleibt-gemischt` (unten)
+
+### Aufgabe kuchen
+
+- Aufgabe: Warum trennt man nicht zwischen c und h?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Das u in „Kuchen“ wird lang gesprochen. – Auch in „la-chen“ mit kurzem a bleibt ch zusammen.
+  - ✓ c und h stehen zusammen für einen einzigen Laut. – ch ist eine feste Buchstabengruppe.
+  - ✗ „Kuchen“ ist ein Nomen, Nomen trennt man anders. – Die Wortart spielt beim Trennen keine Rolle.
+- Lösung: c und h stehen zusammen für einen einzigen Laut.
+- Erklärung: Zwei Buchstaben können zusammen ein Laut sein.
+- Link: [../?via=tutor#kuchen](../?via=tutor#kuchen)
 
 ### Aufgabe bleibt-start
 
@@ -183,8 +201,8 @@ So, „Zu-cker“, schreibst du nur beim Trennen. Beim Sprechen hörst du das k 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Kü-che – ch bleibt zusammen: Das ist richtig.
-  - ✓ Büc-her – Hier wird ch zerrissen. Richtig ist Bü-cher.
   - ✗ Fla-sche – sch bleibt zusammen: Das ist richtig.
+  - ✓ Büc-her – Hier wird ch zerrissen. Richtig ist Bü-cher.
 - Lösung: Büc-her
 - Erklärung: ch, sch und ck zerreißt du nicht.
 - Link: [../?via=tutor#flasche](../?via=tutor#flasche)

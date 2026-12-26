@@ -48,24 +48,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Am Zeilenende zwischen zwei Silben trennen.
 
-### Probier es aus
+Du kannst Wörter in Silben teilen. Das brauchst du, wenn du ein Plakat beschriftest und die Zeile mitten in einem Wort endet. Dann setzt du einen Trennstrich, aber nicht irgendwo.
 
-Du weißt schon: Jede Silbe hat einen Bogen. Wenn die Zeile zu Ende ist, darfst du zwischen zwei Bögen einen Trennstrich setzen. Probier es: Tippe den Buchstaben an, **hinter** dem du trennst.
+### Vier Striche auf einem Plakat
+
+Auf einem Plakat für den Schulgarten (ausgedacht) wurde viermal richtig getrennt: **Na-se**, **Kin-der**, **Gar-ten**, **Fens-ter**.
+
+- Aufgabe `vier-striche` (unten)
+
+Probier es: Tippe den Buchstaben an, **hinter** dem du trennst.
 
 - Aufgabe `trennen-start` (unten)
 
-### Die Regel
+### Der letzte Konsonant geht mit
 
-Du trennst, wie du in Silben sprichst.
+Getrennt wird zwischen zwei Silben, also zwischen zwei Bögen. In „Na-se“ steht zwischen den Vokalen nur ein Konsonant, das s. Er kommt auf die neue Zeile. In „Fens-ter“ stehen dort drei, n, s und t. Dann kommt nur der letzte mit.
 
-- Steht **ein** Konsonant zwischen zwei Vokalen, kommt er auf die neue Zeile: **Ho-se**, **Re-gen**.
-- Stehen **mehrere** Konsonanten dazwischen, kommt nur der **letzte** auf die neue Zeile: **Wes-pe**, **Kat-ze**, **Was-ser**.
+Das gilt auch, wenn du beim Sprechen bloß einen Laut hörst: Aus „Katze“ wird Kat-ze, aus „Wasser“ Was-ser. Trennen heißt nicht neu schreiben, kein Buchstabe fällt weg und keiner kommt dazu.
 
-Bei „Katze“ und „Wasser“ klingt in der Silbe nur ein Konsonant. Beim Trennen stehen die beiden Buchstaben trotzdem auf zwei Zeilen.
-
-**Merke: Kurz gemerkt**
-
-Trennen heißt nicht neu schreiben: Kein Buchstabe fällt weg und keiner kommt dazu.
+**Merke: Nur der letzte Konsonant kommt auf die neue Zeile.**
 
 ### Übung
 
@@ -78,6 +79,18 @@ Trennen heißt nicht neu schreiben: Kein Buchstabe fällt weg und keiner kommt d
 - Aufgabe `trennen-zeile` (unten)
 
 - Aufgabe `paare` (unten)
+
+### Aufgabe vier-striche
+
+- Aufgabe: Was ist bei allen vier Trennungen gleich?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Vor dem Strich steht am Ende immer ein Vokal. – „Kin“ endet mit n, „Gar“ mit r.
+  - ✓ Die neue Zeile beginnt mit genau einem Konsonanten. – s, d, t, t: immer genau einer.
+  - ✗ Vor dem Strich stehen in allen vier Fällen genau zwei Buchstaben. – „Gar“ hat drei, „Fens“ hat vier.
+- Lösung: Die neue Zeile beginnt mit genau einem Konsonanten.
+- Erklärung: Die neue Zeile beginnt hier jedes Mal mit einem Konsonanten.
+- Link: [../?via=tutor#vier-striche](../?via=tutor#vier-striche)
 
 ### Aufgabe trennen-start
 
@@ -110,8 +123,8 @@ Trennen heißt nicht neu schreiben: Kein Buchstabe fällt weg und keiner kommt d
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ka-sten – Nur der letzte Konsonant kommt auf die neue Zeile. Das s bleibt oben.
-  - ✓ Kas-ten – s und t stehen zwischen den Vokalen. Nur t kommt auf die neue Zeile.
   - ✗ Kast-en – Bei mehreren Konsonanten beginnt die neue Zeile mit dem letzten von ihnen.
+  - ✓ Kas-ten – s und t stehen zwischen den Vokalen. Nur t kommt auf die neue Zeile.
 - Lösung: Kas-ten
 - Erklärung: Bei mehreren Konsonanten kommt nur der letzte auf die neue Zeile.
 - Link: [../?via=tutor#wespe](../?via=tutor#wespe)
@@ -161,10 +174,14 @@ Trennen heißt nicht neu schreiben: Kein Buchstabe fällt weg und keiner kommt d
 
 ### Aufgabe doppelt
 
-- Aufgabe: In „Sonne“ darfst du zwischen den beiden n trennen.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: n und n stehen zwischen den Vokalen. Eines bleibt oben, eines geht auf die neue Zeile: Son-ne.
+- Aufgabe: Mia trennt „Sonne“ so: „Son-e“. Was ist passiert?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ein n ist verloren gegangen, denn eines gehört oben hin und eines unten. – Richtig ist Son-ne.
+  - ✗ Nichts ist passiert, denn man hört in „Sonne“ auch nur ein einziges n. – Beim Trennen bleiben alle Buchstaben erhalten.
+  - ✗ Der Strich sitzt falsch, denn beide n gehören zusammen auf die neue Zeile. – Von zwei Konsonanten kommt nur der letzte auf die neue Zeile.
+- Lösung: Ein n ist verloren gegangen, denn eines gehört oben hin und eines unten.
+- Erklärung: Beim Trennen fällt kein Buchstabe weg.
 - Link: [../?via=tutor#doppelt](../?via=tutor#doppelt)
 
 ### Aufgabe trennen-zeile

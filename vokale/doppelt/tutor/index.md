@@ -48,33 +48,49 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Nach kurzem Vokal und nur einem hörbaren Konsonanten verdoppeln.
 
-### Probier es aus
+Du kannst jetzt hören, ob ein Vokal kurz ist. Das brauchst du, wenn du „Ich komme später“ tippst: Mit nur einem m stünde da ein falsches Wort.
 
-In **Sonne** hörst du ein kurzes o und dann ein n. Wie viele n schreibst du? Schreib die fehlenden Buchstaben in die Lücke.
+### Zwei Gruppen
+
+Gruppe 1: **Sonne, Wetter, kommen**. Gruppe 2: **Wolke, Winter, Lampe**. In allen sechs Wörtern ist der betonte Vokal kurz. Trotzdem steht nur in Gruppe 1 ein Buchstabe doppelt.
+
+- Aufgabe `zwei-gruppen` (unten)
+
+Ergänze jetzt die Lücke im Wort unten.
 
 - Aufgabe `doppelt-start` (unten)
 
-### Zwei Buchstaben, ein Laut
+### Nur ein Konsonant? Dann zwei Buchstaben
 
-Ist der betonte Vokal **kurz** und folgt **nur ein** Konsonant, schreibst du ihn meist **doppelt**: So**nn**e, We**tt**er, ko**mm**en.
+Nach einem kurzen Vokal stehen in der Schreibung meist zwei Konsonanten. In „Wolke“ sind sie schon da, l und k. In „Sonne“ hörst du nur ein n, darum schreibst du es doppelt: So**nn**e, We**tt**er, ko**mm**en. Beim Sprechen gehört dieses n zu beiden Silben, beim Trennen steht eines oben und eines unten. Die doppelten Buchstaben bleiben im Stamm auch dann, wenn noch etwas folgt: kommen, du kommst.
 
-**ch**, **sch** und **ng** verdoppelst du nie (lachen, Tasche, singen). Auch manche kurze Wörter bleiben einfach: mit, bis, was, Bus.
+Nach einem langen Vokal wie in „Rose“ bleibt der Konsonant einfach. **ch**, **sch** und **ng** verdoppelst du nie (lachen, Tasche, singen), und manche kurzen Wörter bleiben einfach: mit, bis, was, Bus.
 
-Folgen schon **zwei verschiedene** Konsonanten, verdoppelst du nicht: Win-ter, Lam-pe.
-
-Nach einem **langen** Vokal verdoppelst du nicht: Ro-se, Blu-me.
-
-**Beim Sprechen** gehört der Konsonant zu beiden Silben, als Gelenk: Son-ne klingt mit einem n in der Mitte. **Beim Trennen** steht ein n oben und eines unten.
+**Merke: Folgt auf den kurzen Vokal nur ein hörbarer Konsonant, schreib ihn doppelt.**
 
 ### Übung
 
 - Aufgabe `welle` (unten)
+
+- Aufgabe `rennst` (unten)
 
 - Aufgabe `doppelt-ueben` (unten)
 
 - Aufgabe `nicht-doppelt` (unten)
 
 - Aufgabe `doppelt-gemischt` (unten)
+
+### Aufgabe zwei-gruppen
+
+- Aufgabe: Was ist in Gruppe 2 anders?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Wörter in Gruppe 2 haben weniger Silben als die in Gruppe 1. – Alle sechs Wörter haben zwei Silben.
+  - ✗ Der Vokal in Gruppe 2 ist in Wahrheit lang. – Sprich „Wolke“ und „Lampe“: Der Vokal ist kurz.
+  - ✓ Nach dem Vokal stehen schon zwei verschiedene Konsonanten. – lk, nt, mp. In Gruppe 1 ist nur ein Konsonant zu hören.
+- Lösung: Nach dem Vokal stehen schon zwei verschiedene Konsonanten.
+- Erklärung: Entscheidend ist, wie viele verschiedene Konsonanten auf den kurzen Vokal folgen.
+- Link: [../?via=tutor#zwei-gruppen](../?via=tutor#zwei-gruppen)
 
 ### Aufgabe doppelt-start
 
@@ -106,12 +122,24 @@ Nach einem **langen** Vokal verdoppelst du nicht: Ro-se, Blu-me.
 - Aufgabe: Warum schreibst du „Welle“ mit zwei l?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Weil nach dem kurzen e nur ein l zu hören ist. – Kurzer Vokal und ein Konsonant: Du verdoppelst ihn.
   - ✗ Weil das Wort aus zwei Silben besteht. – „Held“ und „Wolke“ zeigen: Die Silbenzahl spielt keine Rolle.
   - ✗ Weil nach einem e immer zwei l stehen. – „Held“ hat nach e ein l und dann ein d.
-  - ✓ Weil nach dem kurzen e nur ein l zu hören ist. – Kurzer Vokal und ein Konsonant: Du verdoppelst ihn.
 - Lösung: Weil nach dem kurzen e nur ein l zu hören ist.
 - Erklärung: Kurzer Vokal und ein Konsonant danach.
 - Link: [../?via=tutor#welle](../?via=tutor#welle)
+
+### Aufgabe rennst
+
+- Aufgabe: Warum schreibst du „du rennst“ mit nn, obwohl nach dem e mehrere Konsonanten stehen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Weil vor einem st jeder Konsonant doppelt steht. – „du lernst“ hat nur ein n.
+  - ✓ Weil der Stamm von „rennen“ schon nn hat. – Der Stamm behält seine Schreibung.
+  - ✗ Weil das e in diesem Wort lang gesprochen wird. – Das e ist kurz.
+- Lösung: Weil der Stamm von „rennen“ schon nn hat.
+- Erklärung: Frag nach dem längeren, verwandten Wort.
+- Link: [../?via=tutor#rennst](../?via=tutor#rennst)
 
 ### Aufgabe doppelt-ueben
 
@@ -196,7 +224,7 @@ Nach einem **langen** Vokal verdoppelst du nicht: Ro-se, Blu-me.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Wo▯ke – Wolke: Nach o stehen l und k, also wird nicht verdoppelt.
-  - ✗ Ha▯er – Hammer: kurzes a, ein m zu hören.
+  - ✗ Hi▯el – Himmel: kurzes i, ein m zu hören.
   - ✓ Ho▯e – Hose: Das o ist lang.
   - ✗ Ze▯el – Zettel: kurzes e, ein t zu hören.
   - ✓ Pi▯sel – Pinsel: n und s sind schon zwei Konsonanten.

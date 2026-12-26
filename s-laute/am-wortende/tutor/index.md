@@ -48,25 +48,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Am Wortende zischt jedes s: Verlängern zeigt, ob s, ss oder ß.
 
-### Probier es aus
+Du schreibst eine Karte aus dem Urlaub: „Viele Grüße, unser Haus am See ist toll.“ Am Ende von „Haus“ hörst du nicht, welches s dort steht. Zwischen zwei Vokalen ging das noch, am Wortende hilft ein Trick.
 
-**Haus**, **Fluss** und **Fuß** enden alle mit einem zischenden Laut. Am Ende hörst du keinen Unterschied. Was hilft? Schau auf die längere Form.
+### Haus, Fluss, Fuß
+
+Am Ende klingen **Haus**, **Fluss** und **Fuß** gleich: Es zischt. Geschrieben werden sie dreimal verschieden.
+
+- Aufgabe `haus-fluss-fuss` (unten)
+
+Probier es. Unter der Lücke kannst du eine längere Form zum Vergleich aufklappen.
 
 - Aufgabe `ende-start` (unten)
 
-### Verlängern
+### Erst verlängern
 
-Bilde eine längere Form (Mehrzahl oder mit -er): **Haus – Häuser**, **Fluss – Flüsse**, **Fuß – Füße**.
+In der längeren Form rutscht der s-Laut zwischen zwei Vokale, und du kannst wieder deine zwei Fragen stellen. In „Häu-ser“ summt er, also Hau**s**. In „Flüs-se“ zischt er nach kurzem ü, also Flu**ss**. In „Fü-ße“ zischt er nach langem ü, also Fu**ß**. Genauso gehören hei**ß**er und hei**ß** zusammen.
 
-Dann entscheidest du wie vorher:
+Ein paar Wörter merkst du dir mit nur einem s: **bis**, **was**, **das**, **Bus** und die Nachsilbe **-nis** (Zeugni**s**, obwohl es „Zeugnisse“ heißt).
 
-- Summt es in der langen Form, schreibst du **s**: Häu**s**er → Hau**s**.
-- Zischt es und der Vokal ist kurz: **ss**: Flü**ss**e → Flu**ss**.
-- Zischt es nach langem Vokal oder Zwielaut: **ß**: Fü**ß**e → Fu**ß**, hei**ß**er → hei**ß**.
-
-**Merke: Merkkasten**
-
-Ein paar kurze Wörter enden nur auf **s**: **bis**, **was**, **Bus**, **das**. Auch die Nachsilbe **-nis** hat nur ein s: Zeugni**s**.
+**Merke: Am Wortende erst verlängern, dann entscheiden.**
 
 ### Übung
 
@@ -79,6 +79,18 @@ Ein paar kurze Wörter enden nur auf **s**: **bis**, **was**, **Bus**, **das**. 
 - Aufgabe `bis` (unten)
 
 - Aufgabe `ende-gemischt` (unten)
+
+### Aufgabe haus-fluss-fuss
+
+- Aufgabe: Wie findest du heraus, welches s gemeint ist?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ich spreche das Wortende besonders deutlich. – Am Ende zischt es immer, auch bei deutlichem Sprechen.
+  - ✓ Ich bilde eine längere Form wie „Häuser“ oder „Füße“. – Dann steht der s-Laut zwischen Vokalen, und du hörst mehr.
+  - ✗ Ich zähle die Buchstaben, die im Wort vor dem s-Laut stehen. – Die Zahl der Buchstaben sagt nichts über das s.
+- Lösung: Ich bilde eine längere Form wie „Häuser“ oder „Füße“.
+- Erklärung: Die längere Form verrät, was am Ende versteckt ist.
+- Link: [../?via=tutor#haus-fluss-fuss](../?via=tutor#haus-fluss-fuss)
 
 ### Aufgabe ende-start
 
@@ -107,9 +119,9 @@ Ein paar kurze Wörter enden nur auf **s**: **bis**, **was**, **Bus**, **das**. 
 - Aufgabe: Warum schreibst du „Glas“ mit s?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Weil das s in „Gläser“ summt. – Die lange Form zeigt es.
   - ✗ Weil der Vokal kurz ist. – Das a ist lang.
   - ✗ Weil man am Ende immer s schreibt. – „Fuß“ endet nicht auf s.
+  - ✓ Weil das s in „Gläser“ summt. – Die lange Form zeigt es.
 - Lösung: Weil das s in „Gläser“ summt.
 - Erklärung: Verlängern, dann hinhören.
 - Link: [../?via=tutor#glas](../?via=tutor#glas)
@@ -151,10 +163,14 @@ Ein paar kurze Wörter enden nur auf **s**: **bis**, **was**, **Bus**, **das**. 
 
 ### Aufgabe bis
 
-- Aufgabe: Du schreibst „bis“ mit einem s.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: „bis“ ist ein Merkwort.
+- Aufgabe: Tom verlängert „Bus“ zu „Busse“ und schreibt darum „Buss“. Was stimmt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Tom hat recht, die längere Form entscheidet immer. – Bei wenigen Wörtern steht am Ende trotzdem nur ein s.
+  - ✓ „Bus“ ist eine Ausnahme und hat am Ende nur ein s. – Wie bei „bis“ und „was“ merkst du dir die Schreibung.
+  - ✗ Richtig ist „Buß“, weil am Ende oft ein ß steht. – Das u in „Bus“ ist kurz, ß passt nicht.
+- Lösung: „Bus“ ist eine Ausnahme und hat am Ende nur ein s.
+- Erklärung: Ein paar kurze Wörter muss man sich merken.
 - Link: [../?via=tutor#bis](../?via=tutor#bis)
 
 ### Aufgabe ende-gemischt

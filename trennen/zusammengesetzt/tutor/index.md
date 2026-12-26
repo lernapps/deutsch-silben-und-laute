@@ -48,19 +48,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Bei Zusammensetzungen und Vorsilben zuerst an der Naht trennen.
 
-### Probier es aus
+Bisher hast du nach Silben getrennt. Bei langen Wörtern aus mehreren Wörtern kann ein Strich an der falschen Stelle die Leser aber in die Irre führen, etwa auf einem Schild im Gartenmarkt.
 
-„Haustür“ besteht aus „Haus“ und „Tür“. Wo trennst du? Und wo bei „Freibad“?
+### Blumento-Pferde?
+
+Auf einem Schild (ausgedacht) wird mitten im Wort die Zeile gewechselt:
+
+„Neu im Angebot: Blumento-
+
+pferde“
+
+Wer das liest, sucht Pferde. Gemeint ist Erde für Blumentöpfe.
+
+- Aufgabe `blumentopf` (unten)
+
+„Haustür“ besteht aus „Haus“ und „Tür“. Wo trennst du? Probier es mit den Wörtern unten.
 
 - Aufgabe `naht-start` (unten)
 
 ### Zuerst die Naht suchen
 
-Ist ein Wort aus zwei Wörtern gebaut, trennst du an der **Naht** zwischen ihnen: **Haus-tür**, **Schul-hof**, **Baum-haus**.
+„Blumentopferde“ ist aus „Blumentopf“ und „Erde“ gebaut. Wo zwei Wörter aneinanderstoßen, liegt die **Naht**, und dort trennst du: Blumentopf-erde, Haus-tür, Schul-hof. So bleiben beim Lesen beide Wörter ganz. Auch hinter einer Vorsilbe wie be-, ent-, er- oder auf- liegt eine Naht: ent-kom-men, ver-eisen, nicht ve-reisen.
 
-Auch hinter einer **Vorsilbe** (zum Beispiel be-, ent-, er-, auf-) darfst du trennen: **ent-kom-men**, **ver-eisen**. Die Naht gewinnt: Du trennst „vereisen“ nicht als „ve-reisen“.
+Hat ein Teil selbst mehrere Silben, darfst du ihn nach den bekannten Regeln weiter trennen: Haus-meis-ter.
 
-Erst wenn ein Teil selbst noch mehrere Silben hat, trennst du ihn nach den Regeln, die du kennst: **Haus-meis-ter**.
+**Merke: Erst die Naht suchen, dann die Silben.**
 
 - **Zusammensetzung**: Eine Zusammensetzung ist ein Wort aus zwei oder mehr Wörtern, zum Beispiel Haus + Tür.
 
@@ -80,9 +92,21 @@ Erst wenn ein Teil selbst noch mehrere Silben hat, trennst du ihn nach den Regel
 
 - Aufgabe `zeile-gemischt` (unten)
 
-### Ein Zettel mit Trennstrichen
+### Jonas’ Aushang
 
-- Aufgabe `trennzettel` (unten)
+- Aufgabe `aushang` (unten)
+
+### Aufgabe blumentopf
+
+- Aufgabe: Wo hätte der Strich besser gestanden?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Blumentop-ferde – So wird „Topf“ immer noch zerrissen.
+  - ✗ Blumentopfe-rde – Auch so wird „Erde“ zerrissen, und niemand liest es richtig.
+  - ✓ Blumentopf-erde – Beide Teile bleiben erkennbar: Blumentopf und Erde.
+- Lösung: Blumentopf-erde
+- Erklärung: Die Teile eines zusammengesetzten Wortes sollen erkennbar bleiben.
+- Link: [../?via=tutor#blumentopf](../?via=tutor#blumentopf)
 
 ### Aufgabe naht-start
 
@@ -113,8 +137,8 @@ Erst wenn ein Teil selbst noch mehrere Silben hat, trennst du ihn nach den Regel
 - Aufgabe: Auf einem Schild steht am Zeilenende „un-echt“. Warum steht der Strich dort?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Weil hinter der Vorsilbe „un“ die Naht ist. – un + echt: An der Naht trennst du zuerst.
   - ✗ Weil c und h nie in der ersten Silbe stehen. – In „Dach“ stehen c und h in derselben Silbe wie das a.
+  - ✓ Weil hinter der Vorsilbe „un“ die Naht ist. – un + echt: An der Naht trennst du zuerst.
   - ✗ Weil man nach jedem n trennt. – Das stimmt nicht: Bei „Tante“ trennst du Tan-te, und bei „Sonne“ zwischen den beiden n.
 - Lösung: Weil hinter der Vorsilbe „un“ die Naht ist.
 - Erklärung: Die Naht zwischen Vorsilbe und Stamm gewinnt.
@@ -226,10 +250,10 @@ Erst wenn ein Teil selbst noch mehrere Silben hat, trennst du ihn nach den Regel
 
 ### Aufgabe stellen-zahl
 
-- Aufgabe: Wie viele Trennstellen hat „Schultasche“?
+- Aufgabe: Wie viele Trennstellen hat „Schulranzen“?
 - Antwortformat: eine Zahl eintippen
 - Lösung: 2
-- Erklärung: Schul-ta-sche: eine an der Naht, eine in „Tasche“.
+- Erklärung: Schul-ran-zen: eine an der Naht, eine in „Ranzen“.
 - Typische Fehler und was die App sagt:
   - 1: Sieh dir auch den zweiten Teil an: Er hat zwei Silben.
 - Link: [../?via=tutor#stellen-zahl](../?via=tutor#stellen-zahl)
@@ -311,15 +335,15 @@ Erst wenn ein Teil selbst noch mehrere Silben hat, trennst du ihn nach den Regel
   - Nr. 66: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Am Ende der Zeile steht Sonnenblume. → Lösung: Son-nen-blu-me
   - Nr. 67: Die Zeile ist zu Ende. Setz einen Trennstrich in das fette Wort. Auf dem Zettel steht das Wort lachen. → Lösung: la-chen
 
-### Aufgabe trennzettel
+### Aufgabe aushang
 
-- Aufgabe: Schreib zwei Sätze mit mindestens vier langen Wörtern. Trenne vier davon mit Trennstrich. Mindestens eines soll eine Zusammensetzung sein, eines soll **ch**, **sch** oder **ck** haben.
+- Aufgabe: Jonas (ausgedacht) hat einen Aushang für den Kuchenbasar getippt und viermal am Zeilenende getrennt. Der Schrägstrich / zeigt, wo die neue Zeile beginnt: 1. Alles kommt frisch aus der Bäc-/kerei. 2. Am Nachmittag ist Fußb-/all. 3. Bitte füttert nicht den E-/sel im Schulgarten. 4. Die Kasse steht neben dem Blumen-/strauß. Prüfe alle vier Stellen. Schreib Jonas zu jeder, ob man so trennen darf. Wenn nicht: Wie geht es richtig, und warum?
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Jeder Trennstrich steht zwischen zwei Sprechsilben. Quelle: [/trennen/zwischen-den-boegen/#regel](../../../trennen/zwischen-den-boegen/#regel)
-  - P2 (Inhalt) ch, sch und ck sind nicht zerrissen und kein Buchstabe steht allein. Quelle: [/trennen/zusammen-bleiben/#regel](../../../trennen/zusammen-bleiben/#regel)
-  - P3 (Inhalt) Zusammensetzungen sind an der Naht getrennt. Quelle: [/trennen/zusammengesetzt/#regel](../../../trennen/zusammengesetzt/#regel)
-  - P4 (Form) Deine Sätze beginnen groß und enden mit einem Satzzeichen.
-- Musterantwort: So kann es aussehen: Im Baum-haus backen wir Ku-chen. Die Schne-cke kriecht durch den Schul-hof.
+  - P1 (Inhalt) 1 ist falsch: ck bleibt zusammen, richtig ist Bä-ckerei. Quelle: [/trennen/zusammen-bleiben/#regel](../../../trennen/zusammen-bleiben/#regel)
+  - P2 (Inhalt) 2 ist falsch: Die Naht liegt zwischen „Fuß“ und „ball“, also Fuß-ball. Quelle: [/trennen/zusammengesetzt/#regel](../../../trennen/zusammengesetzt/#regel)
+  - P3 (Inhalt) 3 ist falsch: Ein einzelner Buchstabe bleibt nicht allein, „Esel“ bleibt ganz. Quelle: [/trennen/zusammen-bleiben/#regel](../../../trennen/zusammen-bleiben/#regel)
+  - P4 (Inhalt) 4 ist erlaubt: Getrennt ist an der Naht zwischen „Blumen“ und „strauß“. Quelle: [/trennen/zusammengesetzt/#regel](../../../trennen/zusammengesetzt/#regel)
+- Musterantwort: „Lieber Jonas, bei 1 darfst du ck nicht zerreißen: **Bä-ckerei**. Bei 2 trennst du an der Naht: **Fuß-ball**. Bei 3 darf das E nicht allein stehen, **Esel** bleibt ganz. 4 ist erlaubt: **Blumen-strauß** ist an der Naht getrennt.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#trennzettel](../?via=tutor#trennzettel)
+- Link: [../?via=tutor#aushang](../?via=tutor#aushang)

@@ -48,20 +48,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Silben und Bausteine vergleichen und beim Schreiben nutzen.
 
-### Probier es aus
+Jetzt kennst du zwei Zerlegungen: Silben zum Sprechen und Bausteine mit Bedeutung. Die zweite hilft dir beim Schreiben, wenn du einen Buchstaben nicht hören kannst, schon in einer kurzen Nachricht über deinen Hund.
 
-Zerlege das Wort in **Silben** und merk dir, wo die Grenzen liegen. Darunter erfährst du, ob die Bausteine an denselben Stellen getrennt sind.
+### Sam hat genau hingehört
+
+Sam schreibt einer Freundin (ausgedacht): „Mein **Hunt** bellt.“ Sam sagt: „Ich habe genau hingehört. Am Ende ist ein t.“ Gehört hat Sam richtig, geschrieben ist es trotzdem falsch.
+
+- Aufgabe `sam-hunt` (unten)
+
+In „Hun – de“ liegt die Silbengrenze vor dem d, obwohl der Stamm „Hund“ heißt. Zerlege das Wort unten in Silben. Überleg dabei, ob die Grenzen der Bausteine an denselben Stellen lägen.
 
 - Aufgabe `silben-vergleich` (unten)
 
 ### Oben sprechen, unten schreiben
 
-Silben hörst du beim Sprechen. Bausteine zeigen dir, wie ein Wort gebaut ist. Oft liegen die Grenzen an verschiedenen Stellen: Silben **Kin – der**, Bausteine **Kind – er**.
+Am Ende von „Hund“ klingt das d wie t. In „Hunde“ beginnt es eine neue Silbe, Hun – de, und du hörst es. Der **Stamm** „Hund“ schreibt sich in allen verwandten Wörtern gleich (nur a, o, u und au können zu ä, ö, ü und äu werden), deshalb gilt das d auch ohne das e. Silben und Bausteine schneiden hier verschieden: Gesprochen heißt es Hun – de, gebaut ist es aus „Hund“ und „e“.
 
-Bausteine helfen beim Schreiben:
+Auch die Vorsilben **ver-** und **vor-** schreibst du immer gleich, mit **v**, obwohl du ein f hörst.
 
-- **ver-** und **vor-** schreibt man immer mit **v**.
-- Der **Stamm** behält seine Schreibung: Kind – Kinder – kindlich. Darum schreibst du „Kind“ mit d, auch wenn du am Ende ein t hörst.
+**Merke: Der Stamm behält seine Schreibung.**
 
 Interaktiv: Kinder: Silben Kin – der, Bausteine Kind (Stamm) und er (Endung). verkaufen: Silben ver – kau – fen, Bausteine ver (Vorsilbe), kauf (Stamm), en (Endung).
 
@@ -71,17 +76,27 @@ Interaktiv: Kinder: Silben Kin – der, Bausteine Kind (Stamm) und er (Endung). 
 
 - Aufgabe `grenzen-vergleich` (unten)
 
-- Aufgabe `art-zuordnen` (unten)
-
-- Aufgabe `ver-v` (unten)
+- Aufgabe `vogel-v` (unten)
 
 - Aufgabe `bausteine-gemischt` (unten)
 
 - Aufgabe `kind-d` (unten)
 
-### Dein eigenes Wort
+### Neles Nachricht
 
-- Aufgabe `eigene-woerter` (unten)
+- Aufgabe `nele-nachricht` (unten)
+
+### Aufgabe sam-hunt
+
+- Aufgabe: Was kann Sam tun, um den richtigen Buchstaben zu hören?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Das Wort sehr laut und sehr langsam sprechen. – Am Wortende klingt d auch dann wie t.
+  - ✓ Das Wort verlängern und „Hunde“ sagen. – In „Hun – de“ beginnt der Laut eine neue Silbe, und du hörst d.
+  - ✗ Eine Vorsilbe davorsetzen und das neue Wort sprechen. – Eine Vorsilbe ändert nichts am Wortende.
+- Lösung: Das Wort verlängern und „Hunde“ sagen.
+- Erklärung: Die längere Form macht den Laut hörbar.
+- Link: [../?via=tutor#sam-hunt](../?via=tutor#sam-hunt)
 
 ### Aufgabe silben-vergleich
 
@@ -119,7 +134,7 @@ Interaktiv: Kinder: Silben Kin – der, Bausteine Kind (Stamm) und er (Endung). 
 
 ### Aufgabe kinder-grenze
 
-- Aufgabe: Ina zerlegt „Häuser“ in die Bausteine „Häu – ser“. Was hat sie verwechselt?
+- Aufgabe: Ina zerlegt „Häuser“ in die Bausteine „Häu – ser“. Was ist daran falsch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Häuser“ hat gar keine Bausteine. – Das Wort hat den Stamm „Häus“ (wie in „Haus“) und die Endung „er“.
@@ -142,21 +157,17 @@ Interaktiv: Kinder: Silben Kin – der, Bausteine Kind (Stamm) und er (Endung). 
 - Erklärung: Sprich die Silben und vergleiche mit den Bausteinen.
 - Link: [../?via=tutor#grenzen-vergleich](../?via=tutor#grenzen-vergleich)
 
-### Aufgabe art-zuordnen
+### Aufgabe vogel-v
 
-- Aufgabe: Ordne jedem Teil seine Art zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: ver in verstehen – Vorsilbe; Freund in Freundschaft – Stamm; heit in Freiheit – Nachsilbe; st in du lachst – Endung
-- Erklärung: Vorsilbe davor, Stamm mit der Bedeutung, Nachsilbe und Endung dahinter.
-- Link: [../?via=tutor#art-zuordnen](../?via=tutor#art-zuordnen)
-
-### Aufgabe ver-v
-
-- Aufgabe: In „Verkehr“, „verlieren“ und „vergessen“ schreibst du den Anfang immer mit v.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: „ver“ ist eine Vorsilbe und wird immer mit v geschrieben, auch wenn es wie f klingt.
-- Link: [../?via=tutor#ver-v](../?via=tutor#ver-v)
+- Aufgabe: Ben erklärt: „‚Vogel‘ schreibt man mit V, weil die Vorsilbe ‚ver-‘ immer mit v beginnt.“ Was stimmt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Alles stimmt, denn „Vogel“ beginnt mit der Vorsilbe „ver-“. – In „Vogel“ steht kein „ver“.
+  - ✗ Nichts stimmt, denn eigentlich müsste man das Wort mit F am Anfang schreiben. – „Vogel“ ist richtig geschrieben.
+  - ✓ Das Wort ist richtig geschrieben, aber die Begründung passt nicht. – „Vogel“ hat keine Vorsilbe. Das V musst du dir merken.
+- Lösung: Das Wort ist richtig geschrieben, aber die Begründung passt nicht.
+- Erklärung: Die Regel zu ver- und vor- gilt nur, wenn wirklich eine Vorsilbe da ist.
+- Link: [../?via=tutor#vogel-v](../?via=tutor#vogel-v)
 
 ### Aufgabe bausteine-gemischt
 
@@ -194,25 +205,25 @@ Interaktiv: Kinder: Silben Kin – der, Bausteine Kind (Stamm) und er (Endung). 
 
 ### Aufgabe kind-d
 
-- Aufgabe: Warum schreibst du „Hund“ mit d, obwohl du am Ende ein t hörst?
+- Aufgabe: Warum schreibst du „Wald“ am Ende mit d?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Weil der Stamm seine Schreibung behält: „Hunde“ hat ein hörbares d. – Der Stamm „Hund“ bleibt gleich. In „Hunde“ hörst du das d.
-  - ✗ Weil es ein Merkwort ist, das man auswendig lernt. – Du kannst es prüfen: Verlängere das Wort zu „Hunde“, dann hörst du d.
-  - ✗ Weil nach n immer d steht. – Das stimmt nicht: „bunt“ und „Ente“ haben nach n ein t.
-- Lösung: Weil der Stamm seine Schreibung behält: „Hunde“ hat ein hörbares d.
-- Erklärung: Der Stamm behält seine Schreibung. Ein verwandtes, längeres Wort macht sie hörbar.
+  - ✓ In „Wälder“ hört man ein d, und der Stamm bleibt gleich. – Die längere Form zeigt den Buchstaben.
+  - ✗ Nach einem l steht am Wortende immer ein d. – „alt“ und „Zelt“ enden nach l auf t.
+  - ✗ Alle Nomen enden auf d, wenn man beim Sprechen am Schluss ein t hört. – „Zelt“ ist ein Nomen und endet auf t.
+- Lösung: In „Wälder“ hört man ein d, und der Stamm bleibt gleich.
+- Erklärung: Ein verwandtes, längeres Wort macht die Schreibung hörbar.
 - Link: [../?via=tutor#kind-d](../?via=tutor#kind-d)
 
-### Aufgabe eigene-woerter
+### Aufgabe nele-nachricht
 
-- Aufgabe: Wähl einen Stamm, zum Beispiel **spiel** oder **fahr**. Schreib drei Wörter mit diesem Stamm, eines davon mit Vorsilbe oder Nachsilbe. Zerlege jedes Wort zweimal: oben in Silben, unten in Bausteine.
+- Aufgabe: Nele (ausgedacht) schreibt dir: „In Kunst habe ich ein Bilt mit einem Berk gemalt. Es wurde sehr bunt. Danach durfte ich forlesen, und dann war entlich Pause. Ich habe alles so geschrieben, wie ich es höre. Was ist daran falsch?“ Antworte Nele. Finde die falsch geschriebenen Wörter, schreib sie richtig und erklär, wie sie die Schreibung herausfinden kann. Ein Wort mit t am Ende ist richtig: Sag ihr auch, welches und warum.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) In jedem Wort steckt derselbe Stamm. Quelle: [/silben-und-wortbausteine/bausteine/#regel](../../../silben-und-wortbausteine/bausteine/#regel)
-  - P2 (Inhalt) Jede Silbe hat genau einen Kern. Quelle: [/silben-und-wortbausteine/boegen/#regel](../../../silben-und-wortbausteine/boegen/#regel)
-  - P3 (Inhalt) Bei mindestens einem Wort liegen Silben- und Bausteingrenzen verschieden. Quelle: [/silben-und-wortbausteine/silben-und-bausteine/#regel](../../../silben-und-wortbausteine/silben-und-bausteine/#regel)
-  - P4 (Form) Du hast die Wörter richtig abgeschrieben, Nomen groß.
-- Musterantwort: So kann es aussehen: - spielen: Silben spie – len, Bausteine spiel – en - Spieler: Silben Spie – ler, Bausteine Spiel – er - verspielt: Silben ver – spielt, Bausteine ver – spiel – t
+  - P1 (Inhalt) „Bild“ mit d (Bilder) und „Berg“ mit g (Berge): In der längeren Form hört man den Buchstaben. Quelle: [/silben-und-wortbausteine/silben-und-bausteine/#regel](../../../silben-und-wortbausteine/silben-und-bausteine/#regel)
+  - P2 (Inhalt) „vorlesen“ mit v: „vor“ ist eine Vorsilbe und wird immer mit v geschrieben. Quelle: [/silben-und-wortbausteine/silben-und-bausteine/#regel](../../../silben-und-wortbausteine/silben-und-bausteine/#regel)
+  - P3 (Inhalt) „endlich“ mit d: Der Stamm steckt in „Ende“, dahinter steht die Nachsilbe „lich“. Quelle: [/silben-und-wortbausteine/bausteine/#regel](../../../silben-und-wortbausteine/bausteine/#regel)
+  - P4 (Inhalt) „bunt“ ist richtig: In „bunte“ hört man ein t. Quelle: [/silben-und-wortbausteine/silben-und-bausteine/#regel](../../../silben-und-wortbausteine/silben-und-bausteine/#regel)
+- Musterantwort: „Liebe Nele, Hören allein reicht nicht. Verlängere: **Bild** wegen ‚Bilder‘, **Berg** wegen ‚Berge‘. **vorlesen** hat die Vorsilbe ‚vor‘, immer mit v. In **endlich** steckt ‚Ende‘, dahinter kommt ‚lich‘. **bunt** ist richtig, denn in ‚bunte‘ hörst du ein t.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#eigene-woerter](../?via=tutor#eigene-woerter)
+- Link: [../?via=tutor#nele-nachricht](../?via=tutor#nele-nachricht)

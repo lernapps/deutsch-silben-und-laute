@@ -48,26 +48,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die betonte Silbe prüfen: offen oder geschlossen, Vokal lang oder kurz.
 
-### Probier es aus
+Beim Trennen hast du auf Silben geachtet. Jetzt brauchst du sie zum Schreiben. Wenn du jemandem schreibst, dass der Ofen offen ist, müssen die beiden Wörter verschieden aussehen. Sie klingen auch verschieden: Das o ist einmal lang und einmal kurz.
 
-Sprich **Ofen** und **offen** laut. Das o klingt nicht gleich. Schau bei den Wörtern unten auf den dicken Bogen und entscheide. „Offen“ heißt: Die Silbe endet mit dem Vokal. „Geschlossen“ heißt: Danach kommt noch ein Konsonant.
+### Rate oder Ratte?
+
+Sprich **Ra – te** (ein Teil eines Geldbetrags) und **Rat – te**. Hör auf das a und schau, wo die erste Silbe endet.
+
+- Aufgabe `rate-ratte` (unten)
+
+Schau bei den Wörtern unten auf den dicken Bogen. „Offen“ heißt: Die Silbe endet mit dem Vokal. „Geschlossen“ heißt: Danach kommt noch ein Konsonant.
 
 - Aufgabe `laenge-start` (unten)
 
 ### Offen oder geschlossen
 
-Die **betonte Silbe** ist die, die du lauter sprichst.
+In „Ra – te“ endet die betonte Silbe mit dem Vokal. Sie ist **offen**, und das a ist lang. Bei „Rat – te“ steht nach dem a noch ein Konsonant in derselben Silbe. Sie ist **geschlossen**, und das a ist kurz, wie in Kan-te oder Win-ter. Das t in „Ratte“ gehört zu beiden Silben. Darum greifen die Bögen in solchen Wörtern ineinander.
 
-- Endet sie mit dem Vokal, ist sie **offen**. Der Vokal ist dann **meist lang**: **Ha**-se, **O**-fen, **Re**-gen.
-- Folgt nach dem Vokal noch ein Konsonant in dieser Silbe, ist sie **geschlossen**. Der Vokal ist dann **meist kurz**: **Kan**-te, **Win**-ter, **Fens**-ter.
+Die Regel gilt meist, nicht immer: „Mond“ und „Wüs-te“ haben trotz geschlossener Silbe einen langen Vokal. Solche Wörter prägst du dir ein. Bei ch und sch ist es anders: Die Buchstaben bleiben zusammen, darum sieht die erste Silbe in „la-chen“ und „Ta-sche“ offen aus, und der Vokal ist trotzdem kurz. Im Bild zeigt ein Strich den langen und ein Punkt den kurzen Vokal.
 
-Überlappen zwei Bögen, gehört ein Konsonant zu beiden Silben (Gelenk, wie in Sup-pe). Die erste Silbe ist dann geschlossen. Im Bild zeigt ein Strich einen langen und ein Punkt einen kurzen Vokal.
+**Merke: In offener Silbe ist der Vokal meist lang, in geschlossener meist kurz.**
 
 Interaktiv: Hase: Ha – se, betont Ha, offen, a lang (Strich). Kante: Kan – te, betont Kan, geschlossen, a kurz (Punkt).
-
-**Merke: Merkkasten: Die Regel heißt „meist“**
-
-Manchmal ist es anders: **Mond** und **Wüs**-te haben eine geschlossene Silbe und trotzdem einen langen Vokal. Bei **ch** und **sch** kann die Silbe offen aussehen, und der Vokal ist kurz: **la**-chen, **Ta**-sche. Solche Wörter prägst du dir ein.
 
 - **offene Silbe**: Eine offene Silbe endet mit einem Vokal, zum Beispiel Ha in Hase.
 
@@ -86,6 +87,18 @@ Manchmal ist es anders: **Mond** und **Wüs**-te haben eine geschlossene Silbe u
 - Aufgabe `mond` (unten)
 
 - Aufgabe `laenge-gemischt` (unten)
+
+### Aufgabe rate-ratte
+
+- Aufgabe: Was stimmt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ In „Rat – te“ endet die erste Silbe mit t, und das a ist lang. – Das a in „Ratte“ klingt kurz.
+  - ✓ In „Ra – te“ endet die erste Silbe mit a, und das a ist lang. – Bei „Ratte“ folgt dagegen noch ein t, und das a ist kurz.
+  - ✗ Das a klingt in beiden Wörtern gleich, nur die Schreibung ist anders. – Sprich beide noch einmal: Die Wörter klingen verschieden.
+- Lösung: In „Ra – te“ endet die erste Silbe mit a, und das a ist lang.
+- Erklärung: Wie die erste Silbe endet, hängt mit der Länge des Vokals zusammen.
+- Link: [../?via=tutor#rate-ratte](../?via=tutor#rate-ratte)
 
 ### Aufgabe laenge-start
 
@@ -216,9 +229,9 @@ Manchmal ist es anders: **Mond** und **Wüs**-te haben eine geschlossene Silbe u
 - Aufgabe: Welches Wort hat eine geschlossene betonte Silbe mit kurzem Vokal?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Lampe – Lam-pe: Nach dem a folgt noch ein m.
   - ✗ Rose – Ro-se endet in der ersten Silbe mit o.
   - ✗ Ufer – U-fer ist offen.
+  - ✓ Lampe – Lam-pe: Nach dem a folgt noch ein m.
 - Lösung: Lampe
 - Erklärung: Sprich die Silben einzeln.
 - Link: [../?via=tutor#stift](../?via=tutor#stift)
@@ -229,18 +242,22 @@ Manchmal ist es anders: **Mond** und **Wüs**-te haben eine geschlossene Silbe u
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Weil das Wort aus genau zwei Silben besteht. – „Wolke“ hat auch zwei Silben, das o ist kurz.
-  - ✗ Weil ein ü in jedem Wort lang gesprochen wird. – In „Hütte“ ist das ü kurz.
   - ✓ Weil die betonte Silbe „Tü“ offen ist. – Tü-te: Die erste Silbe endet mit dem Vokal.
+  - ✗ Weil ein ü in jedem Wort lang gesprochen wird. – In „Hütte“ ist das ü kurz.
 - Lösung: Weil die betonte Silbe „Tü“ offen ist.
 - Erklärung: Es zählt, wie die betonte Silbe endet.
 - Link: [../?via=tutor#tueten](../?via=tutor#tueten)
 
 ### Aufgabe mond
 
-- Aufgabe: Jeder betonte Vokal in einer geschlossenen Silbe ist kurz.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Meist, aber nicht immer: Mond und Wüste haben einen langen Vokal.
+- Aufgabe: Jan sagt: „‚Mond‘ endet auf zwei Konsonanten, also ist das o kurz.“ Was antwortest du?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Regel gilt nur meist, und „Mond“ hat trotzdem ein langes o. – Sprich das Wort: Das o ist lang. Solche Ausnahmen merkt man sich.
+  - ✗ Jan hat recht, denn in geschlossenen Silben ist jeder Vokal kurz. – Sprich „Mond“ laut: Das o ist lang.
+  - ✗ Die Silbe in „Mond“ ist offen, weil man das d am Ende kaum hört. – Nach dem o stehen n und d. Die Silbe ist geschlossen.
+- Lösung: Die Regel gilt nur meist, und „Mond“ hat trotzdem ein langes o.
+- Erklärung: „Meist“ heißt: Es gibt Ausnahmen, die man sich merkt.
 - Link: [../?via=tutor#mond](../?via=tutor#mond)
 
 ### Aufgabe laenge-gemischt
