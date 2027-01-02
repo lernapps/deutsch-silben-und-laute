@@ -1,0 +1,112 @@
+{
+  "format": 1,
+  "strand": "deutsch/schreiben",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "silben-und-wortbausteine/boegen/",
+      "title": "Silbenbögen setzen",
+      "competencies": [
+        "silben-und-wortbausteine"
+      ]
+    },
+    {
+      "path": "silben-und-wortbausteine/bausteine/",
+      "title": "Wortbausteine finden",
+      "competencies": [
+        "silben-und-wortbausteine"
+      ]
+    },
+    {
+      "path": "silben-und-wortbausteine/silben-und-bausteine/",
+      "title": "Silben oder Bausteine?",
+      "competencies": [
+        "silben-und-wortbausteine"
+      ]
+    },
+    {
+      "path": "trennen/zwischen-den-boegen/",
+      "title": "Zwischen den Bögen trennen",
+      "competencies": [
+        "silbentrennung"
+      ]
+    },
+    {
+      "path": "trennen/zusammen-bleiben/",
+      "title": "Was zusammenbleibt",
+      "competencies": [
+        "silbentrennung"
+      ]
+    },
+    {
+      "path": "trennen/zusammengesetzt/",
+      "title": "Zusammensetzungen trennen",
+      "competencies": [
+        "silbentrennung"
+      ]
+    },
+    {
+      "path": "vokale/lang-oder-kurz/",
+      "title": "Lang oder kurz?",
+      "competencies": [
+        "dehnung"
+      ]
+    },
+    {
+      "path": "vokale/doppelt/",
+      "title": "Doppelte Konsonanten",
+      "competencies": [
+        "schaerfung"
+      ]
+    },
+    {
+      "path": "vokale/ck-und-tz/",
+      "title": "ck und tz",
+      "competencies": [
+        "schaerfung"
+      ]
+    },
+    {
+      "path": "vokale/lang-ohne-zeichen/",
+      "title": "Langer Vokal ohne Zeichen",
+      "competencies": [
+        "dehnung"
+      ]
+    },
+    {
+      "path": "vokale/h-und-doppelvokal/",
+      "title": "h und doppelte Vokale",
+      "competencies": [
+        "dehnung"
+      ]
+    },
+    {
+      "path": "s-laute/summt/",
+      "title": "Das summende s",
+      "competencies": [
+        "s-laute"
+      ]
+    },
+    {
+      "path": "s-laute/ss-oder-sz/",
+      "title": "ss oder ß?",
+      "competencies": [
+        "s-laute"
+      ]
+    },
+    {
+      "path": "s-laute/am-wortende/",
+      "title": "Am Wortende",
+      "competencies": [
+        "s-laute"
+      ]
+    },
+    {
+      "path": "s-laute/s-vor-konsonant/",
+      "title": "s vor einem Konsonanten",
+      "competencies": [
+        "s-laute"
+      ]
+    }
+  ]
+}
